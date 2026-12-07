@@ -1,0 +1,1334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>if(window===window.top){let o=window.location.hostname;"localhost"!==o&&"127.0.0.1"!==o&&window.location.replace("https://quenq.com")}</script>
+<script>window.APP_VERSION = "1.0.1";</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>SAWeb</title>
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded&display=swap");
+
+  .action-btn,
+  body,
+  html {
+    font-family: "Zalando Sans Expanded", Geneva, Tahoma, sans-serif;
+  }
+
+  :root {
+    --bg-color: #171c20;
+    --dark-bg: #2d353e;
+    --accent: #a4b9be;
+    --text-main: #f0f0f0;
+  }
+
+  *,
+  ::after,
+  ::before {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus {
+    outline: 0;
+    box-shadow: none;
+  }
+
+  body,
+  html {
+    height: 100%;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-size: 15px;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  body::-webkit-scrollbar {
+    width: 15px;
+  }
+
+  body::-webkit-scrollbar-track {
+    background: #22282f;
+  }
+
+  body::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border: 2px solid #171c20;
+    border-radius: 1px;
+  }
+
+  .screen-view {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: var(--bg-color);
+    z-index: 50;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+
+  .center-content {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    margin: auto;
+  }
+
+  .menu-box {
+    background: var(--dark-bg);
+    border-radius: 5px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .3);
+  }
+
+  .action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    gap: 8px;
+    padding: 10px 20px;
+    background: linear-gradient(to bottom, #5c6f82 0%, #43515e 50%, #2f3a44 100%);
+    border: 1px solid #1f262c;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, .5);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 2px 3px rgba(0, 0, 0, .2);
+    transition: .2s ease-in-out;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .action-btn:hover {
+    background: linear-gradient(to bottom, #6d8296 0%, #4e5e6d 50%, #3a4753 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 4px 6px rgba(0, 0, 0, .3);
+    transform: translateY(-2px);
+  }
+
+  .action-btn:active {
+    background: linear-gradient(to bottom, #2f3a44 0%, #43515e 100%);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, .4);
+    transform: translateY(1px);
+  }
+
+  .action-btn:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  .main-action-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+  }
+
+  .btn-red {
+    background: linear-gradient(to bottom, #a34c4c 0%, #7e3636 100%);
+  }
+
+  .btn-red:hover {
+    background: linear-gradient(to bottom, #b95656 0%, #924040 100%);
+  }
+
+  .btn-green {
+    background: linear-gradient(to bottom, #5c8264 0%, #3a443a 100%);
+  }
+
+  .btn-green:hover {
+    background: linear-gradient(to bottom, #6d9876 0%, #485648 100%);
+  }
+
+  .btn-small {
+    padding: 8px 12px;
+    font-size: .85rem;
+  }
+
+  .info-box {
+    border-radius: 5px;
+    padding: 15px;
+    line-height: 1.4;
+    text-align: left;
+    font-size: 0.9em;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .3);
+  }
+
+  .note-card {
+    background-color: var(--dark-bg);
+    color: var(--accent);
+    font-size: 0.9em;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .save-page-content {
+    max-width: 900px;
+    gap: 25px;
+  }
+
+  .header-line1 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-align: center;
+    color: var(--text-main);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, .5);
+  }
+
+  .global-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .slots-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .slot-row {
+    background: var(--dark-bg);
+    border-radius: 5px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .slot-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .slot-num {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-main);
+  }
+
+  .slot-status {
+    font-size: .85rem;
+    color: var(--accent);
+  }
+
+  .slot-status.occupied {
+    color: #5c8264;
+    font-weight: 700;
+  }
+
+  .slot-btns {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+  /* Mod Manager Badges & Guide Styles */
+  .mod-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }
+  .badge-model { background: #2563eb; color: #fff; }
+  .badge-texture { background: #7c3aed; color: #fff; }
+  .badge-physics { background: #059669; color: #fff; }
+  .badge-data { background: #d97706; color: #fff; }
+  .badge-script { background: #dc2626; color: #fff; }
+  .badge-col { background: #0891b2; color: #fff; }
+  .badge-file { background: #4b5563; color: #fff; }
+
+  .guide-box {
+    margin-top: 24px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    text-align: left;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  .guide-box h3 { margin-top: 0; color: var(--text-main); font-size: 1.15rem; }
+  .guide-box h4 { margin: 14px 0 4px 0; color: var(--accent); font-size: 0.95rem; }
+  .guide-box ul, .guide-box ol { margin: 6px 0 12px 20px; padding: 0; }
+  .guide-box li { margin-bottom: 4px; }
+  .guide-box a { color: #60a5fa; text-decoration: none; }
+  .guide-box a:hover { text-decoration: underline; }
+  .guide-box code { background: rgba(255, 255, 255, 0.08); padding: 2px 5px; border-radius: 3px; font-family: monospace; font-size: 0.85em; }
+
+  .setting-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+  }
+
+  .setting-row label {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  .setting-row input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: #5c6f82;
+  }
+
+  #game-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    display: none;
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    overflow: hidden;
+    background: #000;
+  }
+
+  #wrap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    display: block;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    touch-action: none;
+    outline: 0;
+    object-fit: fill;
+  }
+
+  .status-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    background: var(--bg-color);
+    cursor: pointer;
+    pointer-events: auto;
+    padding: 20px;
+  }
+
+  .loading-container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .loading-text {
+    font-size: 2.5rem;
+    margin: 0 0 10px;
+    color: var(--text-main);
+    text-shadow: 2px 2px 0 #000;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  .loading-subtext {
+    color: var(--accent);
+    font-size: .9rem;
+    margin: 0 0 20px;
+    line-height: 1.3;
+  }
+
+  .progress-bar-bg {
+    width: 100%;
+    height: 20px;
+    background: var(--bg-color);
+    border: 2px solid var(--dark-bg);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    position: relative;
+    background: linear-gradient(to bottom, #5c6f82 0%, #43515e 50%, #2f3a44 100%);
+    border-right: 2px solid var(--accent);
+    transition: width .2s ease-out;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.18) 50%, transparent 100%);
+    animation: bar-shimmer 1.6s infinite linear;
+  }
+
+  @keyframes bar-shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+
+  .progress-percent {
+    color: var(--accent);
+    margin-top: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+  .start-prompt {
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .start-prompt h1 {
+    font-size: 3.5rem;
+    color: var(--text-main);
+    animation: pulse 1.5s infinite;
+    text-shadow: 2px 2px 0 #000;
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+      color: var(--text-main);
+    }
+    50% {
+      transform: scale(1.05);
+      color: var(--accent);
+    }
+  }
+
+  @media (max-width: 600px) {
+    .start-prompt h1 { font-size: 2rem; }
+    .loading-text { font-size: 1.8rem; }
+    .slot-row {
+      flex-direction: column;
+      text-align: center;
+    }
+    .slot-info {
+      text-align: center;
+      white-space: normal;
+    }
+    .slot-btns {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .main-action-btn { font-size: 1rem; padding: 12px; }
+    .menu-box { padding: 20px; }
+    .header-line1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+  <div id="home-view" class="screen-view">
+    <div class="center-content">
+      <div class="menu-box">
+        <button id="btn-play-game" class="action-btn main-action-btn">PLAY GAME</button>
+        <button id="btn-open-saves" class="action-btn main-action-btn" style="margin-top: 10px;">SAVE MANAGER</button>
+        <button id="btn-open-mods" class="action-btn main-action-btn" style="margin-top: 10px;">MOD MANAGER</button>
+        <button id="btn-open-options" class="action-btn main-action-btn" style="margin-top: 10px;">SETTINGS</button>
+      </div>
+
+      <div class="info-box note-card">
+        The game runs at a smooth 60 FPS by default. If you get stuck on a mission due to physics, turn <strong>ON</strong> the <strong>Frame Limiter</strong> in the in-game <em>Options &gt; Display Setup</em> menu.
+      </div>
+    </div>
+  </div>
+
+  <div id="save-view" class="screen-view" style="display: none;">
+    <div class="center-content save-page-content">
+      <h1 class="header-line1">Save Manager</h1>
+
+      <div class="info-box note-card">
+        <strong>How to use:</strong> Manage your 8 GTA San Andreas save slots here. You can upload custom <i>.b</i> saves, download your current progress, or backup your files.
+      </div>
+
+      <div class="global-actions">
+        <button id="btn-save-back" class="action-btn">BACK</button>
+        <button id="btn-save-refresh" class="action-btn">REFRESH</button>
+        <button id="btn-save-import" class="action-btn btn-green">IMPORT SAVE (.b)</button>
+        <button id="btn-save-wipe" class="action-btn btn-red">WIPE DATABASE</button>
+      </div>
+
+      <input id="save-file-input" type="file" style="display:none;" accept=".b">
+      <div id="save-status-msg" style="display:none; padding:10px 14px; margin:10px 0; border-radius:4px; background:var(--dark-bg); color:var(--accent); font-size:0.9rem; text-align:center;"></div>
+      <div id="slots-container" class="slots-list"></div>
+    </div>
+  </div>
+
+  <div id="options-view" class="screen-view" style="display: none;">
+    <div class="center-content save-page-content">
+      <h1 class="header-line1">Settings</h1>
+
+      <div class="global-actions" style="margin-bottom: 5px;">
+        <button id="btn-options-back" class="action-btn">BACK</button>
+      </div>
+
+      <div class="info-box note-card" style="display:flex; flex-direction:column; gap:16px;">
+        <div class="setting-row">
+          <label>
+            <input type="checkbox" id="aaToggle" checked>
+            <div>
+              <strong style="color:var(--text-main)">Anti-Aliasing (MSAA 4x)</strong>
+              <div style="font-size:0.85em; color:var(--accent); margin-top:3px;">Applies hardware Multi-Sample Anti-Aliasing (MSAA 4x) to remove jagged polygon edges on characters, vehicles, fences, and distant geometry.</div>
+            </div>
+          </label>
+        </div>
+
+        <div class="setting-row" style="border-top:1px solid var(--dark-bg); padding-top:14px;">
+          <label>
+            <input type="checkbox" id="shadowsToggle">
+            <div>
+              <strong style="color:var(--text-main)">Enable Shadows (Experimental)</strong>
+              <div style="font-size:0.85em; color:var(--accent); margin-top:3px;">For smooth performance, all shadows are disabled by default. You can enable them on higher end PCs, though shadows are under development and might have bugs.</div>
+            </div>
+          </label>
+        </div>
+
+        <div class="setting-row" style="border-top:1px solid var(--dark-bg); padding-top:14px; flex-direction:column; gap:8px;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <button id="resetSettings" class="action-btn btn-small btn-red" type="button">Reset Game Preferences</button>
+            <span id="resetNote" style="font-size:0.85em; color:var(--accent)"></span>
+          </div>
+          <div style="font-size:0.85em; color:var(--accent)">Resets all game preferences and settings to default (does not touch save games).</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="mods-view" class="screen-view" style="display: none;">
+    <div class="center-content save-page-content" style="max-width: 860px;">
+      <h1 class="header-line1">Mod Manager</h1>
+
+      <div class="info-box note-card">
+        <strong>Supported Mods:</strong> Install custom vehicles, skins, weapons (<code>.dff</code>, <code>.txd</code>), physics/handling (<code>handling.cfg</code>), interface textures (<code>hud.txd</code>, <code>particle.txd</code>), custom weather/colors (<code>timecyc.dat</code>, <code>carcols.dat</code>), and scripts (<code>main.scm</code>).
+        <br><br>
+        All mods are applied directly in browser memory without modifying original game files.
+      </div>
+
+      <div class="global-actions">
+        <button id="btn-mods-back" class="action-btn">BACK</button>
+        <button id="btn-mods-upload" class="action-btn btn-green">INSTALL MOD FILES</button>
+        <button id="btn-mods-refresh" class="action-btn">REFRESH</button>
+        <button id="btn-mods-wipe" class="action-btn btn-red">UNINSTALL ALL</button>
+      </div>
+
+      <input id="mod-file-input" type="file" multiple style="display:none;" accept=".dff,.txd,.col,.cfg,.dat,.ide,.ipl,.scm">
+      
+      <div id="mods-container" class="slots-list" style="margin-top: 15px;"></div>
+
+      <div class="guide-box">
+        <h3>How to Mod GTA San Andreas Web</h3>
+        <h4>Vehicle & Weapon Replacement (.dff / .txd)</h4>
+        <p>Upload replacement models and textures directly (e.g. <code>infernus.dff</code> and <code>infernus.txd</code>). They are seamlessly injected into <code>models/gta3.img</code> on boot.</p>
+        
+        <h4>Vehicle Physics & Handling (handling.cfg)</h4>
+        <p>Upload a custom <code>handling.cfg</code> to modify vehicle top speeds, acceleration, suspension, traction, and drift capabilities.</p>
+
+        <h4>Visuals & HUD (hud.txd / particle.txd / timecyc.dat)</h4>
+        <p>Upload custom radar icons, crosshairs, smoke, water, or sky color definitions.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="game-container">
+    <div id="wrap">
+      <canvas id="screen" width="800" height="600" tabindex="0"></canvas>
+      <input id="cheat-input" type="text" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false"
+        style="position: absolute; top: -100px; left: -100px; width: 1px; height: 1px; z-index: -1; opacity: 0;" />
+    </div>
+
+    <div id="status-overlay" class="status-overlay">
+      <div id="loading-box" class="loading-container">
+        <h2 class="loading-text">LOADING...</h2>
+        <div id="loading-subtext" class="loading-subtext">this may take some time on first load, be patient</div>
+        <div class="progress-bar-bg">
+          <div id="loading-bar-fill" class="progress-bar-fill"></div>
+        </div>
+        <div id="loading-percent" class="progress-percent">0%</div>
+      </div>
+      <div id="start-prompt" class="start-prompt" style="display:none; cursor:pointer;">
+        <h1 class="blink">CLICK ANYWHERE TO START</h1>
+      </div>
+    </div>
+  </div>
+
+<script type="module">
+const v = window.APP_VERSION || "1.0.0";
+const {KEY_CODES, RING, EV} = await import(`/recomp/web/keys.mjs?v=${v}`);
+const {startPads, hasTouch} = await import(`/recomp/web/pad.mjs?v=${v}`);
+const {createAudioOutput} = await import(`/recomp/web/audio-output.mjs?v=${v}`);
+
+const $ = id => document.getElementById(id);
+const store = {
+  get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch {} }
+};
+const params = new URLSearchParams(location.search);
+
+// Elements
+const homeView = $('home-view');
+const saveView = $('save-view');
+const optionsView = $('options-view');
+const modsView = $('mods-view');
+const gameContainer = $('game-container');
+const statusOverlay = $('status-overlay');
+const loadingBarFill = $('loading-bar-fill');
+const loadingPercent = $('loading-percent');
+const loadingSubtext = $('loading-subtext');
+
+$('btn-open-mods')?.addEventListener('click', () => {
+  if (homeView) homeView.style.display = 'none';
+  if (saveView) saveView.style.display = 'none';
+  if (optionsView) optionsView.style.display = 'none';
+  if (modsView) modsView.style.display = 'flex';
+  renderModsUI();
+});
+
+$('btn-mods-back')?.addEventListener('click', () => {
+  if (modsView) modsView.style.display = 'none';
+  if (homeView) homeView.style.display = 'flex';
+});
+
+$('btn-open-saves')?.addEventListener('click', () => {
+  if (homeView) homeView.style.display = 'none';
+  if (optionsView) optionsView.style.display = 'none';
+  if (modsView) modsView.style.display = 'none';
+  if (saveView) saveView.style.display = 'flex';
+  renderSavesUI();
+});
+
+$('btn-save-back')?.addEventListener('click', () => {
+  if (saveView) saveView.style.display = 'none';
+  if (homeView) homeView.style.display = 'flex';
+});
+
+$('btn-open-options')?.addEventListener('click', () => {
+  if (homeView) homeView.style.display = 'none';
+  if (saveView) saveView.style.display = 'none';
+  if (modsView) modsView.style.display = 'none';
+  if (optionsView) optionsView.style.display = 'flex';
+});
+
+$('btn-options-back')?.addEventListener('click', () => {
+  if (optionsView) optionsView.style.display = 'none';
+  if (homeView) homeView.style.display = 'flex';
+});
+
+$('btn-play-game')?.addEventListener('click', () => {
+  if (homeView) homeView.style.display = 'none';
+  if (saveView) saveView.style.display = 'none';
+  if (optionsView) optionsView.style.display = 'none';
+  if (modsView) modsView.style.display = 'none';
+  if (gameContainer) gameContainer.style.display = 'block';
+  if (statusOverlay) statusOverlay.style.display = 'flex';
+  startGame();
+});
+
+if (params.get('autostart') === '1') {
+  const cleanUrl = new URL(location.href);
+  cleanUrl.searchParams.delete('autostart');
+  try { history.replaceState(null, '', cleanUrl.pathname + cleanUrl.search + cleanUrl.hash); } catch {}
+  queueMicrotask(() => $('btn-play-game')?.click());
+}
+
+const USER_FILES = 'c:\\users\\player\\documents\\gta san andreas user files\\';
+const saves = await openSaves();
+async function openSaves() {
+  try {
+    const db = await new Promise((resolve, reject) => {
+      const r = indexedDB.open('gta-sa', 1);
+      r.onupgradeneeded = () => {
+        if (!r.result.objectStoreNames.contains('files')) r.result.createObjectStore('files');
+      };
+      r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error);
+    });
+    const request = (mode, use) => new Promise((resolve, reject) => {
+      const tx = db.transaction('files', mode);
+      const r = use(tx.objectStore('files'));
+      let result;
+      r.onsuccess = () => { result = r.result; if (mode === 'readonly') resolve(result); };
+      r.onerror = () => reject(r.error);
+      if (mode !== 'readonly') {
+        tx.oncomplete = () => resolve(result);
+        tx.onerror = () => reject(tx.error || r.error);
+        tx.onabort = () => reject(tx.error || new Error('IndexedDB transaction aborted'));
+      }
+    });
+    const all = async () => {
+      const [keys, values] = await Promise.all([request('readonly', s => s.getAllKeys()), request('readonly', s => s.getAll())]);
+      return keys.map((key, i) => ({key, bytes:values[i]}));
+    };
+    return {all, put:(key, bytes) => request('readwrite', s => s.put(bytes, key)), remove:key => request('readwrite', s => s.delete(key))};
+  } catch (e) { console.warn('IndexedDB not available', e); return null; }
+}
+
+let activeTargetSlot = null;
+const saveFileInput = $('save-file-input');
+const saveStatusMsg = $('save-status-msg');
+let saveStatusTimer = null;
+function showSaveStatus(msg, isError = false) {
+  if (!saveStatusMsg) return;
+  saveStatusMsg.textContent = msg;
+  saveStatusMsg.style.color = isError ? '#ff6b6e' : '#7ee787';
+  saveStatusMsg.style.display = 'block';
+  clearTimeout(saveStatusTimer);
+  saveStatusTimer = setTimeout(() => { if (saveStatusMsg) saveStatusMsg.style.display = 'none'; }, isError ? 6000 : 3500);
+}
+
+async function renderSavesUI() {
+  const container = $('slots-container');
+  if (!container) return;
+
+  if (!saves) {
+    container.innerHTML = '<div class="info-box note-card">IndexedDB not available in private browsing.</div>';
+    return;
+  }
+  const allFiles = await saves.all();
+  const fileMap = new Map(allFiles.map(f => [f.key.toLowerCase(), f]));
+
+  let html = '';
+  for (let slot = 1; slot <= 8; slot++) {
+    const key = `${USER_FILES}gtasasf${slot}.b`;
+    const f = fileMap.get(key.toLowerCase());
+    const exists = !!(f && f.bytes?.length);
+    const sizeStr = exists ? (f.bytes.length / 1024).toFixed(1) + ' KB' : '';
+
+    html += `
+      <div class="slot-row">
+        <div class="slot-info">
+          <span class="slot-num">SLOT ${slot}</span>
+          <span class="slot-status ${exists ? 'occupied' : ''}">
+            ${exists ? `FILE DETECTED (${sizeStr})` : 'EMPTY'}
+          </span>
+        </div>
+        <div class="slot-btns">
+          <button type="button" class="action-btn btn-small" data-upload="${slot}">UPLOAD</button>
+          <button type="button" class="action-btn btn-small" data-max="${slot}">SET 100%</button>
+          <button type="button" class="action-btn btn-small btn-green" data-download="${slot}" ${exists ? '' : 'disabled'}>DOWNLOAD</button>
+          <button type="button" class="action-btn btn-small btn-red" data-delete="${slot}" ${exists ? '' : 'disabled'}>DELETE</button>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+
+  // Bind actions
+  for (const b of container.querySelectorAll('[data-upload]')) {
+    b.onclick = () => {
+      activeTargetSlot = parseInt(b.dataset.upload, 10);
+      saveFileInput.value = '';
+      saveFileInput.click();
+    };
+  }
+  for (const b of container.querySelectorAll('[data-max]')) {
+    b.onclick = async () => {
+      const slot = parseInt(b.dataset.max, 10);
+      const origText = b.textContent;
+      b.disabled = true;
+      b.textContent = 'SETTING...';
+      try {
+        const resp = await fetch('/GTASAsf1.b', { cache: 'no-store' });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status} — 100% save file not found on server`);
+        const buf = await resp.arrayBuffer();
+        if (!buf.byteLength) throw new Error('100% save file is empty');
+        const destKey = `${USER_FILES}gtasasf${slot}.b`;
+        await saves.put(destKey, new Uint8Array(buf));
+        await renderSavesUI();
+        showSaveStatus(`100% save installed in Slot ${slot} (${(buf.byteLength / 1024).toFixed(1)} KB).`);
+      } catch (err) {
+        console.error('Failed to set 100% save:', err);
+        b.disabled = false;
+        b.textContent = origText;
+        showSaveStatus('Failed to set 100% save: ' + err.message, true);
+      }
+    };
+  }
+  for (const b of container.querySelectorAll('[data-download]')) {
+    b.onclick = async () => {
+      const slot = parseInt(b.dataset.download, 10);
+      const key = `${USER_FILES}gtasasf${slot}.b`;
+      const f = fileMap.get(key.toLowerCase());
+      if (!f) return;
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([f.bytes]));
+      a.download = `GTASAsf${slot}.b`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+  }
+  for (const b of container.querySelectorAll('[data-delete]')) {
+    b.onclick = async () => {
+      const slot = parseInt(b.dataset.delete, 10);
+      if (b.dataset.armed !== '1') {
+        b.dataset.armed = '1';
+        b.textContent = 'CONFIRM?';
+        setTimeout(() => { if (b.isConnected && b.dataset.armed === '1') { b.dataset.armed = '0'; b.textContent = 'DELETE'; } }, 3000);
+        return;
+      }
+      await saves.remove(`${USER_FILES}gtasasf${slot}.b`);
+      await renderSavesUI();
+      showSaveStatus(`Deleted Slot ${slot}.`);
+    };
+  }
+}
+
+$('btn-save-refresh')?.addEventListener('click', () => { renderSavesUI(); showSaveStatus('Save slots refreshed.'); });
+$('btn-save-import')?.addEventListener('click', () => {
+  activeTargetSlot = null; // Auto-detect slot
+  saveFileInput.value = '';
+  saveFileInput.click();
+});
+const wipeBtn = $('btn-save-wipe');
+wipeBtn?.addEventListener('click', async () => {
+  if (!saves) return;
+  if (wipeBtn.dataset.armed !== '1') {
+    wipeBtn.dataset.armed = '1';
+    wipeBtn.textContent = 'CLICK AGAIN TO WIPE ALL';
+    setTimeout(() => { if (wipeBtn.dataset.armed === '1') { wipeBtn.dataset.armed = '0'; wipeBtn.textContent = 'WIPE DATABASE'; } }, 3500);
+    return;
+  }
+  wipeBtn.dataset.armed = '0';
+  wipeBtn.textContent = 'WIPE DATABASE';
+  const all = await saves.all();
+  for (const f of all) await saves.remove(f.key);
+  await renderSavesUI();
+  showSaveStatus('All save slots wiped.');
+});
+
+saveFileInput?.addEventListener('change', async () => {
+  const file = saveFileInput.files[0];
+  if (!file || !saves) return;
+  const name = file.name.toLowerCase();
+
+  let targetSlot = activeTargetSlot;
+  if (!targetSlot) {
+    const m = /^gtasasf(\d+)\.b$/.exec(name);
+    targetSlot = m ? parseInt(m[1], 10) : 1;
+  }
+  if (!file.name.toLowerCase().endsWith('.b')) {
+    showSaveStatus('INVALID FILE: Must be a valid GTA SA Save ending with ".b" (e.g. GTASAsf1.b)', true);
+    return;
+  }
+
+  const destKey = `${USER_FILES}gtasasf${targetSlot}.b`;
+  await saves.put(destKey, new Uint8Array(await file.arrayBuffer()));
+  await renderSavesUI();
+  showSaveStatus(`Imported ${file.name} into Slot ${targetSlot}.`);
+});
+
+const modFileInput = $('mod-file-input');
+
+async function openModsDB() {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open('saweb_mods_db', 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains('mods')) {
+        db.createObjectStore('mods', { keyPath: 'name' });
+      }
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function getAllMods() {
+  try {
+    const db = await openModsDB();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction('mods', 'readonly');
+      const store = tx.objectStore('mods');
+      const req = store.getAll();
+      req.onsuccess = () => resolve(req.result || []);
+      req.onerror = () => reject(req.error);
+    });
+  } catch (err) {
+    console.warn('Failed to load mods from IndexedDB:', err);
+    return [];
+  }
+}
+
+async function saveMod(mod) {
+  const db = await openModsDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction('mods', 'readwrite');
+    const store = tx.objectStore('mods');
+    const req = store.put(mod);
+    req.onsuccess = () => resolve();
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function deleteMod(name) {
+  const db = await openModsDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction('mods', 'readwrite');
+    const store = tx.objectStore('mods');
+    const req = store.delete(name);
+    req.onsuccess = () => resolve();
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function deleteAllMods() {
+  const db = await openModsDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction('mods', 'readwrite');
+    const store = tx.objectStore('mods');
+    const req = store.clear();
+    req.onsuccess = () => resolve();
+    req.onerror = () => reject(req.error);
+  });
+}
+
+function resolveModInfo(filename) {
+  const lower = (filename || '').toLowerCase().trim();
+  const ext = lower.split('.').pop();
+
+  if (ext === 'dff') {
+    return { target: 'img', type: 'model', badgeClass: 'badge-model', badgeLabel: 'MODEL', desc: 'gta3.img 3D Geometry', path: lower };
+  }
+  if (ext === 'col') {
+    return { target: 'img', type: 'col', badgeClass: 'badge-col', badgeLabel: 'COLLISION', desc: 'gta3.img Collision Data', path: lower };
+  }
+  if (ext === 'txd') {
+    if (['hud.txd', 'particle.txd', 'fonts.txd'].includes(lower)) {
+      return { target: 'loose', type: 'texture', badgeClass: 'badge-texture', badgeLabel: 'INTERFACE', desc: 'Interface Texture', path: `models\\${lower}` };
+    }
+    return { target: 'img', type: 'texture', badgeClass: 'badge-texture', badgeLabel: 'TEXTURE', desc: 'gta3.img Texture Archive', path: lower };
+  }
+  if (lower === 'handling.cfg') {
+    return { target: 'loose', type: 'physics', badgeClass: 'badge-physics', badgeLabel: 'PHYSICS', desc: 'Vehicle Handling & Physics', path: 'data\\handling.cfg' };
+  }
+  if (['carcols.dat', 'carmods.dat', 'vehicles.dat', 'default.dat', 'surface.dat', 'pedstats.dat'].includes(lower)) {
+    return { target: 'loose', type: 'data', badgeClass: 'badge-data', badgeLabel: 'GAME DATA', desc: 'Vehicle / Ped Attributes', path: `data\\${lower}` };
+  }
+  if (['timecyc.dat', 'timecycp.dat', 'water.dat', 'water1.dat'].includes(lower)) {
+    return { target: 'loose', type: 'data', badgeClass: 'badge-data', badgeLabel: 'WEATHER', desc: 'Sky & Environment Cycle', path: `data\\${lower}` };
+  }
+  if (['main.scm', 'script.img'].includes(lower)) {
+    return { target: 'loose', type: 'script', badgeClass: 'badge-script', badgeLabel: 'SCRIPT', desc: 'Storyline / Script Mission', path: `data\\script\\${lower}` };
+  }
+  if (ext === 'cfg' || ext === 'dat' || ext === 'ide' || ext === 'ipl') {
+    return { target: 'loose', type: 'data', badgeClass: 'badge-data', badgeLabel: 'DATA', desc: 'Configuration Data', path: `data\\${lower}` };
+  }
+  return { target: 'loose', type: 'file', badgeClass: 'badge-file', badgeLabel: 'FILE', desc: 'Game Asset Override', path: lower };
+}
+
+async function renderModsUI() {
+  const container = $('mods-container');
+  if (!container) return;
+  const mods = await getAllMods();
+  if (!mods.length) {
+    container.innerHTML = '<div class="info-box note-card" style="text-align:center; padding:30px; color:var(--accent);">No mods installed yet.<br><br>Click <strong>"INSTALL MOD FILES"</strong> above to upload <code>.dff</code>, <code>.txd</code>, <code>handling.cfg</code>, etc.</div>';
+    return;
+  }
+
+  let html = '';
+  for (const m of mods) {
+    const info = resolveModInfo(m.name);
+    const sizeStr = (m.size / 1024).toFixed(1) + ' KB';
+    html += `
+      <div class="slot-row">
+        <div class="slot-info">
+          <span class="slot-num" style="font-size:1.05rem;">${m.name}</span>
+          <span class="mod-badge ${info.badgeClass}">${info.badgeLabel}</span>
+          <span class="slot-status" style="display:inline-block; margin-left:8px; color:var(--accent); font-size:0.85rem;">
+            ${info.desc} (${sizeStr})
+          </span>
+        </div>
+        <div class="slot-btns">
+          <button class="action-btn btn-small btn-red" data-delete-mod="${m.name}">UNINSTALL</button>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+
+  for (const b of container.querySelectorAll('[data-delete-mod]')) {
+    b.onclick = async () => {
+      const name = b.dataset.deleteMod;
+      if (confirm(`Uninstall mod "${name}"?`)) {
+        await deleteMod(name);
+        renderModsUI();
+      }
+    };
+  }
+}
+
+$('btn-mods-refresh')?.addEventListener('click', renderModsUI);
+
+$('btn-mods-upload')?.addEventListener('click', () => {
+  if (modFileInput) {
+    modFileInput.value = '';
+    modFileInput.click();
+  }
+});
+
+$('btn-mods-wipe')?.addEventListener('click', async () => {
+  const mods = await getAllMods();
+  if (!mods.length) return;
+  if (confirm(`Uninstall all ${mods.length} mod(s)?`)) {
+    await deleteAllMods();
+    renderModsUI();
+  }
+});
+
+modFileInput?.addEventListener('change', async () => {
+  const files = Array.from(modFileInput.files || []);
+  if (!files.length) return;
+  for (const file of files) {
+    const buf = await file.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    const info = resolveModInfo(file.name);
+    await saveMod({
+      name: file.name,
+      size: file.size,
+      date: Date.now(),
+      target: info.target,
+      bytes: bytes
+    });
+  }
+  renderModsUI();
+});
+
+// Settings Controls
+const aaToggle = $('aaToggle');
+if (aaToggle) {
+  aaToggle.checked = store.get('gta_antialias') !== '0';
+  aaToggle.addEventListener('change', () => store.set('gta_antialias', aaToggle.checked ? '1' : '0'));
+}
+const shadowsToggle = $('shadowsToggle');
+if (shadowsToggle) {
+  shadowsToggle.checked = store.get('gta_shadows') === '1';
+  shadowsToggle.addEventListener('change', () => store.set('gta_shadows', shadowsToggle.checked ? '1' : '0'));
+}
+$('resetSettings')?.addEventListener('click', async () => {
+  if (!saves) return;
+  for (const f of (await saves.all()).filter(f => f.key.endsWith('\\gta_sa.set') || f.key.endsWith('/gta_sa.set'))) {
+    await saves.remove(f.key);
+  }
+  store.set('gta_antialias', '1');
+  store.set('gta_shadows', '0');
+  if (aaToggle) aaToggle.checked = true;
+  if (shadowsToggle) shadowsToggle.checked = false;
+
+  $('resetNote').textContent = 'Preferences reset to default.';
+});
+
+let started = false;
+function startGame() {
+  if (started) return; started = true;
+
+  const canvas = $('screen');
+  const view = document.createElement('canvas');
+  const shown = view.getContext('bitmaprenderer');
+  const gpuCanvas = new OffscreenCanvas(800, 600);
+  canvas.replaceWith(view); view.id = 'screen'; view.tabIndex = 0; view.width = 800; view.height = 600;
+
+  const inputBuffer = new SharedArrayBuffer(8 + RING * 16), ring = new Int32Array(inputBuffer);
+  const push = (type, a, b = 0, c = 0) => {
+    const n = ring[0];
+    if (n - Atomics.load(ring, 1) >= RING) return;
+    const o = 2 + (n % RING) * 4; ring[o] = type; ring[o + 1] = a; ring[o + 2] = b; ring[o + 3] = c;
+    Atomics.store(ring, 0, n + 1);
+  };
+
+  const worker = new Worker(`/recomp/web/game-worker.mjs?v=${v}`, {type:'module'});
+  const audio = createAudioOutput();
+
+  const control = new Int32Array(new SharedArrayBuffer(32));
+  control[0] = 60;
+  control[2] = Math.round(window.innerWidth);
+  control[3] = Math.round(window.innerHeight);
+  window.gtaControl = control;
+
+  const updateViewportSize = () => {
+    Atomics.store(control, 2, Math.round(window.innerWidth));
+    Atomics.store(control, 3, Math.round(window.innerHeight));
+  };
+  window.addEventListener('resize', updateViewportSize);
+
+  let lastClientX = null, lastClientY = null;
+  document.addEventListener('mousemove', e => {
+    if (document.pointerLockElement === view) {
+      const dx = e.movementX || 0;
+      const dy = e.movementY || 0;
+      if (dx !== 0 || dy !== 0) push(EV.MOVE, dx, dy, 0);
+      lastClientX = e.clientX;
+      lastClientY = e.clientY;
+    } else {
+      lastClientX = null;
+      lastClientY = null;
+      const rect = view.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        const x = Math.round((e.clientX - rect.left) * (view.width / rect.width));
+        const y = Math.round((e.clientY - rect.top) * (view.height / rect.height));
+        push(EV.CURSOR, x, y, 0);
+      }
+    }
+  });
+
+  const isMenu = () => Atomics.load(control, 1) !== 0;
+  const BUTTON = {0:0, 2:1, 1:2};
+  view.addEventListener('mousedown', e => {
+    void audio.resume();
+    view.focus();
+    if (!document.pointerLockElement && !pads.touch && !isMenu()) view.requestPointerLock?.();
+    if (e.button in BUTTON) push(EV.BUTTON, BUTTON[e.button], 1);
+  });
+  document.addEventListener('mouseup', e => {
+    if (e.button in BUTTON) push(EV.BUTTON, BUTTON[e.button], 0);
+  });
+  view.addEventListener('contextmenu', e => e.preventDefault());
+  view.addEventListener('wheel', e => { e.preventDefault(); push(EV.MOVE, 0, 0, -Math.sign(e.deltaY) * 120); }, {passive:false});
+
+  const codeIndex = new Map(KEY_CODES.map((c, i) => [c, i]));
+  const held = new Set();
+  window.addEventListener('keydown', e => {
+    if (document.activeElement && (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'TEXTAREA')) return;
+    void audio.resume();
+    const i = codeIndex.get(e.code); if (i === undefined) return;
+    e.preventDefault();
+    if (e.repeat || held.has(e.code)) return;
+    held.add(e.code); push(EV.KEY, i, 1);
+  });
+  window.addEventListener('keyup', e => {
+    const i = codeIndex.get(e.code); if (i === undefined || !held.delete(e.code)) return;
+    e.preventDefault(); push(EV.KEY, i, 0);
+  });
+  window.addEventListener('blur', () => {
+    for (const c of held) push(EV.KEY, codeIndex.get(c), 0);
+    held.clear();
+    lastClientX = null; lastClientY = null;
+  });
+
+  const tapKey = code => { push(EV.KEY, codeIndex.get(code), 1); setTimeout(() => push(EV.KEY, codeIndex.get(code), 0), 120); };
+
+  const cheatInput = $('cheat-input');
+  const onCheats = () => {
+    if (!cheatInput) return;
+    cheatInput.focus();
+  };
+
+  cheatInput?.addEventListener('input', e => {
+    const char = e.data;
+    if (!char) return;
+    const upperChar = char.toUpperCase();
+    const code = `Key${upperChar}`;
+    if (codeIndex.has(code)) {
+      tapKey(code);
+    } else if (upperChar >= '0' && upperChar <= '9') {
+      const digitCode = `Digit${upperChar}`;
+      if (codeIndex.has(digitCode)) tapKey(digitCode);
+    }
+    cheatInput.value = '';
+  });
+
+  const pads = startPads({stage:$('wrap'), push, EV, tapKey, touch:params.has('tactil') ? params.get('tactil') !== '0' : hasTouch(),
+    onTouch:() => { void audio.resume(); view.focus({preventScroll:true}); }, onCheats, control});
+
+  const keepPrecise = () => requestAnimationFrame(keepPrecise);
+  requestAnimationFrame(keepPrecise);
+
+  const pendingSaves = new Set();
+  const aaEnabled = aaToggle ? aaToggle.checked : (store.get('gta_antialias') !== '0');
+  const shadowsEnabled = shadowsToggle ? shadowsToggle.checked : (store.get('gta_shadows') === '1');
+
+  Promise.all([saves?.all() ?? [], getAllMods()]).then(([files, installedMods]) => {
+    const screenWidth = Math.round(window.innerWidth * (window.devicePixelRatio || 1));
+    const screenHeight = Math.round(window.innerHeight * (window.devicePixelRatio || 1));
+
+    const looseModFiles = [];
+    const imgModFiles = [];
+
+    for (const mod of (installedMods || [])) {
+      const info = resolveModInfo(mod.name);
+      if (info.target === 'img') {
+        imgModFiles.push({ name: mod.name, bytes: mod.bytes });
+      } else {
+        looseModFiles.push({ key: info.path, bytes: mod.bytes });
+      }
+    }
+
+    const combinedSavedFiles = [...(files ?? []), ...looseModFiles];
+
+    worker.postMessage({
+      type:'start', canvas:gpuCanvas, inputBuffer, audioBuffer:audio.buffer, control:control.buffer,
+      savedFiles:combinedSavedFiles,
+      imgMods:imgModFiles,
+      shadows: shadowsEnabled,
+      antialias: aaEnabled,
+      screenWidth, screenHeight
+    }, [gpuCanvas]);
+  });
+
+  let gameReadyToStart = false;
+  let gameStarted = false;
+  let lastProgress = 0;
+  const startPrompt = $('start-prompt');
+  const loadingBox = $('loading-box');
+
+  if (loadingBarFill) loadingBarFill.style.width = '1%';
+  if (loadingPercent) loadingPercent.textContent = '1%';
+  if (loadingSubtext) loadingSubtext.textContent = 'Starting game worker...';
+
+  const triggerStart = () => {
+    if (!gameReadyToStart || gameStarted) return;
+    gameStarted = true;
+    void audio.resume();
+    view.focus();
+    if (statusOverlay) statusOverlay.style.display = 'none';
+    if (!pads.touch && !isMenu()) view.requestPointerLock?.();
+  };
+
+  statusOverlay?.addEventListener('click', triggerStart);
+  statusOverlay?.addEventListener('touchstart', triggerStart, {passive:true});
+
+  worker.onmessage = ({data}) => {
+    if (data.type === 'frame') {
+      if (view.width !== data.bitmap.width || view.height !== data.bitmap.height) {
+        view.width = data.bitmap.width; view.height = data.bitmap.height;
+      }
+      shown.transferFromImageBitmap(data.bitmap);
+      if (gameStarted && statusOverlay) {
+        statusOverlay.style.display = 'none';
+      }
+    } else if (data.type === 'status') {
+      if (data.state === 'loading') {
+        const pct = data.progress !== undefined ? Math.max(lastProgress, Math.min(100, Math.round(data.progress))) : lastProgress;
+        lastProgress = pct;
+        if (loadingBarFill) loadingBarFill.style.width = pct + '%';
+        if (loadingPercent) loadingPercent.textContent = pct + '%';
+        if (data.detail && loadingSubtext) loadingSubtext.textContent = data.detail;
+        if (pct >= 100 && !gameReadyToStart) {
+          gameReadyToStart = true;
+          if (loadingBox) loadingBox.style.display = 'none';
+          if (startPrompt) startPrompt.style.display = 'block';
+        }
+      }
+      if (data.redirect || data.stop?.redirect) {
+        window.location.replace(data.redirect || data.stop.redirect);
+        return;
+      }
+      const stop = data.stop ?? (data.state === 'error' ? {kind:'error', message:data.message} : null);
+      if (stop?.kind === 'exit') {
+        audio.stop();
+        if (startPrompt) startPrompt.style.display = 'none';
+        if (loadingBox) loadingBox.style.display = 'block';
+        if (loadingBarFill) loadingBarFill.style.width = '100%';
+        if (loadingPercent) loadingPercent.textContent = '';
+        if (loadingSubtext) loadingSubtext.textContent = 'Restarting game engine…';
+        if (statusOverlay) statusOverlay.style.display = 'flex';
+        worker.terminate();
+        Promise.allSettled([...pendingSaves]).then(() => {
+          const next = new URL(location.href);
+          next.searchParams.set('autostart', '1');
+          location.replace(next.pathname + next.search);
+        });
+        return;
+      }
+      if (stop) {
+        audio.stop();
+        if (statusOverlay) {
+          const isJspi = stop.kind === 'jspi-unavailable';
+          const title = isJspi ? 'Browser Update Required' : 'Game Stopped';
+          const msg = typeof stop.message === 'string'
+            ? stop.message
+            : typeof stop.detail === 'string'
+              ? stop.detail
+              : JSON.stringify(stop);
+          statusOverlay.innerHTML = `
+            <div class="loading-container" style="background:var(--dark-bg); padding:30px; border-radius:5px;">
+              <h2 class="loading-text" style="color:#e05255">${title}</h2>
+              <div style="color:var(--accent); font-size:1rem; margin:15px 0; line-height:1.5;">${msg}</div>
+              <button class="action-btn" onclick="location.reload()">RETURN TO LAUNCHER</button>
+            </div>
+          `;
+          statusOverlay.style.display = 'flex';
+        }
+      }
+    } else if (data.type === 'save-file' && saves) {
+      const write = (data.bytes ? saves.put(data.key, data.bytes) : saves.remove(data.key)).catch(e => console.error('Save error:', e));
+      pendingSaves.add(write); write.finally(() => pendingSaves.delete(write));
+    }
+  };
+
+  worker.onerror = e => {
+    if (statusOverlay) {
+      statusOverlay.innerHTML = `
+        <div class="loading-container" style="background:var(--dark-bg); padding:30px; border-radius:5px;">
+          <h2 class="loading-text" style="color:#e05255">Worker Error</h2>
+          <div style="color:var(--accent); font-size:1rem; margin:15px 0;">${e.message}</div>
+          <button class="action-btn" onclick="location.reload()">RETURN TO LAUNCHER</button>
+        </div>
+      `;
+      statusOverlay.style.display = 'flex';
+    }
+  };
+
+  view.focus();
+}
+</script>
+</body>
+</html>
