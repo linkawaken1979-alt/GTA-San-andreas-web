@@ -1,0 +1,2228 @@
+objs
+14660, int_tatooA05, inttattoobits, 30, 0
+14661, int_tatooA01, int_tatoo, 20, 4
+14662, int_tatooA02, int_tatoo, 50, 4
+14663, int_tatooA03, int_tatoo, 30, 4
+14664, int_tatooA04, int_tatoo, 70, 0
+14665, int_7_11A40, genintint711_1, 50, 0
+14666, CJ_SEX_COUNTER03, genintintsex, 50, 0
+14667, int_7_11A41, genintint711_1, 50, 0
+14668, 711_c, 711c, 100, 0
+14669, 711_d, 711c, 100, 0
+14670, int_7_11A42, genintint711_1, 50, 0
+14671, int_7_11A5, genintint711_1, 50, 0
+14672, int_sex01, genintintsex, 20, 0
+14673, chnsaw1, sexdetail, 50, 0
+14674, hotelferns1_LAn, civic02CJ, 50, 4
+14675, Hotelatrium_LAn, civic02CJ, 65, 0
+14676, int_tatooA06, int_tatoo, 20, 4
+14677, int_tatooA07, int_tatoo, 50, 4
+14678, int_tatooA08, inttattoobits, 30, 0
+14679, Int_tat_tools01, int_tatoo, 70, 0
+14680, Int_tat_lights01, int_tatoo, 70, 0
+14681, int_tatooA09, int_tatoo, 30, 4
+14682, int_tatooA10, int_tatoo, 70, 0
+14683, int_tatooA11, int_tatoo, 20, 4
+14684, int_tatooA12, int_tatoo, 50, 4
+14685, int_tatooA13, inttattoobits, 30, 0
+14686, Int_tat_tools02, int_tatoo, 70, 0
+14687, Int_tat_lights02, int_tatoo, 70, 0
+14688, int_tatooA14, int_tatoo, 30, 4
+14689, int_tatooA15, int_tatoo, 70, 0
+14690, int_7_11A40_bits, 7_11_posters, 50, 4
+14691, int_7_11A41_bits, 7_11_posters, 50, 4
+14692, int_7_11A41_bits01, 7_11_posters, 50, 4
+14693, Int_tat_tools, int_tatoo, 70, 0
+14694, SEX_SHOP_DET, sexdetail, 50, 0
+14695, int_7_11A41_bits02, 7_11_posters, 50, 4
+14699, Int_tat_lights, int_tatoo, 70, 0
+end
+tobj
+end
+path
+end
+2dfx
+14665, 0.1349, -0.0120464, 0.0289307, 5, 0, 21, 10, 4, -90, 11, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14667, 6.16396, -4.81312, 0.0289307, 5, 0, 25, 19, 4, -90, 7, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14668, -0.155666, -0.123123, 2.01331, 5, 0, 25, 19, 4, 0, 13, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14669, -0.155666, -0.124176, 2.01331, 5, 0, 19, 19, 4, 0, 10, 0, 1, 50, -1, -1, -1, -1, 7, 19, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14669, 16.4912, 3.25232, 2.01331, 5, 0, 13, 12, 4, 0, 2, 0, 1, 50, 0, 12, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14670, 10.1098, 3.41624, 0.0289307, 5, 0, 11, 30, 4, -90, 9, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14671, 10.1098, -2.48883, 0.0289307, 5, 0, 22, 30, 4, -90, 18, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+end
+anim
+end
+txdp
+end
+objs
+14700, int2smSf01_int01, vgshs2int2, 100, 0
+14701, int2Hoose2, lahss2int2, 30, 128
+14702, int2lamid01, masmall3int2, 30, 0
+14703, int2Hoose09, vghsb3int2, 30, 0
+14704, int2Hoose2_bits, lahss2_2int2, 30, 0
+14705, int2Vase, lahss2_2int2, 30, 0
+14706, int2labigtwo01, labig2int2, 100, 128
+14707, int2labig301, labig3int2, 40, 128
+14708, int2labigone01, labig1int2, 100, 128
+14709, int2lamidtwo01, lamidint2, 40, 0
+14710, int2vgshM3, vgshM3int2, 100, 128
+14711, int2vgshM2, vgshM2int2, 100, 128
+14712, int2Hoose11, lahss2bint2, 30, 128
+14713, int2Hoose16, lahss2aint2, 30, 128
+14714, int2Hoose08, vghss1int2, 30, 0
+14715, int2Hoose09_Bits, vghsb3int2, 30, 0
+14716, int2lamid01_rail, masmall3int2, 30, 0
+14717, int2lasmtwo02, lasmall2int2, 50, 128
+14718, int2lasmone04, lasmall1int2, 100, 0
+14719, int2lasmone01, lasmall1int2, 100, 0
+14720, int2lasmone02, lasmall1int2, 100, 0
+14721, 2labigone_bits, labig1int2, 100, 128
+14722, int2Hoose09_Bits2, vghsb3int2, 30, 0
+14723, int2Hoose09_Bits3, vghsb3int2, 30, 0
+14724, int2Hoose09_Bits4, vghsb3int2, 30, 0
+14725, int2lamid01_rail2, masmall3int2, 30, 0
+14726, int2lamid01_rail3, masmall3int2, 30, 0
+14727, int2lamid01_rail4, masmall3int2, 30, 0
+14728, int2labig302, labig3int2, 40, 128
+end
+tobj
+end
+path
+end
+2dfx
+14700, 5.87317, -2.26599, -0.00170898, 5, 3, 5, 6, 3, -90, 2, 0, 1, 25, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14700, -5.22214, -1.91321, -0.00170898, 5, 4, 4, 7, 3, 90, 2, 0, 1, 25, -1, -1, -1, -1, 1, 3, -1, -1, 1, 3, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14700, -4.71582, 4.93652, -0.00170898, 5, 2, 8, 8, 3, 90, 3, 0, 1, 25, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14700, 2.95276, 8.03259, 0.0539551, 5, 3, 7, 5, 3, 1.00179e-005, 2, 0, 1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14701, -8.54074, 2.06335, 0.00512695, 5, 4, 7, 7, 4, 90, 2, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14701, 7.1138, 8.03552, -0.104614, 5, 2, 10, 10, 4, 0, 4, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 3, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14701, 6.05411, -5.79626, -0.020752, 5, 3, 8, 7, 4, -90, 5, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 3, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14701, -6.95047, -5.68665, -0.0847168, 5, 3, 8, 8, 4, 90, 4, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14702, 9.39464, -8.51526, -2.30823, 5, 4, 10, 8, 4, -90, 7, 0, 3, 50, -1, -1, -1, -1, -1, -1, -1, -1, 4, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14702, -7.78947, -9.04688, -2.30786, 5, 2, 8, 11, 4, 90, 6, 0, 3, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14702, -6.30151, -0.784058, -2.30579, 5, 3, 7, 8, 4, 90, 4, 0, 3, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14702, 2.73294, 8.97021, 1.85681, 5, 3, 6, 8, 4, 0, 4, 0, 3, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14702, -6.33223, -5.40955, 1.84033, 5, 3, 8, 8, 4, 90, 4, 0, 3, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 1, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14703, -7.79645, -9.05518, -2.30786, 5, 2, 8, 11, 4, 90, 6, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14703, -6.3721, -5.91504, 1.91956, 5, 3, 7, 8, 4, 90, 4, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 3, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14703, -6.38776, -0.838867, -2.26038, 5, 3, 7, 8, 4, 90, 4, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14703, 2.68411, 8.52429, 1.79675, 5, 3, 8, 7, 4, 0, 5, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14703, 9.3877, -8.50806, -2.30823, 5, 4, 10, 8, 4, -90, 7, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14706, 10.9753, -2.37488, -1.724, 5, 3, 6, 8, 3, -90, 3, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 3, 5, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14706, 10.9753, 4.81494, -1.724, 5, 3, 6, 8, 3, -90, 4, 0, 1, 75, -1, -1, -1, -1, -1, -1, 2, 4, 3, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14706, 0.23912, 4.51025, -1.724, 5, 2, 7, 12, 3, 0, 4, 0, 1, 75, 9, 11, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14706, 3.2242, 5.47949, 1.90649, 5, 3, 6, 7, 3, -90, 3, 0, 1, 75, -1, -1, -1, -1, -1, -1, 2, 4, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14706, -8.1086, 6.96704, -1.69336, 5, 4, 7, 7, 3, 0, 2, 0, 1, 75, -1, -1, -1, -1, 4, 6, -1, -1, 3, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14707, 1.09006, -15.8915, -3.05884, 5, 4, 11, 6, 3, 180, 8, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14707, 1.76637, 12.4399, -3.10205, 5, 3, 9, 6, 3, 1.00179e-005, 5, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14707, -8.08574, 12.4399, -3.10205, 5, 3, 9, 6, 3, 1.00179e-005, 5, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14707, 1.57993, -8.15698, -3.09668, 5, 2, 8, 10, 3, -90, 3, 0, 1, 75, 7, 9, -1, -1, 1, 3, 0, 7, -1, -1, 4, 10, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14707, 0.181213, -1.49744, 1.19617, 5, 3, 5, 8, 3, -90, 3, 0, 1, 75, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14707, 0.172791, -7.53552, 1.21069, 5, 3, 8, 5, 3, 2.00358e-005, 5, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14708, 3.95972, -2.38426, 3.76489, 5, 3, 6, 7, 3, -90, 2, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14708, 3.97351, -7.01091, -0.259766, 5, 3, 6, 7, 3, -90, 2, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14708, 3.95972, 6.20541, 3.78528, 5, 3, 6, 7, 3, -90, 3, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14708, -5.57361, 7.16089, 3.74548, 5, 3, 8, 6, 3, 90, 5, 0, 1, 75, 2, 4, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14708, -5.14392, 2.02762, -0.259766, 5, 4, 8, 5, 3, 90, 4, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 3, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14708, 4.58069, 9.69432, -0.253296, 5, 2, 6, 7, 3, -90, 3, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14709, -2.34172, 6.06873, 0.0249023, 5, 2, 6, 8, 3, 0, 4, 0, 1, 25, -1, -1, -1, -1, 5, 7, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14709, 3.79704, 7.55591, 0.0249023, 5, 4, 6, 5, 3, 0, -1, 0, 1, 25, 2, 4, -1, -1, -1, -1, -1, -1, 3, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14709, 3.79245, 0.929321, 0.0249023, 5, 3, 6, 6, 3, -90, 4, 0, 1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 3, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14710, -1.41849, 2.3844, -0.00732422, 5, 2, 10, 7, 3, 0, 6, 0, -1, 50, -1, -1, 6, 8, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14710, -8.41058, -4.94958, 0.0345459, 5, 3, 8, 6, 3, 0, 5, 0, -1, 50, -1, -1, -1, -1, -1, -1, 1, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14710, -0.922974, 9.35352, 0.000488281, 5, 4, 6, 7, 3, 90, -1, 0, -1, 50, 1, 3, -1, -1, -1, -1, -1, -1, 2, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14710, 4.96347, -8.88904, 0.0350342, 5, 3, 6, 7, 3, -180, 3, 0, -1, 50, -1, -1, -1, -1, -1, -1, 3, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14711, -4.90665, -1.73584, -0.0526123, 5, 3, 6, 7, 3, 180, 3, 0, -1, 25, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14711, 2.8425, 0.876099, -0.098999, 5, 2, 8, 9, 3, 180, 4, 0, -1, 25, -1, -1, 1, 5, -1, -1, 4, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14711, 2.81458, -8.67078, 0.0148926, 5, 4, 8, 8, 3, 90, -1, 0, -1, 25, -1, -1, -1, -1, 1, 5, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14712, -0.356659, 9.70337, -0.0474854, 5, 3, 7, 6, 3, 0, 3, 0, -1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 2, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14712, 4.65869, 2.90723, -0.0622559, 5, 4, 6, 6, 3, -90, 4, 0, -1, 25, -1, -1, -1, -1, 1, 4, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14712, 4.5864, -3.9425, -0.0426025, 5, 2, 7, 7, 3, 0, 2, 0, -1, 25, -1, -1, 1, 4, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14713, 9.5177, 4.15955, -0.2948, 5, 4, 6, 6, 3, -90, 4, 0, -1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14713, 9.54077, -1.6637, -0.275146, 5, 3, 5, 6, 3, -90, 2, 0, -1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 1, 3, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14713, 0.683624, 0.99353, -0.280029, 5, 2, 9, 6, 3, 90, 2, 0, -1, 25, -1, -1, 6, 8, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14714, -4.16644, -4.64795, -0.258545, 5, 3, 7, 5, 3, 90, 2, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 1, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14714, -2.31122, 6.83728, -0.276733, 5, 2, 9, 7, 3, 0, 7, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14714, 6.89322, -5.99902, -0.29541, 5, 3, 6, 9, 3, -90, 3, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 1, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14714, 5.3486, 2.78076, -0.279663, 5, 4, 10, 6, 3, -90, 7, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 6, 8, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14717, -1.28952, -4.24394, -0.206055, 5, 2, 8, 7, 3, 180, 6, 0, 1, 25, 1, 3, -1, -1, -1, -1, -1, -1, 1, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14717, 1.2744, 5.415, -0.226563, 5, 3, 6, 6, 3, -90, 3, 0, 1, 25, -1, -1, -1, -1, -1, -1, 1, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14718, 4.14513, -1.1803, 1.52185, 5, 2, 6, 7, 3, 0, 2, 0, -1, 25, -1, -1, -1, -1, 2, 4, -1, -1, 1, 5, -1, -1, 3, -48, 1, 2, 0, 0, 1, 2, 0, 5, 1, 2
+14718, 10.9713, -2.66443, 1.52185, 5, 3, 6, 6, 3, -90, 2, 0, -1, 25, -1, -1, -1, -1, -1, -1, 1, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+end
+anim
+end
+txdp
+end
+objs
+14735, crackhoose, Newcrak, 100, 0
+14736, AH_chiller2, whorerooms, 100, 0
+14737, whorepix, whorewallstuff, 100, 0
+14738, brothelbar, whorebar, 100, 0
+14739, whorefurn, whorebits, 100, 4
+14740, ryblinds, rywins, 100, 0
+14741, rykitunit, ryfurn2, 30, 0
+14742, ryders_wall_stuf, mp3, 30, 4
+14743, rydhall, ryhall, 100, 0
+14744, rybathroom, rybath, 100, 0
+14745, rybatharse01, rystuff, 30, 0
+14746, rylounge, rylounge, 100, 0
+14747, curses04, sfhsm1bits, 30, 0
+14748, sfhsm1, sfhsm1, 30, 0
+14749, sfhsm1lights, sfhsm1, 30, 0
+14750, sfhsm2, sfhsm2, 30, 0
+14751, sfhsm2bits, sfhsm2bits, 30, 4
+14752, curses02, sfhsm1, 30, 0
+14753, sfhsb2curts, sfhsb3bits, 30, 4
+14754, bigsanfranhoose, sfhsb3, 30, 0
+14755, shite, sfhss2, 30, 0
+14756, shitlobby, smallsfhs, 30, 0
+14757, sfmansionbits, sfhsb2bits, 30, 4
+14758, sfmansion1, sfmansion1, 100, 128
+14759, sfhsm03, sfhsmedium1, 30, 128
+14760, Object03, sfhosemed2, 30, 0
+14761, ryshadroom, ryshadow, 100, 4
+14762, arsewinows, rywins, 100, 0
+14764, ballustrades, sfrails, 100, 4
+14765, lacrakbulb, Newcrak, 100, 64
+end
+tobj
+14763, sweetsdaylight02, ryslites, 100, 4, 6, 21
+end
+path
+end
+2dfx
+14748, 1.95679, -6.52638, 0.00927734, 5, 3, 6, 6, 4, 180, 3, 0, -1, 50, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14748, -8.56079, -1.72457, -0.000610352, 5, 3, 8, 6, 4, 90, 6, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14748, 2.00549, 4.20187, -0.487793, 5, 4, 6, 8, 3, 0, 2, 0, -1, 50, 2, 5, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14748, -5.97986, 5.87017, 0.00842285, 5, 2, 9, 7, 4, 0, 7, 0, -1, 50, -1, -1, -1, -1, 0, 3, 3, 5, 4, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14750, 4.21917, -1.24878, -4.4707, 5, 2, 7, 8, 4, -1.36604e-005, 4, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14750, -5.34553, -0.00268555, -4.4707, 5, 4, 6, 8, 4, 90, 4, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14750, -1.01025, -0.0744629, -0.010376, 5, 3, 8, 6, 4, 0, 7, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14754, 4.98312, -4.07788, -1.93176, 5, 2, 8, 7, 4, -90, 5, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 1, 8, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14754, 5.48883, 6.23035, 2.58081, 5, 3, 10, 8, 4, -90, 6, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 0, 8, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14754, -5.65273, 6.98975, -1.93176, 5, 4, 8, 6, 4, 90, 2, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14754, -7.87273, 9.33118, 2.57739, 5, 3, 8, 6, 4, 90, 2, 0, 1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14755, 1.35994, 19.7228, 0.821045, 5, 2, 9, 8, 4, 0, 3, 0, -1, 25, -1, -1, -1, -1, 3, 7, 2, 6, 1, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14755, 9.15862, 19.7252, 0.805176, 5, 4, 8, 6, 4, -90, 3, 0, -1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 3, 5, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14756, -1.8988, -5.81881, -0.0196533, 5, 2, 9, 7, 4, -180, 6, 0, -1, 25, 4, 7, -1, -1, -1, -1, -1, -1, 4, 8, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14756, 5.98158, -6.29014, 0.0273438, 5, 4, 8, 6, 4, -90, 5, 0, -1, 25, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14758, 0.766846, 17.952, 0.111694, 5, 3, 8, 4, 4, -90, 6, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14758, 0.698074, 19.2399, 4.64282, 5, 3, 12, 5, 4, 0, 6, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 12, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14758, 10.8999, 19.2267, 4.64282, 5, 3, 8, 5, 4, 0, 4, 0, -1, 75, -1, -1, -1, -1, -1, -1, -1, -1, 2, 8, 0, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14758, 10.9527, 8.09937, 4.64282, 5, 3, 8, 8, 4, -180, 4, 0, -1, 75, -1, -1, 1, 3, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14758, 10.4124, 6.01965, 0.147461, 5, 2, 10, 7, 4, -90, 6, 0, -1, 75, -1, -1, -1, -1, -1, -1, 3, 5, 1, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14759, 5.35532, -0.0513916, -4.53479, 5, 4, 6, 8, 4, -90, 2, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14759, -4.07849, -1.73413, -4.4917, 5, 2, 9, 7, 4, -2.73208e-005, 4, 0, -1, 50, -1, -1, -1, -1, 5, 7, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14759, 0.494843, -0.0350342, 0.0715332, 5, 3, 9, 6, 4, 0, 2, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14760, -8.50287, 0.106201, 4.5426, 5, 3, 8, 6, 4, 180, 7, 0, -1, 50, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14760, -12.3181, 1.26331, 0.0161133, 5, 2, 8, 8, 4, 180, 2, 0, -1, 50, 4, 8, -1, -1, -1, -1, -1, -1, -1, -1, 2, 6, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+14760, -4.09811, 0.0090332, 0.0161133, 5, 4, 6, 8, 4, -90, 4, 0, -1, 50, -1, -1, -1, -1, -1, -1, -1, -1, 2, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+end
+anim
+end
+txdp
+end
+objs
+14770, int_brothelseats, genintgenintint3, 100, 0
+14771, int3int_brothel, int_brothelint3, 100, 0
+14772, int3int_LOW_TV, int_brothelint3, 30, 0
+14773, int3int_brothel03, int_brothelint3, 100, 0
+14774, int_5kb_flykiller, int_brothelint3, 100, 0
+14775, int3int_brothel04, int_brothelint3, 100, 0
+14776, int3int_carupg_int, genintINTCARint3, 100, 4
+14777, int_5weecasino, int_casinoint3, 100, 0
+14778, int_boxing02, intring_gymint3, 40, 0
+14779, int_boxing03, intring_gymint3, 30, 0
+14780, in_bxing04, Lring_gmint3, 30, 4
+14781, in_bxing05, Lring_gmint3, 30, 4
+14782, int3int_boxing30, intring_gymint3, 30, 0
+14783, int3int_kbsgarage, intgarage2aint3, 150, 4
+14784, genint_warehs, genintwarehsint3, 150, 0
+14785, gen_otb, gen_offtrackINT, 80, 0
+14786, ab_sfGymBeams1, ab_sfGymBeams, 100, 0
+14787, ab_sfGymBits02a, ab_sfGymBits02, 100, 0
+14788, ab_sfGymBits01a, ab_sfGymBits01, 100, 0
+14789, ab_sfGymMain1, ab_sfGymMain, 100, 0
+14790, ab_sfGymBits03a, ab_sfGymBits02, 100, 0
+14791, a_vgsGymBoxa, L_vgGyBox, 30, 4
+14792, ab_vgsGymBits01a, ab_vgsGymBits01, 100, 0
+14793, ab_vegasGymLitesa, ab_vegasGymLites, 40, 0
+14794, ab_vegasGymMain2, ab_vegasGymMain, 100, 0
+14795, genint3_smashtv, smashtv, 150, 0
+14796, int_kbsgarage05b, genintintgarage2, 100, 0
+14797, int_kbsgarage3b, genintintgarage3b, 100, 0
+14798, int_kbsgarage3, int_kbsgarage3, 100, 4
+14799, otb_glass, gen_offtrackINT, 50, 4
+14800, gen_otb_bits, gen_otb_bits, 100, 0
+14801, Bdups_main, Lee_BdupsMain, 100, 0
+14802, BDups_interior, Lee_Bdupsflat, 100, 0
+14803, BDupsNEW, BDupsNew, 50, 0
+14804, BDups_plant, BDupsNew, 50, 4
+14805, BDupsNew_int, BDupsfurn, 50, 0
+14806, BDupshifi, BDupshifi, 50, 0
+14807, BDupslight01, BDupslight, 50, 0
+14808, Strip2_Building, Lee_Strip2, 50, 0
+14809, Strip2_Platforms, Lee_Strip2, 50, 0
+14810, Strip2_Tables, Lee_Strip2, 50, 0
+14811, Strip2_neon, Lee_Strip2_1, 50, 4
+14812, StudioHall_frames, LEE_StudHall, 50, 0
+14813, StudioHall_Furn, LEE_StudHall, 50, 0
+14814, StudioHallBuild, LEE_StudHall, 50, 0
+14815, Whhouse_main, WHore_main, 100, 0
+14816, Whhouse_furn, WHore_furn, 100, 0
+14817, Whhouse_Rms, WHore_Rms, 100, 0
+14818, mc_straps, starps_ext, 100, 0
+14819, OG_Door, straps_int, 100, 0
+14820, dj_stuff, mixkb1, 100, 0
+14821, mc_straps_int, straps_int, 100, 0
+14822, Gym2_doorway, ab_sfGymMain, 100, 0
+14823, Gym3_doorway, ab_sfGymMain, 100, 0
+14824, Gym1_doorway, ab_sfGymMain, 100, 0
+14825, int_boxing07, genintint2_gym, 60, 0
+14826, int_kbsgarage2, genintintgarage2a, 150, 0
+14827, ab_sfGymBits01a2, ab_sfGymBits01, 100, 0
+14828, LM_strip2Priv, Lee_Strip2, 50, 0
+14829, strip_signs, Lee_StripClub1, 70, 4
+14830, strip_lights, Lee_StripClub1, 70, 0
+14831, LM_stripbar, Lee_StripClub1, 70, 0
+14832, LM_stripCorner, Lee_StripClub, 70, 0
+14833, LM_stripchairs1, Lee_StripClub, 70, 0
+14834, LM_stripplant, Lee_StripClub, 70, 4
+14835, LM_stripColumns, Lee_StripClub, 70, 0
+14836, LM_strippoles, Lee_StripClub, 70, 0
+14837, LM_stripchairs, Lee_StripClub, 70, 0
+14838, int_strip_club, Lee_StripClub, 70, 0
+14839, LM_stripPriv, Lee_StripPriv, 70, 0
+14840, Bdups_graf, Lee_BdupsMain, 100, 0
+14841, Lee_gymers, L_gymers, 30, 4
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
+objs
+14842, int_policeA07, genintintpoliceA, 100, 4
+14843, int_policeA01, genintintpoliceA, 100, 4
+14844, int_policeA02, genintintpoliceA, 100, 0
+14845, int_policeA03, int_policeA03a, 100, 0
+14846, int_ppol, genintintpoliceB, 150, 0
+14847, mp_sfpd_big, mp_policeSF, 50, 0
+14848, mp_sfpd_stairs1, mp_policeSF, 50, 0
+14849, mp_sfpd_lights1, mp_policeSF, 50, 0
+14850, mp_sfpd_obj1, mp_policeSF, 50, 0
+14851, mp_sfpd_signa, mp_policeSF, 50, 0
+14852, mp_sfpd_win1, mp_policeSF, 50, 0
+14853, veg_pol_main2, gen_pol_vegas, 60, 0
+14854, countera, gen_pol_vegas, 60, 0
+14855, counterb, gen_pol_vegas, 60, 0
+14856, cellsa, gen_pol_vegas, 50, 4
+14858, veg_pol_main1, gen_pol_vegas, 60, 0
+14859, coochie-room, gf1, 50, 0
+14860, coochie-posters, gf1, 50, 0
+14861, choochie-bed, gf1, 50, 0
+14862, headboard, gf1, 50, 0
+14863, clothes, gf1, 50, 4
+14864, shoes, gf1, 50, 0
+14865, bobbi-room01, gf2, 50, 0
+14866, bobbie-bed01, gf2, 50, 0
+14867, bobbie-cupboards, gf2, 50, 0
+14868, pennants01, gf2, 50, 4
+14869, bobbie-table, gf2, 50, 0
+14870, pompom01, gf2, 50, 0
+14871, Kylie_barn, gf3, 50, 0
+14872, Kylie_logs, gf3, 50, 0
+14873, Kylie_hay, gf3, 50, 0
+14874, Kylie_stairs, gf3, 50, 0
+14875, Kylie_hay1, gf3, 50, 0
+14876, michelle-garage, gf4, 50, 0
+14877, michelle-stairs, gf4, 50, 0
+14878, michelle-barrels, gf4, 50, 0
+14879, michelle-bits, gf4, 50, 0
+14880, michelle-bed01, gf4, 50, 0
+14881, barbara-cop, gf5, 100, 0
+14882, barb-pipes, gf5, 100, 0
+14883, prison-gates, gf5, 100, 4
+14885, Vegas-signs1, gen_pol_vegas, 60, 0
+14886, polvegsigns1, gen_pol_vegas, 60, 0
+14887, polvegsigns3, gen_pol_vegas, 60, 0
+14888, Millie-headboard, gf6, 50, 0
+14889, Millie-room, gf6, 50, 0
+14890, millie-vibrators, gf6, 30, 0
+14891, millie-swing, gf6, 100, 4
+14892, mp_sfpd_win2, mp_policeSF, 50, 0
+14893, police1-exit, genintintpoliceB, 20, 0
+14894, police2-exit01, mp_policeSF, 50, 0
+14895, mp_sfpd_obj2, mp_policeSF, 50, 0
+14896, mp_sfpd_lights2a, mp_policeSF, 50, 0
+14897, mp_sfpd_lights1a, mp_policeSF, 50, 0
+14898, int_policeA03a, int_policeA03a, 100, 0
+14900, police3-exit01, mp_policeSF, 50, 0
+14901, police3-exit02, mp_policeSF, 50, 0
+14902, veg_pol_window, gen_pol_vegas, 100, 4
+14903, mp_sfpd_lights2, mp_policeSF, 100, 0
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
+objs
+18000, ammunationwwws01, genintamm, 100, 4
+18001, int_barberA07, genintintbarberA, 20, 4
+18002, int_barberA02, genintintbarberA, 20, 4
+18003, int_barberA03, genintintbarberA, 60, 0
+18004, int_barberA05, genintintbarberA, 20, 4
+18005, int_barberA01, genintintbarberA, 30, 0
+18006, int_barberA08, genintintbarberA, 30, 0
+18007, int_barberA12, int_cutbar3, 40, 0
+18008, int_clothingA01, intclothesA, 75, 0
+18009, int_rest_main, genintrestrest1, 100, 4
+18010, int_3rest_lights, genintrestrest2, 30, 128
+18011, int_rest_veg02, genintgtatrees, 30, 132
+18012, int_rest_veg01, genintgeneric, 35, 132
+18013, int_rest_veg3, genintgeneric, 45, 132
+18014, int_rest_veg03, genintgeneric, 45, 132
+18015, int_rest_veg04, genintgeneric, 45, 132
+18016, int_rest_canopy, genintrestrest2, 30, 128
+18017, int_rest_counchs, genintrestrest2, 30, 128
+18018, int_bars, genintintbarB, 100, 0
+18019, int_burger_furn, genintintfastB, 30, 0
+18020, int_6burger_main, genintintfastB2, 50, 0
+18021, int_din_donut_main, genintintfastD, 50, 0
+18022, int_chick_main, genintintfastA, 50, 0
+18023, int_pizzaplace, genintintfastc, 100, 0
+18024, int_clothe_ship, intclotheshiphop, 50, 4
+18025, clothes_sports, genintclothessport, 50, 0
+18026, clothes_shit, SCUMMY, 50, 0
+18027, CJ_BARB_2, CJ_BARB2, 100, 0
+18028, smllbarinterior, CJ_BAR2, 70, 0
+18029, smllrestaurant, genintintsmallrest, 100, 0
+18030, GAP, GAP, 100, 0
+18031, clothesexl, CJ_EXP, 100, 0
+18032, range_xtras2, range_xtras2, 30, 0
+18033, munation_main, munation1, 50, 0
+18034, CJ_AMMUN1_EXTRA, CJ_AMMUN_EXTRA, 100, 4
+18035, munation_xtras2, munation_xtras2, 30, 0
+18036, range_main, range_main, 60, 0
+18038, Gun-Shop-Vegas, vegas_munation, 75, 0
+18039, vg_mun_opac2, vg_mun_extars5, 30, 0
+18040, vg_mun_xtras4, vg_xtras1, 30, 0
+18041, vg_mun_xtras3, CJ_AMMUN_EXTRA, 50, 0
+18042, gun_counter09, vg_mun_counter, 30, 0
+18043, CJ_AMMUN_BITS, posters, 100, 0
+18044, CJ_AMMUN3_EXTRA, CJ_AMMUN_EXTRA, 100, 0
+18045, mp_ammu01, gen_munation, 30, 0
+18046, mp_ammu03, gen_mun_xtra1, 30, 0
+18047, mpgun_counter06, gen_mun_counter, 30, 4
+18048, mp_ammu02, gen_mun_xtars2, 30, 4
+18049, ammu_twofloor, ammu_twofloor, 50, 0
+18050, range_opac01, ammu_2flrprops, 50, 0
+18051, range_xtras03, ammu_2flrprops, 50, 0
+18052, munation_xtras03, ammu_2flrprops, 50, 0
+18053, munation_xtras04, ammu_2flrprops, 50, 0
+18054, munation_xtras05, ammu_2flrprops, 50, 4
+18055, smllrestseats, genintsmlrst_split, 100, 0
+18056, mp_dinerbig, mp_diner1, 50, 0
+18057, table-plain, mp_diner1, 50, 0
+18058, mp_dinersmall, mp_diner2, 50, 0
+18059, tables, mp_diner2, 50, 0
+18060, big_seats, mp_diner2, 50, 0
+18061, condiments07, mp_diner2, 50, 0
+18062, ab_sfAmmuItems01, ab_sfAmmuItems01, 50, 0
+18063, ab_sfAmmuItems02, ab_sfAmmuItems02, 50, 0
+18064, ab_sfAmmuUnits, ab_sfAmmuUnits, 50, 0
+18065, ab_sfAmmuMain, ab_sfAmmuMain, 50, 0
+18066, posterv, genintclothessport, 50, 0
+18067, blood-splat, intclothes_acc, 75, 4
+18068, clothes-spot, intclotheshiphop, 50, 0
+18069, clothes_sports2, genintclothessport, 50, 0
+18070, GAP_COUNTER, GAP, 100, 0
+18071, Gap_Shadow, GAP, 100, 4
+18072, GAP_WINDOW, gap, 100, 0
+18073, Sub_shadow, intclotheshiphop, 50, 68
+18074, Donut_rail, genintintfastD, 50, 0
+18075, lightD, genintintfastD, 50, 0
+18077, din_donut_furn, dinerseat3b, 100, 0
+18078, CJ_BARB_2_acc, CJ_BARB2, 100, 0
+18079, BARB_CURTAIN, CJ_BARB2, 100, 4
+18080, DONUT_BLINDS, CHICK_BLIND, 50, 2097280
+18081, CJ_AB_Barber2_2, cj_barb, 50, 0
+18082, CJ_Barber2, cj_barb, 50, 0
+18083, CJ_Barber2_1, cj_barb, 50, 0
+18084, BARBER_BLINDS, cj_barb, 50, 2097156
+18085, Object01hjk, cj_barb, 50, 4
+18086, B_Lights, cj_barb, 50, 0
+18088, cj_changing_room, CJ_CHANGE_ROOM, 50, 0
+18089, DISCO_FENCE, genintintbarB2, 50, 4
+18090, Bar_BAR1, genintintbarB, 50, 0
+18091, CJ_BAR_2_DETAILS, CJ_BAR2, 50, 4
+18092, ammun3_counter, ammu_twofloor, 50, 0
+18094, CJ_SWEATER_F_71, intclothesA2, 100, 0
+18095, BARBER_BLINDS02, cj_barb, 50, 2097156
+18098, BARBER_BLINDS03, cj_barb, 50, 2097156
+18099, cj_RUBBISH, rubb, 50, 4
+18100, cj_RUBBISH01, rubb, 50, 4
+18101, cj_RUBBISH02, rubb, 50, 4
+18104, CJ_AMMUN_BITS1, CJ_AMMUN_EXTRA, 100, 0
+18105, CJ_AMMUN5_EXTRA, CJ_AMMUN_EXTRA, 100, 4
+18109, CJ_AMMUN4_EXTRA, CJ_AMMUN_EXTRA, 100, 4
+18112, sub_signs, intclotheshiphop, 50, 68
+end
+tobj
+18076, SHAD_1, SCUMMY, 50, 4, 6, 21
+18087, DONUT_BLINDS2, CHICK_BLIND, 50, 2097284, 6, 21
+18093, LIGHT_SHARD_, cj_barb, 50, 2097156, 6, 21
+18096, LIGHT_SHARD_06, cj_barb, 50, 2097156, 6, 21
+18097, LIGHT_SHARD_07, cj_barb, 50, 2097156, 6, 21
+end
+path
+end
+2dfx
+end
+anim
+18102 ,Light_box1 ,cj_dl2 ,gen_int5 ,50 ,2097284
+end
+txdp
+end
+objs
+15025, genmotelfurn_sv, savegenmotel, 15, 0
+15026, imy_roomfurn12_sv, savegenmotel, 18, 0
+15027, immy_clothes_sv, savegenmotel, 10, 4
+15028, genmotel2sh_sv, savegenmotel, 10, 0
+15029, genmotel2_sv, savegenmotel, 100, 0
+15030, genmotel_sv, savegenmotel, 100, 0
+15031, lasmall1_sv, lasmallsave, 100, 0
+15032, lasmallfurn_sv, labits, 100, 0
+15033, vegashotel_sv, vegassavesmal, 100, 0
+15034, hotelgen_sv, genhotelsave, 100, 0
+15035, kb_bed_test2_sv, vegassavesmal, 30, 0
+15036, kit_cab_washin_sv, lasmallkitch, 100, 0
+15037, MED_DINNING_2_sv, lasmalldesk, 100, 0
+15038, Plant_Pot_3_sv, genhotelsave, 100, 0
+15039, mrk_bed02_sv, genhotelsave, 30, 0
+15040, cuntbits, cuntcuts, 30, 2
+15041, cunthouse, bigsfsave, 30, 0
+15042, newhouse1, svsfsm, 30, 0
+15043, svcuntflorday, bigsfsave, 30, 4
+15046, countrysavehouse, svcunthoose, 30, 128
+15047, svvgmdshadfloor, svvgmd, 30, 4
+15048, LABIGSAVEHOUse, labigsave, 30, 0
+15049, svlabigkitchshad, svlabig, 30, 4
+15050, svlabigbits, svlabigbits, 30, 4
+15051, svlasmshad, lasmallsave, 30, 4
+15052, svsfsmshad, svsfsmbits, 30, 4
+15053, bigniceveghotel, vghotelnice, 30, 0
+15054, svvgmedhoose, savesfmid, 40, 0
+15055, savelamid, svlamid, 40, 0
+15056, svsfsmshadfloor2, svsfsm, 30, 4
+15057, bihotelshad, vghotelnice, 30, 4
+15058, midvegsavehouse, svvgmid, 50, 0
+15059, labihalfhouse, labigsave, 30, 0
+15060, svsfmdshadflr1, vgsvmdshad, 100, 4
+15061, svlamidshad, lamidsaveshad, 30, 4
+15062, lamidshadflr, lamidsaveshad, 30, 4
+15063, svmidsavebits, svbits, 30, 4
+15064, svrails, svrails, 100, 4
+end
+tobj
+15044, lamidshadfloor, savesfmid, 40, 4, 6, 21
+15045, bigLAshadow, labigshadow, 30, 4, 6, 21
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
+objs
+13590, kickbus04, kickstart, 299, 0
+13591, kickcar28, kickstart, 299, 0
+13592, loopbig, kickstart, 299, 0
+13593, kickramp03, kickstart, 299, 0
+13594, fireyfire, kickstart, 299, 0
+13595, stand02, stadstunt, 299, 6
+13596, destruct04, stadstunt, 299, 6
+13597, destruct05, stadstunt, 299, 6
+13598, stand03, destructo, 299, 4
+13599, standblack04, standext, 299, 0
+13600, destruct06, destructo, 299, 0
+13601, destruct07, destructo, 299, 0
+13602, thebolla06, ovalsurround, 299, 4
+13603, stad_tag, stad_tag, 100, 0
+13604, kickramp05, stad_tag, 100, 0
+13605, destruct1, sumo, 299, 0
+13606, standblack02, sumo, 299, 0
+13607, ringwalls, sumostad, 299, 0
+13608, sumoring, sumoback, 299, 0
+13609, supports, sumostad, 299, 0
+13610, stand04, sumostands, 299, 4
+13611, thebowl13, stadstunt, 299, 0
+13612, stuntman03, stadstunt, 299, 0
+13613, thebowl11, stadstunt, 299, 0
+13614, thebowl12, stadstunt, 299, 0
+13615, thebowl10, stadstunt, 299, 0
+13616, thebolla04, stadstunt, 299, 0
+13617, thebowl14, stadstunt, 299, 0
+13618, thebowl16, stadstunt, 299, 0
+13619, thebowl17, stadstunt, 299, 0
+13620, thebowl15, stadstunt, 200, 0
+13621, thebolla03, stadstunt, 299, 0
+13622, sumofence, sumoback, 299, 4
+13623, midringfence, sumoback, 299, 4
+13624, inner, innertrak, 200, 0
+13625, stands, crowds, 299, 4
+13626, 8road2, road, 200, 0
+13627, stadoval, inneroval, 299, 0
+13628, 8stad, 8stad, 200, 2
+13629, 8screen01, innertrack, 200, 0
+13630, 8screen, innertrak, 200, 0
+13631, dirtstad, dirtstad, 299, 2
+13632, dirtcrowds, stands, 299, 6
+13633, dirtouter01, dirtouter, 299, 6
+13634, dirtstad02, kickarse, 299, 6
+13635, therocks10, kickstart, 299, 0
+13636, logramps, kickstart, 299, 0
+13637, tuberamp, kickstart, 299, 0
+13638, stunt1, kickstart, 299, 0
+13639, ramparse, kickstart, 299, 0
+13640, arse, kickstart, 299, 0
+13641, kickramp04, kickstart, 299, 0
+13642, rings, kickstart, 299, 0
+13643, logramps02, kickstart, 299, 0
+13644, steps, kickstart, 299, 0
+13645, kickramp06, kickstart, 299, 0
+13646, ramplandpad, kickstart, 299, 0
+13647, wall1, kickstart, 299, 0
+13648, wall2, kickstart, 299, 0
+13649, ramplandpad01, kickstart, 299, 0
+13650, kickcrowd01, kickarse, 299, 6
+13651, otunnel, stadstunt, 299, 0
+13652, oroadbit, stadstunt, 299, 0
+13653, innerfence, stadstunt, 299, 4
+13654, darkpoly, drkpoly, 200, 4
+13655, bridge, bridge, 200, 0
+13656, fuckknows, ovalcube, 299, 4
+13657, bit, kickstart, 299, 0
+13658, bit01, kickarse, 299, 4
+13659, 8bar5, 8bars, 299, 4
+13660, 8track1, road, 299, 0
+13661, cockbars, 8bars, 299, 4
+13662, dirtcock, dirtrack, 299, 0
+13663, dirtfences, dirtrack, 299, 4
+13664, dirtroad, dirtrack, 299, 0
+13665, dirtfences2, dirtrack, 299, 4
+13666, loopwee, kickstart, 299, 0
+13667, monkeyman, dirtstad, 299, 2
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
+objs
+4240, sbsbedlaw2, seabed, 299, 128
+4241, sbsbed4law2, seabed, 299, 128
+4242, sbsbed5law2, seabed, 299, 128
+4243, sbsbed8law2, seabed, 299, 128
+4244, sbsbed9law2, seabed, 299, 128
+4245, sbsbed1law2, seabed, 299, 128
+4246, sbsbed3law2, seabed, 299, 128
+4247, sbsbed6law2, seabed, 299, 128
+4248, sbsbed7law2, seabed, 299, 128
+4249, sbsbed91law2, seabed, 299, 128
+4250, sbcne_seafloor01, seabed, 299, 128
+4251, sbcne_seafloor02, seabed, 299, 128
+4252, sbcne_seafloor03, seabed, 299, 128
+4253, sbcne_seafloor05, seabed, 299, 128
+4254, sbCE_groundPALO09, seabed, 299, 128
+4255, sbcne_seafloor04, seabed, 299, 128
+4256, sbcne_seafloor06, seabed, 299, 128
+4257, sbseabed_sfe03, seabed, 299, 128
+4258, sbseabed_sfe05, seabed, 299, 128
+4259, sbseabed_sfe01, seabed, 299, 128
+4260, sbseabed_sfe69, seabed, 299, 128
+4261, sbseabed_SFN02, seabed, 299, 128
+4262, sbseabed_SFN03, seabed, 299, 128
+4263, sbseabed_SFNcunt, seabed, 299, 128
+4264, sbseabed1_SFW, seabed, 299, 128
+4265, sbseabed2_SFW, seabed, 299, 128
+4266, sbseabed6_SFW, seabed, 299, 128
+4267, sbseabed2_las2, seabed, 299, 128
+4268, sbseabed3_las20, seabed, 299, 128
+4269, sbseabed1_las2, seabed, 299, 128
+4270, sbseabed5_las2, seabed, 299, 128
+4271, sbseabed6las2, seabed, 299, 128
+4272, sbseabed8_las2, seabed, 299, 128
+4273, sbseabed7_las2, seabed, 299, 128
+4274, sbseabed86_las2, seabed, 299, 128
+4275, sbseabed9_las20, seabed, 299, 128
+4276, sbseabed91_las2, seabed, 299, 128
+4277, sbseabed93_LAS, seabed, 299, 128
+4278, sbseabed92_LAS, seabed, 299, 128
+4279, sbseabed94_LAS, seabed, 299, 128
+4280, sbseabed95_LAS, seabed, 299, 128
+4281, sbseabed96_LAS, seabed, 299, 128
+4282, sbseabed97_LAS, seabed, 299, 128
+4283, sbseabed99_LAS, seabed, 299, 128
+4284, sbseabed98_LAS, seabed, 299, 128
+4285, sbseabed81_LAS, seabed, 299, 128
+4286, sbseabed85_LAS, seabed, 299, 128
+4287, sbseabed84_LAS, seabed, 299, 128
+4288, sbseabed83_LAS, seabed, 299, 128
+4289, sbseabed82_LAS, seabed, 299, 128
+4290, sbcs_landbit_46, seabed, 299, 128
+4291, sbcs_landbit_54, seabed, 299, 128
+4292, sbcs_landbit_63, seabed, 299, 128
+4293, sbcs_landbit_72, seabed, 299, 128
+4294, sbcs_landbit_77, seabed, 299, 128
+4295, sbcs_landbit_78, seabed, 299, 128
+4296, sbcs_seabit_new, seabed, 299, 128
+4297, sbcs_seabit1_new, seabed, 299, 128
+4298, sbcs_seabit2_new, seabed, 299, 128
+4299, sbcs_seabit3_new, seabedcs, 299, 128
+4300, sbcs_seabit4_new, seabedcs, 299, 128
+4301, sbcs_seabit5_new, seabedcs, 299, 128
+4302, sbcs_seabit6_new, seabed, 299, 128
+4303, sbcs_seabit7_new, seabed, 299, 128
+4304, sbcs_seabit8_new, seabed, 299, 128
+4305, sbcs_seabit9_new, seabed, 299, 128
+4306, sbcs_seabit11_new, seabed, 299, 128
+4307, sbcs_seabit10_new, seabed, 299, 128
+4308, sbcs_seabit12_new, seabed, 299, 128
+4309, sbcs_seabit13_new, seabed, 299, 128
+4310, sbcs_seabit14_new, seabed, 299, 128
+4311, sbcs_seabit15_new, seabed, 299, 128
+4312, sbcs_seabit16_new, seabed, 299, 128
+4313, sbcs_seabit17_new, seabed, 299, 128
+4314, sbseabed_CN01, seabed, 299, 128
+4315, sbseabed_CN03, seabed, 299, 128
+4316, sbseabed_CN04, seabed, 299, 128
+4317, sbcn_seafloor03, seabed, 299, 128
+4318, sbcn_seafloor04, seabed, 299, 128
+4319, sbcn_seafloor01, seabed, 299, 128
+4320, sbcn_seafloor05, seabed, 299, 128
+4321, sbcn_seafloor06, seabed, 299, 128
+4322, sbcn_seafloor07, seabed, 299, 128
+4323, sbxseabed_CN02, seabed, 299, 128
+4324, sbxseabed_CN05, seabed, 299, 128
+4325, sbxseabed_CN06, seabed, 299, 128
+4326, sbxseabed_CN07, seabed, 299, 128
+4327, sbcn_seafloor08, seabed, 299, 128
+4328, sbcn_seafloor09, seabed, 299, 128
+4329, sbcn_seafloor10, seabed, 299, 128
+4330, sbcn2_seafloor01, seabed, 299, 128
+4331, sbcn2_seafloor02, seabed, 299, 128
+4332, sbcn2_seafloor03, seabed, 299, 128
+4333, sbcn2_seafloor04, seabed, 299, 128
+4334, sbvgsEseafloor03, seabed, 299, 128
+4335, sbseabed_05_SFSe, seabed, 299, 128
+4336, sbseabed_10_SFSe, seabed, 299, 128
+4337, sbseabed_09_SFSe, seabed, 299, 128
+4338, sbseabed_08_SFSe, seabed, 299, 128
+4339, sbseabed_07_SFSe, seabed, 299, 128
+4340, sbseabed_11_SFSe, seabed, 299, 128
+4341, sbseabed_03_SFSe, seabed, 299, 128
+4342, sbseabed_02_SFSe, seabed, 299, 128
+4343, sbseabed_01_SFSe, seabed, 299, 128
+4344, sbseabed01_LAW, seabed, 299, 128
+4345, sbvgsSseafloor05, seabed, 299, 128
+4346, sbvgsSseafloor04, seabed, 299, 128
+4347, sbcw_seabed01, roadblkx, 145, 128
+4348, sbcw_seabed02, seabed, 299, 128
+4349, sbcw_seabed03, seabed, 299, 128
+4350, sbcw_seabed04, seabed, 299, 128
+4351, sbcw_seabed05, seabed, 299, 128
+4352, sbcw_seabed06, seabedcs, 299, 128
+4353, sbcuntwland27b, seabed, 299, 128
+4354, sbcuntwland28b, seabed, 299, 128
+4355, sbcuntwland30b, seabed, 299, 128
+4356, sbcuntwland43b, seabedcs, 299, 128
+4357, sbcuntwland44b, seabedcs, 299, 128
+4358, sbcuntwland28bb, seabed, 299, 128
+4359, sbcuntwland30bb, seabed, 299, 128
+4360, sbObject01, seabedcs, 299, 128
+4361, sbObject02, seabedcs, 299, 128
+4362, sbObject03, seabed, 299, 128
+4363, sbObject04, seabed, 299, 128
+4364, sbObject05, seabed, 299, 128
+4365, sbObject06, seabed, 299, 128
+4366, sbObject07, seabed, 299, 128
+4367, sbObject08, seabed, 299, 128
+4368, sbObject09, seabed, 299, 128
+4369, sbObject10, seabed, 299, 128
+4370, sbObject11, seabed, 299, 128
+4371, sbObject12, seabed, 299, 128
+4372, beach04_sv, seabed, 299, 0
+4373, sv_roadscoast01, seabed, 299, 1
+4374, beach04b_sv, seabed, 299, 0
+4375, lodseabed001, seabed, 800, 128
+4376, lodseabed002, seabed, 800, 128
+4377, lodseabed003, seabed, 800, 128
+4378, lodseabed004, seabed, 800, 128
+4379, lodseabed005, seabed, 800, 128
+4380, lodseabed006, seabed, 800, 128
+4381, lodseabed007, seabed, 800, 128
+4382, lodseabed008, seabed, 800, 128
+4383, lodseabed009, seabed, 800, 128
+4384, lodseabed010, seabed, 800, 128
+4385, lodseabed011, seabed, 800, 128
+4386, lodseabed012, seabed, 800, 128
+4387, lodseabed013, seabed, 800, 128
+4388, lodseabed015, seabed, 800, 128
+4389, lodseabed019, seabed, 800, 128
+4390, lodseabed020, seabed, 800, 128
+4391, lodseabed021, seabed, 800, 128
+4392, lodseabed022, seabed, 800, 128
+4393, lodseabed023, seabed, 800, 128
+4394, lodseabed024, seabed, 800, 128
+4395, lodseabed026, seabed, 800, 128
+4396, lodseabed027, seabed, 800, 128
+4397, lodseabed028, seabed, 800, 128
+4398, lodseabed029, seabed, 800, 128
+4399, lodseabed030, seabed, 800, 128
+4400, lodseabed031, seabed, 800, 128
+4401, lodseabed032, seabed, 800, 128
+4402, lodseabed033, seabed, 800, 128
+4403, lodseabed034, seabed, 800, 128
+4404, lodseabed035, seabed, 800, 128
+4405, lodseabed036, seabed, 800, 128
+4406, lodseabed037, seabed, 800, 128
+4407, lodseabed038, seabed, 800, 128
+4408, lodseabed039, seabed, 800, 128
+4409, lodseabed040, seabed, 800, 128
+4410, lodseabed041, seabed, 800, 128
+4411, lodseabed042, seabed, 800, 128
+4412, lodseabed043, seabed, 800, 128
+4413, lodseabed044, seabed, 800, 128
+4414, lodseabed045, seabed, 800, 128
+4415, lodseabed046, seabed, 800, 128
+4416, lodseabed047, seabed, 800, 128
+4417, lodseabed048, seabed, 800, 128
+4418, lodseabed049, seabed, 800, 128
+4419, lodseabed050, seabed, 800, 128
+4420, lodseabed051, seabed, 800, 128
+4421, lodseabed052, seabed, 800, 128
+4422, lodseabed053, seabed, 800, 128
+4423, lodseabed054, seabed, 800, 128
+4424, lodseabed055, seabed, 800, 128
+4425, lodseabed056, seabed, 800, 128
+4426, lodseabed057, seabed, 800, 128
+4427, lodseabed058, seabed, 800, 128
+4428, lodseabed059, seabed, 800, 128
+4429, lodseabed060, seabed, 800, 128
+4430, lodseabed061, seabed, 800, 128
+4431, lodseabed062, seabed, 800, 128
+4432, lodseabed063, seabed, 800, 128
+4433, lodseabed064, seabed, 800, 128
+4434, lodseabed065, seabed, 800, 128
+4435, lodseabed066, seabed, 800, 128
+4436, lodseabed067, seabed, 800, 128
+4437, lodseabed068, seabed, 800, 128
+4438, lodseabed069, seabed, 800, 128
+4439, lodseabed070, seabed, 800, 128
+4440, lodseabed071, seabed, 800, 128
+4441, lodseabed072, seabed, 800, 128
+4442, lodseabed073, seabed, 800, 128
+4443, lodseabed074, seabed, 800, 128
+4444, lodseabed075, seabed, 800, 128
+4445, lodseabed076, seabed, 800, 128
+4446, lodseabed077, seabed, 800, 128
+4447, lodseabed078, seabed, 800, 128
+4448, lodseabed079, seabed, 800, 128
+4449, lodseabed080, seabed, 800, 128
+4450, lodseabed081, seabed, 800, 128
+4451, lodseabed083, seabed, 800, 128
+4452, lodseabed084, seabed, 800, 128
+4453, lodseabed085, seabed, 800, 128
+4454, lodseabed086, seabed, 800, 128
+4455, lodseabed087, seabed, 800, 128
+4456, lodseabed088, seabed, 800, 128
+4457, lodseabed089, seabed, 800, 128
+4458, lodseabed090, seabed, 800, 128
+4459, lodseabed091, seabed, 800, 128
+4460, lodseabed092, seabed, 800, 128
+4461, lodseabed093, seabed, 800, 128
+4462, lodseabed094, seabed, 800, 128
+4463, lodseabed095, seabed, 800, 128
+4464, lodseabed096, seabed, 800, 128
+4465, lodseabed097, seabed, 800, 128
+4466, lodseabed098, seabed, 800, 128
+4467, lodseabed099, seabed, 800, 128
+4468, lodseabed107, seabed, 800, 128
+4469, lodseabed108, seabed, 800, 128
+4470, lodseabed109, seabed, 800, 128
+4471, lodseabed110, seabed, 800, 128
+4472, lodseabed111, seabed, 800, 128
+4473, lodseabed112, seabed, 800, 128
+4474, lodseabed113, seabed, 800, 128
+4475, lodseabed114, seabed, 800, 128
+4476, lodseabed115, seabed, 800, 128
+4477, lodseabed116, seabed, 800, 128
+4478, lodseabed121, seabed, 800, 128
+4479, lodseabed123, seabed, 800, 128
+4480, lodseabed124, seabed, 800, 128
+4481, lodseabed125, seabed, 800, 128
+4482, lodseabed126, seabed, 800, 128
+4483, lodseabed127, seabed, 800, 128
+4484, lodseabed128, seabed, 800, 128
+4485, lodseabed130, seabed, 800, 128
+4486, lodseabed131, seabed, 800, 128
+4487, lodseabed133, seabed, 800, 128
+4488, lodseabed134, seabed, 800, 128
+4489, lodseabed135, seabed, 800, 128
+4490, lodseabed136, seabed, 800, 128
+4491, lodseabed137, seabed, 800, 128
+4492, lodseabed138, seabed, 800, 128
+4493, lodseabed139, seabed, 800, 128
+4494, lodseabed140, seabed, 800, 128
+4495, lodseabed141, seabed, 800, 128
+4496, lodseabed143, seabed, 800, 128
+4497, lodseabed144, seabed, 800, 128
+4498, lodseabed145, seabed, 800, 128
+4499, lodseabed146, seabed, 800, 128
+4500, lodseabed147, seabed, 800, 128
+4501, lodseabed148, seabed, 800, 128
+4502, lodseabed149, seabed, 800, 128
+4503, lodseabed151, seabed, 800, 128
+4504, cuntw_roadblockld, roadblkx, 145, 128
+4505, cuntw_roadblock01ld, roadblkx, 145, 128
+4506, cuntw_roadblock02ld, roadblkx, 145, 128
+4507, cuntw_roadblock03ld, roadblkx, 145, 128
+4508, cuntw_roadblock04ld, roadblkx, 145, 128
+4509, cuntw_roadblock05ld, roadblkx, 145, 128
+4510, sfw_roadblock1ld, barrierblk, 145, 128
+4511, sfw_roadblock2ld, barrierblk, 145, 128
+4512, sfw_roadblock3ld, barrierblk, 145, 128
+4513, sfn_roadblockld, barrierblk, 145, 128
+4514, cn2_roadblock01ld, barrierblk, 145, 128
+4515, cn2_roadblock02ld, barrierblk, 145, 128
+4516, cn2_roadblock03ld, barrierblk, 145, 128
+4517, cn2_roadblock04ld, barrierblk, 145, 128
+4518, CE_Makospan1ld, barrierblk, 145, 128
+4519, CE_Fredbarld, barrierblk, 145, 128
+4520, CE_Fredbar01ld, barrierblk, 145, 128
+4521, CE_Flintwat01ld, roadblkx, 145, 128
+4522, CE_Flintintld, roadblkx, 145, 128
+4523, sfse_roadblock1, barrierblk, 145, 128
+4524, sfse_roadblock3, barrierblk, 145, 128
+4525, sfse_roadblock4, barrierblk, 145, 128
+4526, sfse_roadblock5, barrierblk, 145, 128
+4527, sfse_roadblock2, barrierblk, 145, 128
+4528, lodseabeds01, seabed, 800, 128
+4529, lodseabeds02, seabed, 800, 128
+4530, lodseabeds03, seabed, 800, 128
+4531, lodseabeds04, seabed, 800, 128
+4532, lodseabed027bb, seabed, 800, 128
+4533, sbseabed_SFN03bb, seabed, 299, 128
+4534, loduntwland30b, seabed, 800, 128
+4535, sbseabed_SFN01, seabed, 299, 128
+4536, lodseabed025, seabed, 800, 128
+4537, lodroadscoast02, seabed, 800, 128
+4538, sbCE_grndPALCST05, seabed, 299, 128
+4539, lodseabed017, seabed, 800, 128
+4540, sbcn_seafloor02, seabed, 299, 128
+4541, lodseabed082, seabed, 800, 128
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
+objs
+1700, kb_bed_test1, CJ_BEDS, 30, 0
+1701, kb_bed_test2, CJ_MED_BEDS, 30, 0
+1702, kb_couch06, kb_parker, 100, 0
+1703, kb_couch02, kb_parker, 100, 0
+1704, kb_chair03, kb_parker, 100, 0
+1705, kb_chair04, kb_parker, 100, 0
+1706, kb_couch03, kbcouch1, 100, 0
+1707, kb_couch01, kb_carcouch, 100, 0
+1708, kb_chair02, kbcouch1, 100, 0
+1709, kb_couch08, kbcouch1, 100, 0
+1710, kb_couch07, kbcouch1, 100, 0
+1711, kb_chair01, kbcouch1, 100, 0
+1712, kb_couch05, kbcouch1, 100, 0
+1713, kb_couch04, kbcouch1, 100, 0
+1714, kb_swivelchair1, CJ_OFFICE, 30, 0
+1715, kb_swivelchair2, CJ_OFFICE, 30, 0
+1716, kb_slot_stool, CJ_seating, 30, 0
+1717, telly_low_test, cj_TV, 30, 0
+1718, snesish, cj_electrical, 30, 0
+1719, LOW_CONSOLE, cj_electrical, 30, 0
+1720, rest_chair, CJ_seating, 30, 0
+1721, est_chair1, CJ_OFFICE, 30, 2097152
+1722, off_chairnu, CJ_OFFICE, 30, 2097152
+1723, mrk_seating1, kb_parker, 100, 0
+1724, mrk_seating1b, kb_parker, 100, 0
+1725, mrk_bed1, CJ_MED_BEDS, 30, 0
+1726, mrk_seating2, mrk_couches2, 100, 0
+1727, mrk_seating2b, mrk_couches2, 100, 0
+1728, mrk_seating3, kbcouch1, 100, 0
+1729, mrk_seating3b, kbcouch1, 100, 0
+1730, SWANK_CABINET_3, CJ_FURNITURE, 30, 0
+1731, CJ_MLIGHT3, CJ_LIGHTING, 30, 2097152
+1732, CJ_Juke_Box, CJ_FURNITURE, 30, 0
+1733, CJ_WASHINGMAC, CJ_COMMERCIAL, 30, 0
+1734, CJ_MLIGHT2, CJ_LIGHTING, 30, 2097152
+1735, CJ_EASYCHAIR1, CJ_seating, 30, 0
+1736, CJ_Stags_head, CJ_AMMO, 30, 0
+1737, MED_DINNING_5, CJ_TABLES, 30, 128
+1738, CJ_Radiator_old, CJTEMP, 30, 0
+1739, SWANK_DIN_CHAIR_5, CJ_TABLES, 30, 128
+1740, LOW_CABINET_3, CJ_BED_FURN, 30, 0
+1741, LOW_CABINET_1, CJ_BED_FURN, 30, 0
+1742, Med_BOOKSHELF, CJ_FURNITURE, 30, 0
+1743, MED_CABINET_3, CJ_BED_FURN, 30, 0
+1744, MED_SHELF, CJ_FURNITURE, 30, 0
+1745, MED_BED_3, CJ_MED_BEDS, 30, 0
+1746, SWANK_1_FootStool, CJ_sofa, 30, 0
+1747, LOW_TV_2, cj_TV, 30, 0
+1748, LOW_TV_3, cj_TV, 30, 0
+1749, MED_TV_3, cj_TV, 30, 0
+1750, MED_TV_2, cj_TV, 30, 0
+1751, MED_TV_4, cj_TV, 30, 0
+1752, SWANK_TV_3, cj_TV, 30, 0
+1753, SWANK_COUCH_1, CJ_sofa, 30, 0
+1754, SWANK_SINGLE_1, CJ_sofa, 30, 0
+1755, MED_SINGLE_2, CJ_sofa, 30, 0
+1756, LOW_COUCH_4, CJ_sofa, 30, 0
+1757, LOW_COUCH_5, CJ_sofa, 30, 0
+1758, LOW_SINGLE_4, CJ_sofa, 30, 0
+1759, LOW_SINGLE_1, CJ_sofa, 30, 0
+1760, MED_COUCH_2, CJ_sofa, 30, 0
+1761, SWANK_COUCH_2, CJ_sofa, 30, 0
+1762, SWANK_SINGLE_2, CJ_sofa, 30, 0
+1763, LOW_COUCH_1, CJ_sofa, 30, 0
+1764, LOW_COUCH_2, CJ_sofa, 30, 0
+1765, LOW_SINGLE_2, CJ_sofa, 30, 0
+1766, MED_COUCH_1, CJ_sofa, 30, 0
+1767, MED_SINGLE_1, CJ_sofa, 30, 0
+1768, LOW_COUCH_3, CJ_sofa, 30, 0
+1769, LOW_SINGLE_3, CJ_sofa, 30, 0
+1770, LOW_DINNING_2, CJ_TABLES, 30, 128
+1771, CJ_bunk_bed1, CJ_BEDS, 30, 0
+1772, CJ_HOT_DOG1, CJ_COMMERCIAL, 30, 0
+1773, CJ_COOKER2, CJ_COMMERCIAL, 30, 0
+1774, CJ_Monketshopsign, CJ_COMMERCIAL, 30, 0
+1775, CJ_SPRUNK1, CJ_COMMERCIAL, 30, 0
+1776, CJ_CANDYVENDOR, CJ_COMMERCIAL, 30, 4
+1777, CJ_COOKER1, CJ_COMMERCIAL, 30, 0
+1778, CJ_MOP_PAIL, CJ_COMMERCIAL, 30, 0
+1779, CJ_TICKETMACHINE, CJ_COMMERCIAL, 30, 0
+1780, CJ_THIN_FRIGE, CJ_COMMERCIAL, 30, 0
+1781, MED_TV_1, cj_TV, 30, 0
+1782, MED_VIDEO_2, cj_Video, 30, 0
+1783, SWANK_VIDEO_2, cj_Video, 30, 0
+1784, LOW_VIDEO_2, cj_Video, 30, 0
+1785, LOW_VIDEO_1, cj_Video, 30, 0
+1786, SWANK_TV_4, cj_TV, 30, 0
+1787, MED_VIDEO_1, cj_Video, 30, 0
+1788, SWANK_VIDEO_1, cj_Video, 30, 0
+1789, CJ_chambermaid, CJTEMP, 30, 0
+1790, SWANK_VIDEO_3, cj_Video, 30, 0
+1791, SWANK_TV_2, cj_TV, 30, 0
+1792, SWANK_TV_1, cj_TV, 30, 0
+1793, LOW_BED_2, CJ_BEDS, 30, 0
+1794, LOW_BED_3, CJ_BEDS, 30, 0
+1795, SWANK_BED_2, cj_S_Beds, 30, 0
+1796, LOW_BED_4, CJ_BEDS, 30, 0
+1797, SWANK_BED_3, cj_S_Beds, 30, 0
+1798, SWANK_BED_1, cj_S_Beds, 30, 0
+1799, MED_BED_4, CJ_MED_BEDS, 30, 0
+1800, LOW_BED_1, CJ_BEDS, 30, 0
+1801, SWANK_BED_4, cj_S_Beds, 30, 0
+1802, MED_BED_2, CJ_MED_BEDS, 30, 0
+1803, MED_BED_7, CJ_MED_BEDS, 30, 0
+1804, MED_BED_1, CJ_MED_BEDS, 30, 0
+1805, CJ_BARSTOOL, CJ_seating, 30, 0
+1806, MED_OFFICE_CHAIR, CJ_OFFICE, 30, 0
+1807, CJ_MEDIUMPOTS1, CJTEMP, 30, 0
+1808, CJ_WATERCOOLER2, CJ_OFFICE, 30, 4
+1809, MED_HI_FI, CJ_HI_FI, 30, 0
+1810, CJ_FOLDCHAIR, CJ_seating, 30, 0
+1811, MED_DIN_CHAIR_5, CJ_TABLES, 30, 128
+1812, LOW_BED_5, CJ_BEDS, 30, 0
+1813, COFFEE_LOW_5, CJ_TABLES, 30, 0
+1814, COFFEE_MED_1, CJ_TABLES, 30, 0
+1815, COFFEE_LOW_2, CJ_TABLES, 30, 0
+1816, COFFEE_LOW_3, CJ_TABLES, 30, 0
+1817, COFFEE_MED_2, CJ_TABLES, 30, 0
+1818, COFFEE_SWANK_2, CJ_TABLES, 30, 0
+1819, COFFEE_SWANK_4, CJ_TABLES, 30, 0
+1820, COFFEE_LOW_4, CJ_TABLES, 30, 0
+1821, COFFEE_LOW_1, CJ_TABLES, 30, 0
+1822, COFFEE_SWANK_6, CJ_TABLES, 30, 4
+1823, COFFEE_MED_5, CJ_TABLES, 30, 0
+1824, craps_table, gamingtble, 30, 0
+1825, kb_table_chairs1, kbmiscfrn1CJ, 25, 0
+1826, kb_table1, kbmiscfrn1, 15, 128
+1827, man_sdr_tables, kbmiscfrn2, 15, 132
+1828, man_sdr_rug, kbtgr_rug, 50, 128
+1829, man_safenew, kbmiscfrn2, 15, 132
+1830, kb_bandit1, kbslotmchines, 100, 128
+1831, kb_bandit2, kbslotmchines, 100, 128
+1832, kb_bandit3, kbslotmchines, 100, 128
+1833, kb_bandit4, kbslotmchines, 100, 128
+1834, kb_bandit6, kbslotmchines, 100, 128
+1835, kb_bandit5, kbslotmchines, 100, 128
+1836, kb_bandit7, kbslotmchines, 100, 128
+1837, kb_bandit9, kbslotmchines, 100, 128
+1838, kb_bandit11, kbslotmchines, 100, 128
+1839, k_hifi_1, kb_hifi, 100, 128
+1840, speaker_2, kb_hifi, 100, 128
+1841, speaker_1, kb_hifi, 100, 128
+1842, shop_shelf05, shop_shelf1, 100, 2097152
+1843, shop_shelf02, shop_shelf1, 100, 2097152
+1844, shop_shelf03, shop_shelf1, 100, 2097152
+1845, shop_shelf10, shop_shelf1, 100, 2097156
+1846, shop_shelf04, shop_shelf1, 100, 2097156
+1847, shop_shelf06, shop_shelf1, 100, 2097152
+1848, shop_shelf07, shop_shelf1, 100, 2097152
+1849, shop_shelf09, shop_shelf1, 100, 128
+1850, shop_shelf08, shop_shelf1, 100, 128
+1851, dice1, hi_cutdice, 100, 128
+1852, dice02, hi_cutdice, 100, 128
+1853, pkr_chp_hi04, kbchips1, 100, 128
+1854, pkr_chp_hi05, kbchips1, 100, 128
+1855, pkr_chp_hi03, kbchips1, 100, 128
+1856, pkr_chp_hi02, kbchips1, 100, 128
+1857, pkr_chp_hi01, kbchips1, 100, 128
+1858, pkr_chp_hi06, kbchips1, 100, 128
+1859, pkr_chp_med04, chips2, 100, 128
+1860, pkr_chp_med06, chips2, 100, 128
+1861, pkr_chp_med05, chips2, 100, 128
+1862, pkr_chp_med03, chips2, 100, 128
+1863, pkr_chp_med02, chips2, 100, 128
+1864, pkr_chp_med01, chips2, 100, 128
+1865, pkr_chplo06, chips2, 100, 128
+1866, pkr_chplo05, chips2, 100, 128
+1867, pkr_chplo04, chips2, 100, 128
+1868, pkr_chplo03, chips2, 100, 128
+1869, pkr_chplo02, chips2, 100, 128
+1870, pkr_chplo01, chips2, 100, 128
+1871, pkr_chp_vlo04, chips2, 100, 128
+1872, pkr_chp_vlo01, chips2, 100, 128
+1873, pkr_chp_vlo02, chips2, 100, 128
+1874, pkr_chp_vlo03, chips2, 100, 128
+1875, pkr_chp_vlo05, chips2, 100, 128
+1876, pkr_chp_vlo06, chips2, 100, 128
+1877, chip_stack02, chips2, 100, 128
+1878, chip_stack03, chips2, 100, 128
+1879, chip_stack04, chips2, 100, 128
+1880, chip_stack05, chips2, 100, 128
+1881, chip_stack06, chips2, 100, 128
+1882, chip_stack01, chips2, 100, 128
+1883, shop_shelf01, shop_shelf1, 100, 2097152
+1884, shop_dblshlf, shop_shelf1, 100, 2097152
+1885, shop_baskets, temp_shop, 100, 0
+1886, shop_sec_cam, temp_shop, 50, 0
+1887, shop_shelf11, shop_shelf1, 100, 2097152
+1888, shop_shelf12, shop_shelf1, 100, 2097152
+1889, shop_dblshlf01, shop_shelf1, 100, 2097152
+1890, shop_dblshlf02, shop_shelf1, 100, 2097152
+1891, shop_dblshlf03, shop_shelf1, 100, 2097152
+1892, security_gatsh, temp_shop, 100, 2097152
+1893, shoplight1, temp_shop, 50, 0
+1894, garys_luv_ramp, rampforduthie, 250, 128
+1895, wheel_o_fortune, kb_wheel1, 30, 0
+1896, wheel_table, kb_wheel1, 30, 4
+1897, wheel_support, kb_wheel1, 30, 0
+1898, clicker, kb_wheel1, 30, 0
+1899, pkr_chp_vlo07, chips2, 100, 0
+1900, pkr_chplo07, chips2, 100, 0
+1901, chip_stack07, chips2, 100, 128
+1902, chip_stack08, chips2, 100, 128
+1903, chip_stack09, chips2, 100, 128
+1904, chip_stack10, chips2, 100, 128
+1905, pkr_chplo08, chips2, 100, 0
+1906, pkr_chplo09, chips2, 100, 0
+1907, pkr_chplo10, chips2, 100, 0
+1908, pkr_chplo11, chips2, 100, 0
+1909, pkr_chp_vlo08, chips2, 100, 0
+1910, pkr_chp_vlo09, chips2, 100, 0
+1911, chip_stack11, chips2, 100, 128
+1912, pkr_chp_vlo10, chips2, 100, 0
+1913, pkr_chp_vlo11, chips2, 100, 0
+1914, pkr_chp_vlo12, chips2, 100, 0
+1915, pkr_chp_med07, chips2, 100, 0
+1916, pkr_chp_med08, chips2, 100, 0
+1917, pkr_chp_med09, chips2, 100, 0
+1918, pkr_chp_med10, chips2, 100, 0
+1919, pkr_chplo12, chips2, 100, 0
+1920, pkr_chp_med11, chips2, 100, 0
+1921, chip_stack12, chips2, 100, 128
+1922, pkr_chp_med12, chips2, 100, 0
+1923, pkr_chp_hi07, kbchips1, 100, 0
+1924, pkr_chp_hi08, kbchips1, 100, 0
+1925, pkr_chp_hi09, kbchips1, 100, 0
+1926, pkr_chp_hi10, kbchips1, 100, 0
+1927, pkr_chp_hi11, kbchips1, 100, 0
+1928, pkr_chp_hi12, kbchips1, 100, 0
+1929, wheel_wee01, kbroul2, 299, 4
+1930, chip_stack13, chips2, 100, 128
+1931, chip_stack14, chips2, 100, 128
+1932, chip_stack15, chips2, 100, 128
+1933, chip_stack16, chips2, 100, 128
+1934, pkr_chp_hi13, kbchips1, 100, 0
+1935, pkr_chp_hi14, kbchips1, 100, 0
+1936, pkr_chp_hi15, kbchips1, 100, 0
+1937, pkr_chp_hi16, kbchips1, 100, 0
+1938, pkr_chp_hi17, kbchips1, 100, 0
+1939, pkr_chp_hi18, kbchips1, 100, 0
+1940, chip_stack18, chips2, 100, 128
+1941, chip_stack17, chips2, 100, 128
+1942, kg50, dum1, 100, 128
+1943, kg20, dum1, 100, 128
+1944, kg10, dum1, 100, 128
+1945, kg5, dum1, 100, 128
+1946, baskt_ball_hi, bball1, 50, 128
+1947, CHIPS_TEMP, chips2, 100, 128
+1948, slot_4chris, kbslotnu, 100, 128
+1949, barrier_4andy, barrier, 150, 128
+1950, kb_beer, kbeer, 100, 128
+1951, kb_beer01, kbeer, 100, 128
+1952, turn_arm_R, mixkb1, 100, 128
+1953, turn_plater_R, mixkb1, 100, 128
+1954, turn_table_R, mixkb1, 100, 128
+1955, turn_armL, mixkb1, 100, 128
+1956, turn_platerL, mixkb1, 100, 128
+1957, turn_tableL, mixkb1, 100, 128
+1958, mxr_mix_body, mixkb1, 100, 128
+1959, shop_till, shop_till, 100, 128
+1960, record2, record1, 100, 128
+1961, record3, record1, 100, 128
+1962, record1, record1, 100, 128
+1963, est_desk, estateprops, 30, 128
+1964, est_dsk_stuf, estateprops, 30, 132
+1965, imcmptrkdrl_LAS, imrancomp_LAS, 299, 0
+1966, imcompmovedr1_las, steve_doors, 100, 0
+1967, imcmptrkdrr_LAS, steve_doors, 100, 0
+1968, dinerseat_2, dinerseat2, 100, 128
+1969, dinerseat_3, dinerseat2, 100, 128
+1970, dinerseat_1, dinerseat1, 100, 128
+1971, kb_flykiller, flykiller, 100, 128
+1972, kb_cuntopdisp2, display1, 100, 2097156
+1973, kb_cuntopdisp1, display1, 100, 2097156
+1974, kb_golfball, golfball, 20, 128
+1975, e_test, texttest, 100, 128
+1976, w_test, texttest, 100, 128
+1977, vendin3, cooler1, 100, 2097156
+1978, roulette_tbl, kbroul1, 30, 4
+1979, wheel_wee, kbroul2, 30, 4
+1980, wilshire7dr1_law, Lawest1, 101, 2176
+1981, shlf1_cab_mid, new_cabinets3, 100, 2097156
+1982, shlf2_cab_mid, new_cabinets, 100, 2097156
+1983, shlf4_cab_mid, new_cabinets2, 100, 2097156
+1984, shlf5_till, shop_shelf1, 100, 2097152
+1985, punchbagnu, punchbag2, 100, 2097280
+1986, shlf2_cab_rt, new_cabinets, 100, 2097156
+1987, shlf4_cablft, new_cabinets2, 100, 2097156
+1988, shlf4_cab_rt, new_cabinets2, 100, 2097156
+1989, kb_coolerlft2, cooler1, 100, 2097156
+1990, kb_coolerlft, cooler1, 100, 2097156
+1991, shlf1_cablft1, new_cabinets3, 100, 2097156
+1992, shlf2_cablft, new_cabinets, 100, 2097156
+1993, shlf3_cab_mid2, new_cabinets, 100, 2097156
+1994, shlf3_cablft, new_cabinets, 100, 2097156
+1995, shlf3_cab_rt, new_cabinets, 100, 2097156
+1996, shlf1_cab_rt, new_cabinets3, 100, 2097156
+1997, hos_trolley, hos_trolley, 100, 128
+1998, officedesk1l, CJ_OFFICE, 30, 0
+1999, officedesk2, CJ_OFFICE, 30, 0
+2000, filing_cab_nu, nu_filing, 100, 0
+2001, nu_plant_ofc, plants, 30, 0
+2002, water_coolnu, nu_filing, 100, 0
+2003, cr_safe_body, kbmiscfrn2, 15, 132
+2004, cr_safe_door, kbmiscfrn2, 15, 132
+2005, cr_safe_cash, kbmiscfrn2, 15, 132
+2006, cr_safe_dial, kbmiscfrn2, 15, 132
+2007, filing_cab_nu01, nu_filing, 100, 128
+2008, officedesk1, CJ_OFFICE, 30, 0
+2009, officedesk2l, CJ_OFFICE, 30, 0
+2010, nu_plant3_ofc, plants, 30, 0
+2011, nu_plant2_ofc, plants, 30, 0
+2012, shop_shelf13, shop_shelf1, 100, 2097152
+2013, kit_cab_sink, mrk_kitstuf, 100, 128
+2014, kit_cab_mid, mrk_kitstuf, 100, 128
+2015, kit_cab_rght, mrk_kitstuf, 100, 128
+2016, kit_cab_lft, mrk_kitstuf, 100, 128
+2017, kit_cab_cookr, mrk_kitstuf, 100, 128
+2018, kit_cab_washin, mrk_kitstuf, 100, 128
+2019, kit_cab_frdg, mrk_kitstuf, 100, 128
+2020, mrk_sidebrd1, bdcabinets, 100, 128
+2021, mrk_bdsdecab1, bdcabinets, 100, 128
+2022, kit_cab_crnr, mrk_kitstuf, 100, 128
+2023, mrk_stnd_lmp, bitsnbobs, 30, 2097152
+2024, mrk_liv_tble, hi_cutbnkcoch, 80, 4
+2025, mrk_wrobe_tmp, wardrobe_tmp, 100, 128
+2026, mrk_shade_tmp, shadetmp, 100, 2097152
+2027, dinerseat_4, dinerseat3, 100, 128
+2028, SWANK_CONSOLE, cj_games, 30, 0
+2029, SWANK_DINNING_1, CJ_TABLES, 30, 128
+2030, MED_DINNING_1, CJ_TABLES, 30, 128
+2031, MED_DINNING_3, CJ_TABLES, 30, 128
+2032, MED_DINNING_2, CJ_TABLES, 30, 128
+2033, CJ_sawnoff2, CJ_AMMO, 30, 0
+2034, CJ_sawnoff, CJ_AMMO, 30, 0
+2035, CJ_M16, CJ_AMMO, 30, 0
+2036, CJ_psg1, CJ_AMMO, 30, 0
+2037, CJ_PISTOL_AMMO, CJ_AMMO, 30, 0
+2038, AMMO_BOX_S2, CJ_AMMO, 30, 0
+2039, AMMO_BOX_S1, CJ_AMMO, 30, 0
+2040, AMMO_BOX_M1, CJ_AMMO, 30, 0
+2041, AMMO_BOX_M2, CJ_AMMO, 30, 0
+2042, AMMO_BOX_M3, CJ_AMMO, 30, 0
+2043, AMMO_BOX_M4, CJ_AMMO, 30, 0
+2044, CJ_MP5K, CJ_AMMO, 30, 0
+2045, CJ_BBAT_NAILS, CJ_AMMO, 30, 0
+2046, CJ_GUNCUPBOARD, CJ_AMMO, 30, 0
+2047, CJ_FLAG1, CJ_AMMO_POSTERS, 30, 0
+2048, CJ_FLAG2, CJ_AMMO_POSTERS, 30, 0
+2049, CJ_TARGET1, CJ_AMMO_POSTERS, 30, 0
+2050, CJ_TARGET2, CJ_AMMO_POSTERS, 30, 0
+2051, CJ_TARGET4, CJ_AMMO_POSTERS, 30, 0
+2052, CJ_TOMMY_HAT, CJ_AMMO, 30, 0
+2053, CJ_JERRY_HAT, CJ_AMMO, 30, 0
+2054, CJ_CAPT_HAT, CJ_AMMO, 30, 0
+2055, CJ_TARGET5, CJ_AMMO_POSTERS, 30, 0
+2056, CJ_TARGET6, CJ_AMMO_POSTERS, 30, 0
+2057, Flame_tins, CJ_AMMO, 30, 0
+2058, CJ_Gun_docs, CJ_AMMO, 30, 0
+2059, CJ_GUNSTUFF1, CJ_AMMO2, 30, 4
+2060, CJ_SANDBAG, CJ_AMMO, 30, 0
+2061, CJ_SHELLS1, CJ_AMMO, 30, 0
+2062, CJ_OilDrum2, CJ_AMMO, 30, 0
+2063, CJ_GREENSHELVES, CJ_AMMO, 30, 0
+2064, CJ_FEILDGUN, CJ_AMMO, 30, 0
+2065, CJ_M_FILEING1, CJ_OFF_NEW, 30, 0
+2066, CJ_M_FILEING2, CJ_OFF_NEW, 30, 0
+2067, CJ_M_FILEING3, CJ_OFF_NEW, 30, 0
+2068, CJ_cammo_NET, CJ_AMMO_net, 30, 4
+2069, CJ_MLIGHT7, CJ_LIGHTING, 30, 0
+2070, CJ_MLIGHT6, CJ_LIGHTING, 30, 2097152
+2071, CJ_MLIGHT5, CJ_LIGHTING, 30, 2097152
+2072, CJ_MLIGHT4, CJ_LIGHTING, 30, 2097152
+2073, CJ_MLIGHT1, CJ_LIGHTING, 30, 0
+2074, CJ_MLIGHT8, CJ_LIGHTING, 30, 2097156
+2075, CJ_MLIGHT9, CJ_LIGHTING, 30, 0
+2076, CJ_MLIGHT10, CJ_LIGHTING, 30, 2097152
+2077, CJ_MLIGHT11, CJ_LIGHTING, 30, 2097152
+2078, SWANK_CABINET_1, CJ_FURNITURE, 30, 0
+2079, SWANK_DIN_CHAIR_2, CJ_TABLES, 30, 128
+2080, SWANK_DINNING_2, CJ_TABLES, 30, 128
+2081, COFFEE_SWANK_3, CJ_TABLES, 30, 0
+2082, COFFEE_MED_3, CJ_TABLES, 30, 0
+2083, COFFEE_MED_4, CJ_TABLES, 30, 0
+2084, MED_CABINET_1, CJ_FURNITURE, 30, 0
+2085, SWANK_DINNING_3, CJ_TABLES, 30, 128
+2086, SWANK_DINNING_4, CJ_TABLES, 30, 132
+2087, MED_CABINET_2, CJ_FURNITURE, 30, 0
+2088, LOW_CABINET_4, CJ_BED_FURN, 30, 0
+2089, SWANK_CABINET_2, CJ_FURNITURE, 30, 0
+2090, SWANK_BED_5, cj_S_Beds, 30, 0
+2091, TV_WARD_Med_1, CJ_FURNITURE, 30, 0
+2092, SWANK_CABINET_5, CJ_FURNITURE, 30, 0
+2093, TV_WARD_Low, CJ_FURNITURE, 30, 0
+2094, SWANK_CABINET_4, CJ_BED_FURN, 30, 0
+2095, LOW_CABINET_2, CJ_BED_FURN, 30, 0
+2096, CJ_RockingChair, CJ_seating, 30, 0
+2097, Bath_high, CJ_FURNITURE, 30, 0
+2098, CJ_SLOTCOVER1, CJ_INT, 30, 0
+2099, MED_HI_FI_1, CJ_HI_FI, 30, 4
+2100, MED_HI_FI_2, CJ_HI_FI, 30, 0
+2101, MED_HI_FI_3, CJ_HI_FI, 30, 0
+2102, LOW_HI_FI_2, CJ_HI_FI, 30, 0
+2103, LOW_HI_FI_1, CJ_HI_FI, 30, 0
+2104, SWANK_HI_FI, CJ_HI_FI, 30, 0
+2105, CJ_MLIGHT14, CJ_LIGHTING, 30, 0
+2106, CJ_MLIGHT15, CJ_LIGHTING, 30, 0
+2107, CJ_MLIGHT12, CJ_LIGHTING, 30, 2097152
+2108, CJ_MLIGHT13, CJ_LIGHTING, 30, 4
+2109, LOW_DINNING_3, CJ_TABLES, 30, 128
+2110, LOW_DINNING_4, CJ_TABLES, 30, 128
+2111, LOW_DINNING_5, CJ_TABLES, 30, 128
+2112, MED_DINNING_4, CJ_TABLES, 30, 128
+2113, baskgamenet, SPORTS, 30, 128
+2114, basketball, SPORTS, 30, 0
+2115, LOW_DINNING_1, CJ_TABLES, 30, 128
+2116, LOW_DINNING_6, CJ_TABLES, 30, 128
+2117, SWANK_DINNING_5, CJ_TABLES, 30, 128
+2118, SWANK_DINNING_6, CJ_TABLES, 30, 128
+2119, MED_DINNING_6, CJ_TABLES, 30, 128
+2120, MED_DIN_CHAIR_4, CJ_TABLES, 30, 128
+2121, LOW_DIN_CHAIR_2, CJ_TABLES, 30, 128
+2122, SWANK_DIN_CHAIR_3, CJ_TABLES, 30, 128
+2123, SWANK_DIN_CHAIR_4, CJ_TABLES, 30, 128
+2124, SWANK_DIN_CHAIR_1, CJ_TABLES, 30, 128
+2125, MED_DIN_CHAIR_1, CJ_TABLES, 30, 128
+2126, COFFEE_SWANK_5, CJ_TABLES, 30, 0
+2127, CJ_K1_FRIDGE_UNIT, CJ_KITCHEN, 30, 0
+2128, CJ_K1_TALL_UNIT, CJ_KITCHEN, 30, 0
+2129, CJ_K1_LOW_UNIT, CJ_KITCHEN, 30, 0
+2130, CJ_K1_SINK, CJ_KITCHEN, 30, 0
+2131, CJ_KITCH2_FRIDGE, CJ_KITCHEN, 30, 0
+2132, CJ_KITCH2_SINK, CJ_KITCHEN, 30, 0
+2133, CJ_KITCH2_R, CJ_KITCHEN, 30, 0
+2134, CJ_KITCH2_M, CJ_KITCHEN, 30, 0
+2135, CJ_K3_COOKER, CJ_KITCHEN, 30, 0
+2136, CJ_K3_SINK, CJ_KITCHEN, 30, 0
+2137, CJ_K3_LOW_UNIT3, CJ_KITCHEN, 30, 0
+2138, CJ_K3_LOW_UNIT1, CJ_KITCHEN, 30, 0
+2139, CJ_K3_LOW_UNIT2, CJ_KITCHEN, 30, 0
+2140, CJ_K3_TALL_UNIT1, CJ_KITCHEN, 30, 0
+2141, CJ_KITCH2_L, CJ_KITCHEN, 30, 0
+2142, CJ_K4_LOW_UNIT2, CJ_KITCHEN, 30, 0
+2143, CJ_K4_LOW_UNIT1, CJ_KITCHEN, 30, 0
+2144, CJ_COOKER3, CJ_KITCHEN, 30, 0
+2145, CJ_K3_UNIT06, CJ_KITCHEN, 30, 0
+2146, CJ_TROLLY1, CJTEMP, 30, 0
+2147, CJ_KITCH1_FRIDGE, CJ_KITCHEN, 30, 0
+2148, CJ_K4_LOW_UNIT03, CJ_KITCHEN, 30, 0
+2149, CJ_MICROWAVE1, CJ_KITCHEN, 30, 0
+2150, CJ_SINK1, CJ_KITCHEN, 30, 0
+2151, CJ_K5_LOW_UNIT2, CJ_KITCHEN, 30, 0
+2152, CJ_K5_LOW_UNIT3, CJ_KITCHEN, 30, 0
+2153, CJ_K5_UNIT1, CJ_KITCHEN, 30, 0
+2154, CJ_K5_LOW_UNIT1, CJ_KITCHEN, 30, 0
+2155, CJ_K5_LOW_UNIT4, CJ_KITCHEN, 30, 0
+2156, CJ_K6_LOW_UNIT1, CJ_KITCHEN, 30, 0
+2157, CJ_K6_LOW_UNIT2, CJ_KITCHEN, 30, 0
+2158, CJ_KITCH1_L, CJ_KITCHEN, 30, 0
+2159, CJ_K6_LOW_UNIT4, CJ_KITCHEN, 30, 0
+2160, CJ_K6_LOW_UNIT3, CJ_KITCHEN, 30, 0
+2161, MED_OFFICE_UNIT_4, CJ_OFFICE, 30, 0
+2162, MED_OFFICE_UNIT_1, CJ_OFFICE, 30, 0
+2163, MED_OFFICE_UNIT_2, CJ_OFFICE, 30, 0
+2164, MED_OFFICE_UNIT_5, CJ_OFFICE, 30, 0
+2165, MED_OFFICE_DESK_1, CJ_OFFICE, 30, 0
+2166, MED_OFFICE_DESK_2, CJ_OFFICE, 30, 0
+2167, MED_OFFICE_UNIT_7, CJ_OFFICE, 30, 0
+2168, partition, CJ_OFFICE, 30, 0
+2169, MED_OFFICE3_DESK_1, CJ_OFFICE, 30, 0
+2170, CJ_KITCH1_COOKER, CJ_KITCHEN, 30, 0
+2171, MED_OFFICE4_DESK_1, CJ_OFFICE, 30, 0
+2172, MED_OFFICE2_DESK_1, CJ_OFFICE, 30, 0
+2173, MED_OFFICE_DESK_3, CJ_OFFICE, 30, 0
+2174, MED_OFFICE4_DESK_2, CJ_OFFICE, 30, 0
+2175, MED_OFFICE4_DESK_3, CJ_OFFICE, 30, 0
+2176, Casino_light4, casino_props, 30, 0
+2177, Casino_light3, casino_props, 30, 0
+2178, Casino_light2, casino_props, 30, 0
+2179, Casino_light1, casino_props, 30, 0
+2180, MED_OFFICE5_DESK_3, CJ_OFFICE, 30, 0
+2181, MED_OFFICE5_DESK_2, CJ_OFFICE, 30, 0
+2182, MED_OFFICE5_DESK_1, CJ_OFFICE, 30, 0
+2183, MED_OFFICE3_DESK_09, CJ_OFFICE, 30, 0
+2184, MED_OFFICE6_DESK_2, CJ_OFFICE, 30, 0
+2185, MED_OFFICE6_DESK_1, CJ_OFFICE, 30, 0
+2186, PHOTOCOPIER_1, CJ_OFFICE, 30, 0
+2187, partition2, CJ_OFFICE, 30, 0
+2188, blck_jack, kbblackjack, 100, 4
+2189, poker_tbl, kbroul1, 100, 0
+2190, PC_1, CJ_OFFICE, 30, 0
+2191, MED_OFFICE2_CAB, CJ_OFFICE, 30, 0
+2192, FAN_1, CJ_OFFICE, 30, 0
+2193, MED_OFFICE2_DESK_2, CJ_OFFICE, 30, 0
+2194, Plant_Pot_2, plants, 30, 128
+2195, Plant_Pot_3, plants, 30, 128
+2196, WORK_LAMP1, CJ_OFFICE, 30, 0
+2197, FILLING_CABINET, CJ_OFFICE, 30, 0
+2198, MED_OFFICE2_DESK_3, CJ_OFFICE, 30, 0
+2199, MED_OFFICE6_MC_1, CJ_OFFICE, 30, 0
+2200, MED_OFFICE5_UNIT_1, CJ_OFFICE, 30, 0
+2201, PRINTER_1, CJ_OFFICE, 30, 0
+2202, PHOTOCOPIER_2, CJ_OFFICE, 30, 0
+2203, Plant_Pot_1, plants, 30, 128
+2204, MED_OFFICE8_CABINET, CJ_OFFICE, 30, 0
+2205, MED_OFFICE8_DESK_1, CJ_OFFICE, 30, 0
+2206, MED_OFFICE8_DESK_02, CJ_OFFICE, 30, 0
+2207, MED_OFFICE7_DESK_1, CJ_OFFICE, 30, 0
+2208, MED_OFFICE7_UNIT_1, CJ_OFFICE, 30, 0
+2209, MED_OFFICE9_DESK_1, CJ_OFFICE, 30, 0
+2210, MED_OFFICE9_UNIT_1, CJ_OFFICE, 30, 0
+2211, MED_OFFICE9_UNIT_2, CJ_OFFICE, 30, 4
+2212, burgerhigh, burger_tray, 30, 2097152
+2213, burgerlow, burger_tray, 30, 2097152
+2214, burgermed, burger_tray, 30, 2097152
+2215, clucklow, CHICK_tray, 30, 2097152
+2216, cluckmed, CHICK_tray, 30, 2097152
+2217, cluckhigh, CHICK_tray, 30, 2097152
+2218, pizzalow, pizza_tray, 30, 2097152
+2219, pizzamed, pizza_tray, 30, 2097152
+2220, pizzahigh, pizza_tray, 30, 2097152
+2221, rustylow, donut_tray, 30, 2097152
+2222, rustyhigh, donut_tray, 30, 2097152
+2223, rustymed, donut_tray, 30, 2097152
+2224, CJ_Sphere_TV, cj_TV, 30, 0
+2225, SWANK_HI_FI_2, CJ_HI_FI2, 30, 0
+2226, LOW_HI_FI_3, CJ_HI_FI2, 30, 0
+2227, SWANK_HI_FI_3, CJ_HI_FI2, 30, 0
+2228, CJ_SHOVEL, bitsnbobs, 30, 0
+2229, SWANK_SPEAKER, CJ_HI_FI2, 30, 0
+2230, SWANK_SPEAKER_2, CJ_HI_FI2, 30, 0
+2231, SWANK_SPEAKER_3, CJ_HI_FI2, 30, 0
+2232, MED_SPEAKER_4, CJ_HI_FI, 30, 0
+2233, SWANK_SPEAKER_4, CJ_HI_FI2, 30, 0
+2234, COFFEE_LOW_6, CJ_TABLES, 30, 0
+2235, COFFEE_MED_6, CJ_TABLES, 30, 0
+2236, COFFEE_SWANK_1, CJ_TABLES, 30, 0
+2237, CJ_SHOVEL2, bitsnbobs, 30, 0
+2238, CJ_LAVA_LAMP, CJ_LIGHTING, 30, 0
+2239, CJ_MLIGHT16, CJ_LIGHTING, 30, 2097152
+2240, Plant_Pot_8, plants_designer, 30, 128
+2241, Plant_Pot_5, plants, 30, 128
+2242, Plant_Pot_7, plants_designer, 30, 128
+2243, Plant_Pot_6, plants_designer, 30, 128
+2244, Plant_Pot_9, plants_TABLETOP, 30, 128
+2245, Plant_Pot_11, plants_TABLETOP, 30, 128
+2246, Plant_Pot_14, plants_office, 30, 128
+2247, Plant_Pot_15, plants_galss, 30, 132
+2248, Plant_Pot_16, plants_designer, 30, 128
+2249, Plant_Pot_18, plants_galss, 30, 132
+2250, Plant_Pot_19, plants_galss, 30, 132
+2251, Plant_Pot_20, plants_galss, 30, 128
+2252, Plant_Pot_21, plants_TABLETOP, 30, 128
+2253, Plant_Pot_22, plants_TABLETOP, 30, 128
+2254, Frame_Clip_1, Picture_frame_clip, 30, 0
+2255, Frame_Clip_2, Picture_frame_clip, 30, 0
+2256, Frame_Clip_3, Picture_frame_clip, 30, 0
+2257, Frame_Clip_4, Picture_frame_clip, 30, 0
+2258, Frame_Clip_5, Picture_frame_clip, 30, 0
+2259, Frame_Clip_6, Picture_frame_clip, 30, 0
+2260, Frame_SLIM_1, Picture_frame_clip, 30, 0
+2261, Frame_SLIM_2, Picture_frame_clip, 30, 0
+2262, Frame_SLIM_3, Picture_frame_clip, 30, 0
+2263, Frame_SLIM_4, Picture_frame_clip, 30, 0
+2264, Frame_SLIM_5, Picture_frame_clip, 30, 0
+2265, Frame_SLIM_6, Picture_frame_clip, 30, 0
+2266, Frame_WOOD_5, Picture_frame, 30, 0
+2267, Frame_WOOD_3, Picture_frame, 30, 0
+2268, Frame_WOOD_2, Picture_frame, 30, 0
+2269, Frame_WOOD_4, Picture_frame, 30, 0
+2270, Frame_WOOD_6, Picture_frame, 30, 0
+2271, Frame_WOOD_1, Picture_frame, 30, 0
+2272, Frame_Fab_5, Picture_frame, 30, 0
+2273, Frame_Fab_1, Picture_frame, 30, 0
+2274, Frame_Fab_6, Picture_frame, 30, 0
+2275, Frame_Fab_4, Picture_frame, 30, 0
+2276, Frame_Fab_3, Picture_frame, 30, 0
+2277, Frame_Fab_2, Picture_frame, 30, 0
+2278, Frame_Thick_2, Picture_frame, 30, 0
+2279, Frame_Thick_6, Picture_frame, 30, 0
+2280, Frame_Thick_1, Picture_frame, 30, 0
+2281, Frame_Thick_5, Picture_frame, 30, 0
+2282, Frame_Thick_4, Picture_frame, 30, 0
+2283, Frame_Thick_3, Picture_frame, 30, 0
+2284, Frame_6, Picture_frame, 30, 0
+2285, Frame_1, Picture_frame, 30, 0
+2286, Frame_5, Picture_frame, 30, 0
+2287, Frame_4, Picture_frame, 30, 0
+2288, Frame_3, Picture_frame, 30, 0
+2289, Frame_2, Picture_frame, 30, 0
+2290, SWK_COUCH_1, CJ_sofa, 30, 0
+2291, SWK_SINGLE_1, CJ_sofa, 30, 0
+2292, SWK_SINGLE_1b, CJ_sofa, 30, 0
+2293, SWK_1_FStool, CJ_sofa, 30, 0
+2294, CJ_K_COOKER1, CJ_KITCHEN, 30, 0
+2295, CJ_BEANBAG, CJ_seating, 30, 0
+2296, TV_UNIT_1, CJ_FURNITURE, 30, 0
+2297, TV_UNIT_2, CJ_FURNITURE, 30, 0
+2298, SWANK_BED_7, cj_S_Beds, 30, 0
+2299, SWANK_BED_6, cj_S_Beds, 30, 0
+2300, MED_BED_8, CJ_MED_BEDS, 30, 0
+2301, MED_BED_9, CJ_MED_BEDS, 30, 0
+2302, LOW_BED_06, CJ_BEDS, 30, 0
+2303, CJ_K3_WASH_MAC, CJ_KITCHEN, 30, 0
+2304, CJ_K1_LOW_CORNER, CJ_KITCHEN, 30, 0
+2305, CJ_K3_C_UNIT, CJ_KITCHEN, 30, 0
+2306, SWANK_CABINET_4D, CJ_BED_FURN, 30, 0
+2307, SWANK_CABINET_4b, CJ_BED_FURN, 30, 0
+2308, MED_OFFICE4_DESK_4, CJ_OFFICE, 30, 0
+2309, MED_OFFICE_CHAIR2, CJ_OFFICE, 30, 0
+2310, MIKE_DIN_CHAIR, CJ_TABLES, 30, 128
+2311, CJ_TV_TABLE2, cj_TV_stand, 30, 0
+2312, CJ_TELE_2, cj_TV_stand, 30, 0
+2313, CJ_TV_TABLE1, cj_TV_stand, 30, 0
+2314, CJ_TV_TABLE3, cj_TV_stand, 30, 0
+2315, CJ_TV_TABLE4, cj_TV_stand, 30, 0
+2316, CJ_TELE_4, cj_TV_stand, 30, 0
+2317, CJ_TELE_3, cj_TV_stand, 30, 0
+2318, CJ_TELE_1, cj_TV_stand, 30, 0
+2319, CJ_TV_TABLE5, cj_TV_stand, 30, 0
+2320, CJ_TELE_5, cj_TV_stand, 30, 0
+2321, CJ_TV_TABLE6, cj_TV_stand, 30, 0
+2322, CJ_TELE_6, cj_TV_stand, 30, 0
+2323, CJ_BEDROOM1, CJ_BED_FURN, 30, 0
+2324, reel2, slotsX, 30, 128
+2325, kb_bandit_U, slotsX, 100, 0
+2326, reel3, slotsX, 30, 128
+2327, reel1, slotsX, 30, 128
+2328, LOW_CABINET_1_S, CJ_BED_FURN, 30, 0
+2329, LOW_CABINET_1_L, CJ_BED_FURN, 30, 0
+2330, CJ_BEDROOM1_W, CJ_BED_FURN, 30, 0
+2331, CJ_BED_FURN_1, CJ_BED_FURN, 30, 0
+2332, KEV_SAFE, kbmiscfrn2, 15, 132
+2333, CJ_BED_FURN_1b, CJ_BED_FURN, 30, 0
+2334, CJ_KITCH1_M, CJ_KITCHEN, 30, 0
+2335, CJ_KITCH1_R, CJ_KITCHEN, 30, 0
+2336, CJ_KITCH1_SINK, CJ_KITCHEN, 30, 0
+2337, CJ_KITCH1_WASHER, CJ_KITCHEN, 30, 0
+2338, CJ_KITCH1_CORNER, CJ_KITCHEN, 30, 0
+2339, CJ_KITCH2_COOKER, CJ_KITCHEN, 30, 0
+2340, CJ_KITCH2_WASHER, CJ_KITCHEN, 30, 0
+2341, CJ_KITCH2_CORNER, CJ_KITCHEN, 30, 0
+2342, donut_disp, D_S, 100, 0
+2343, CJ_BARB_CHAIR_2, cb_bar_bits, 50, 0
+2344, CJ_REMOTE, CJ_HI_FI, 30, 0
+2345, Plant_Pot_23, plants_TABLETOP, 30, 2097284
+2346, CJ_HIFI_TABLE, cj_TV_stand, 30, 0
+2347, CJ_Wheel_1, CJ_REELS, 30, 0
+2348, CJ_Wheel_02, CJ_REELS, 30, 0
+2349, CJ_Wheel_03, CJ_REELS, 30, 0
+2350, CJ_BARSTOOL_2, CJ_seating, 30, 0
+2351, CJ_DYN_PLUNGE_1, CJ_AMMO, 50, 0
+2352, CJ_DYN_PLUNGE_2, CJ_AMMO, 50, 0
+2353, cluck_healthy, CHICK_tray, 30, 2097152
+2354, burger_healthy, burger_tray, 30, 2097152
+2355, pizza_healthy, pizza_tray, 30, 2097152
+2356, police_OFF_CHAIR, CJ_OFFICE, 30, 0
+2357, DUNC_DINNING, CJ_TABLES, 30, 128
+2358, AMMO_BOX_c2, CJ_AMMO, 30, 0
+2359, AMMO_BOX_c5, CJ_AMMO, 30, 0
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
+objs
+2360, CJ_ICE_FRIDGE_2, Shopping_acc, 30, 0
+2361, CJ_ICE_FRIDGE_1, Shopping_FREEZERS, 30, 0
+2362, CJ_SWEETIE_TRAY_1, RC_SHOP_figure, 30, 0
+2363, CJ_SHOP_SIGN_1, Shopping_acc, 30, 0
+2364, CJ_SHOP_SIGN_2, Shopping_acc, 30, 0
+2365, SHOPPING_BASKET, Shopping_acc, 30, 0
+2366, CJ_DUDS_RAIL, Shopping, 50, 0
+2367, Shop_counter_2, Shopping, 50, 0
+2368, Shop_counter_1, Shopping, 30, 0
+2369, CJ_Till, Shopping_acc, 30, 0
+2370, Shop_set_1_Table, Shopping, 30, 0
+2371, CLOTHES_RAIL, Shopping, 50, 0
+2372, CLOTHES_RAIL2, Shopping, 50, 0
+2373, CLOTHES_RAIL3, Shopping, 50, 0
+2374, CJ_Tshirt, CLOTH_TRACK_T, 30, 0
+2375, Shop_set_2_Unit1, Shopping, 30, 0
+2376, Shop_set_2_Unit2, Shopping, 50, 4
+2377, CJ_jean_dark, ZIP_CLOTHES, 30, 0
+2378, CJ_jean_light, ZIP_CLOTHES, 30, 0
+2379, Shop_set_2_Unit3, Shopping, 50, 0
+2380, CJ_Suits, Shopping_CLOTHES, 30, 0
+2381, CJ_8_SWEATER, CLOTH_TRACKIES, 30, 0
+2382, CJ_8_JEANS_Light, ZIP_CLOTHES, 30, 0
+2383, CJ_6_SWEATER, CLOTH_TRACK_T, 30, 0
+2384, CJ_8_JEANS_DARK, ZIP_CLOTHES, 30, 0
+2385, Shop_set_2_Unit4, Shopping, 50, 0
+2386, CJ_SWEATER_F_1, ZIP_CLOTHES, 30, 0
+2387, Shop_set_2_Unit5, Shopping, 50, 0
+2388, CJ_DUDS_RAIL_2, Shopping, 30, 0
+2389, CJ_4_SWEATERS, CLOTH_TRACK_T, 30, 0
+2390, CJ_4way_clothes, CLOTH_TRACKIES, 30, 0
+2391, CJ_jean_CREAM, ZIP_CLOTHES, 30, 0
+2392, CJ_8_JEANS_MED, ZIP_CLOTHES, 30, 0
+2393, CJ_DUDS_RAIL_3, Shopping, 30, 0
+2394, CJ_CLOTHES_STEP_1, CLOTH_TRACK_T, 30, 0
+2395, CJ_SPORTS_WALL, Shopping, 50, 0
+2396, CJ_4_S_SWEATER, CLOTH_TRACK_T, 30, 0
+2397, CJ_TRACKIES_dark, CLOTH_TRACKIES, 30, 0
+2398, CJ_TRACKIES_LIGHT, CLOTH_TRACKIES, 30, 0
+2399, CJ_4_S_SWEATER_2, CLOTH_TRACK_T, 30, 0
+2400, CJ_SPORTS_WALL01, Shopping, 50, 0
+2401, CJ_TRACKIES_WHITE, CLOTH_TRACKIES, 30, 0
+2402, CJ_SPORTS_BAGS, Shopping_CLOTHES, 30, 0
+2403, Shop_set_2_SHOE, Shopping, 50, 4
+2404, CJ_SURF_BOARD, Surf_boards, 30, 0
+2405, CJ_SURF_BOARD2, Surf_boards, 30, 0
+2406, CJ_SURF_BOARD3, Surf_boards, 30, 0
+2407, CJ_F_TORSO, Shopping_CLOTHES, 30, 0
+2408, CJ_F_LEG_1, Shopping_CLOTHES, 30, 0
+2409, CJ_F_LEG_2, Shopping_CLOTHES, 30, 0
+2410, CJ_SURF_BOARD4, Surf_boards, 30, 0
+2411, CJ_F_TORSO_1, skate_shop, 50, 0
+2412, CJ_DETECTOR, Shopping_acc, 30, 0
+2413, Shop_counter_3a, Shopping, 50, 0
+2414, Shop_counter_3b, Shopping, 30, 0
+2415, CJ_FF_FRYER, CJ_FF, 50, 0
+2416, CJ_FF_DISP, CJ_FF, 50, 0
+2417, CJ_FF_COOKER, CJ_FF, 50, 0
+2418, CJ_FF_WORKTOP, CJ_FF, 50, 0
+2419, CJ_FF_WORKTOP_2, CJ_FF, 50, 0
+2420, CJ_FF_BUCKET, CJ_FF_ACC1, 50, 0
+2421, CJ_FF_MICROW, CJ_FF_ACC1, 50, 4
+2422, CJ_FF_TILL, CJ_FF_ACC1, 50, 0
+2423, CJ_FF_CONTER_1b, CJ_FF_COUNTERS, 50, 0
+2424, CJ_FF_CONTER_1, CJ_FF_COUNTERS, 50, 0
+2425, CJ_FF_JUICE, CJ_JUCIE, 50, 0
+2426, CJ_FF_PIZZA_OVEN, CJ_FF_ACC1, 50, 0
+2427, CJ_FF_JUICE_L, CJ_JUCIE, 50, 0
+2428, CJ_FF_STAND1, CJ_FF_ACC1, 50, 0
+2429, CJ_FF_CUP_DISP, CJ_FF_ACC1, 50, 0
+2430, CJ_FF_LIST1, CJ_BURG_SIGN, 50, 0
+2431, CJ_FF_LIST2, CJ_BURG_SIGN, 50, 0
+2432, CJ_FF_LIST3, CJ_DON_SIGN, 20, 4
+2433, CJ_FF_DISP1, CJ_FF, 50, 0
+2434, CJ_FF_CONTER_2b, CJ_FF_COUNTERS, 50, 0
+2435, CJ_FF_CONTER_2, CJ_FF_COUNTERS, 50, 0
+2436, CJ_FF_DISP2, CJ_FF, 50, 0
+2437, CJ_CUP_PILE, CJ_FF_ACC1, 50, 0
+2438, CJ_SLUSH_MAC, CJ_FF_ACC1, 50, 0
+2439, CJ_FF_CONTER_3, CJ_FF_COUNTERS, 30, 0
+2440, CJ_FF_CONTER_3b, CJ_FF_COUNTERS, 30, 0
+2441, CJ_FF_CONTER_4, CJ_FF_COUNTERS, 30, 0
+2442, CJ_FF_CONTER_4b, CJ_FF_COUNTERS, 30, 0
+2443, CJ_FF_FRIGE, CJ_JUCIE, 50, 0
+2444, CJ_FF_CONTER_4c, CJ_FF_COUNTERS, 50, 0
+2445, CJ_FF_CONTER_4d, CJ_FF_COUNTERS, 30, 0
+2446, CJ_FF_CONTER_5, CJ_FF_COUNTERS, 30, 0
+2447, CJ_FF_CONTER_5c, CJ_FF_COUNTERS, 50, 0
+2448, CJ_FF_CONTER_5d, CJ_FF_COUNTERS, 50, 0
+2449, CJ_FF_CONTER_5e, CJ_FF_COUNTERS, 50, 0
+2450, CJ_FF_CONTER_5b, CJ_FF_COUNTERS, 30, 0
+2451, CJ_FF_WORKTOP_3, CJ_FF, 50, 0
+2452, CJ_FF_FRIDGE2, CJ_JUCIE, 50, 0
+2453, CJ_PIZZA_DISPf, CJ_FF_ACC1, 50, 0
+2454, CJ_FF_CONTER_8b, CJ_FF_COUNTERS, 30, 0
+2455, CJ_FF_CONTER_8, CJ_FF_COUNTERS, 30, 0
+2456, CJ_FF_STAND02, CJ_FF_ACC1, 50, 0
+2457, CJ_FF_CONTER_8c, CJ_FF_COUNTERS, 50, 0
+2458, CJ_HOBBY_C_3, RC_SHOP, 30, 4
+2459, CJ_HOBBY_C_4, RC_SHOP, 30, 4
+2460, CJ_HOBBY_C_1, RC_SHOP, 30, 4
+2461, CJ_HOBBY_C_2, RC_SHOP, 30, 4
+2462, CJ_HOBBY_SHELF, RC_SHOP, 30, 0
+2463, CJ_HOBBY_SHELF_2, RC_SHOP, 30, 0
+2464, MODEL_BOX1, RC_SHOP_ACC, 30, 0
+2465, MODEL_BOX2, RC_SHOP_ACC, 30, 0
+2466, MODEL_BOX3, RC_SHOP_ACC, 30, 0
+2467, CJ_HOBBY_C_5, RC_SHOP, 30, 4
+2468, MODEL_BOX4, RC_SHOP_ACC, 30, 0
+2469, MODEL_PLANES_3, RC_SHOP_ACC, 30, 2097152
+2470, MODEL_PLANES_4, RC_SHOP_ACC, 30, 2097152
+2471, MODEL_TRAINS2, RC_SHOP_trains, 30, 4
+2472, MODEL_PLANES_1, RC_SHOP_ACC, 30, 2097152
+2473, MODEL_PLANES_2, RC_SHOP_ACC, 30, 2097152
+2474, MODEL_TRAINS1, RC_SHOP_trains, 30, 4
+2475, CJ_HOBBY_SHELF_3, RC_SHOP, 30, 0
+2476, MODEL_BOX11, RC_SHOP_ACC, 30, 0
+2477, MODEL_BOX5, RC_SHOP_ACC, 30, 0
+2478, MODEL_BOX6, RC_SHOP_ACC, 30, 0
+2479, MODEL_BOX8, RC_SHOP_ACC, 30, 0
+2480, MODEL_BOX9, RC_SHOP_ACC, 30, 0
+2481, MODEL_BOX10, RC_SHOP_ACC, 30, 0
+2482, CJ_HOBBY_SHELF_4, RC_SHOP, 30, 4
+2483, MODEL_BOX13, RC_SHOP_ACC, 30, 0
+2484, MODEL_YAUGHT, RC_SHOP_toy, 30, 0
+2485, MODEL_CAR_1, RC_SHOP_ACC, 30, 0
+2486, MODEL_CAR, RC_SHOP_ACC, 30, 2097152
+2487, HOBBY_KITE, RC_SHOP_HANGER, 30, 0
+2488, MANHUNT_TOY_1, RC_SHOP_figure, 30, 4
+2489, MANHUNT_TOY_2, RC_SHOP_figure, 30, 4
+2490, VICE_TOY_1, RC_SHOP_figure, 30, 4
+2491, MODEL_STAND, RC_SHOP, 30, 0
+2492, MANHUNT_TOY2_1, RC_SHOP_figure, 30, 4
+2493, VICE_TOY2_1, RC_SHOP_figure, 30, 4
+2494, MANHUNT_TOY2_2, RC_SHOP_figure, 30, 4
+2495, VICE_TOY_2, RC_SHOP_figure, 30, 4
+2496, VICE_TOY2_2, RC_SHOP_figure, 30, 4
+2497, HOBBY_KITE2, RC_SHOP_HANGER, 30, 0
+2498, HOBBY_KITE3, RC_SHOP_HANGER, 30, 0
+2499, HOBBY_KITE4, RC_SHOP_HANGER, 30, 0
+2500, CJ_FF_COFFEE, CJ_JUCIE, 50, 0
+2501, Train_toy_1, RC_SHOP_trains, 30, 4
+2502, CJ_HOBBY_SHELF_5, RC_SHOP, 30, 4
+2503, Train_toy_2, RC_SHOP_trains, 30, 4
+2504, Train_toy_3, RC_SHOP_trains, 30, 4
+2505, MODEL_toy_1, RC_SHOP_trains, 30, 4
+2506, MODEL_toy_2, RC_SHOP_trains, 30, 4
+2507, MODEL_toy_3, RC_SHOP_trains, 30, 4
+2508, MODEL_toy_4, RC_SHOP_trains, 30, 4
+2509, CJ_HOBBY_SHELF_6, RC_SHOP, 30, 0
+2510, MODEL_PLANE_BIG2, RC_SHOP_HANGER, 30, 0
+2511, MODEL_PLANE_BIG1, RC_SHOP_HANGER, 30, 0
+2512, MODEL_PLANE_BIG3, RC_SHOP_HANGER, 30, 0
+2513, MODEL_TRAINS3, RC_SHOP_trains, 30, 4
+2514, CJ_TOILET1, CJ_BATHROOM, 50, 0
+2515, CJ_BS_SINK, CJ_Bs_bathroom, 50, 0
+2516, CJ_BATH1, CJ_BATHROOM, 50, 0
+2517, CJ_SHOWER1, CJ_BATHROOM, 50, 4
+2518, CJ_B_SINK2, CJ_BATHROOM, 50, 0
+2519, CJ_BATH2, CJ_BATHROOM, 50, 0
+2520, CJ_SHOWER2, CJ_BATHROOM, 50, 4
+2521, CJ_TOILET2, CJ_BATHROOM, 50, 0
+2522, CJ_BATH3, CJ_BATHROOM, 50, 4
+2523, CJ_B_SINK3, CJ_BATHROOM, 50, 0
+2524, CJ_B_SINK4, CJ_BATHROOM, 50, 0
+2525, CJ_TOILET4, CJ_BATHROOM, 50, 0
+2526, CJ_BATH4, CJ_BATHROOM, 50, 0
+2527, CJ_SHOWER4, CJ_BATHROOM, 50, 4
+2528, CJ_TOILET3, CJ_BATHROOM, 50, 0
+2529, CJ_OFF2_LIC_2_L, CJ_OFF_LIC, 30, 0
+2530, CJ_OFF2_LIC_2_R, CJ_OFF_LIC, 30, 0
+2531, CJ_OFF2_LIC_1_M, CJ_OFF_LIC, 30, 0
+2532, CJ_OFF2_LIC_1_R, CJ_OFF_LIC, 30, 0
+2533, CJ_OFF2_LIC_1_L, CJ_OFF_LIC, 30, 0
+2534, CJ_OFF2_LIC_2_M, CJ_OFF_LIC, 30, 0
+2535, CJ_SS_1_M, CJ_SS_4, 30, 0
+2536, CJ_SS_1_L, CJ_SS_4, 30, 0
+2537, CJ_SS_1_R, CJ_SS_4, 30, 0
+2538, CJ_SS_2_R, CJ_SS_2, 30, 0
+2539, CJ_SS_2_M, CJ_SS_2, 30, 0
+2540, CJ_SS_2_L, CJ_SS_2, 30, 0
+2541, CJ_SS_3_M, CJ_SS_1, 30, 0
+2542, CJ_SS_3_L, CJ_SS_1, 30, 0
+2543, CJ_SS_4_M, CJ_SS_3, 30, 0
+2544, CJ_SS_4_L, CJ_SS_3, 30, 0
+2545, CJ_SS_4_R, CJ_SS_3, 30, 0
+2546, CJ_SS_7_M, CJ_SS_1, 30, 0
+2547, CJ_SS_6_R, CJ_SS_1, 30, 0
+2548, CJ_SS_6_M, CJ_SS_1, 30, 0
+2549, CJ_SS_6_L, CJ_SS_1, 30, 0
+2550, CJ_SS_7_R, CJ_SS_1, 30, 0
+2551, CJ_SS_7_L, CJ_SS_1, 30, 0
+2552, CJ_SS_8_R, CJ_SS_1, 30, 0
+2553, CJ_SS_8_L, CJ_SS_1, 30, 0
+2554, CJ_SS_8_M, CJ_SS_1, 30, 0
+2555, CJ_SS_5_M, CJ_SS_1, 30, 0
+2556, CJ_SS_5_L, CJ_SS_1, 30, 0
+2557, CJ_SS_5_R, CJ_SS_1, 30, 0
+2558, CURTAIN_1_CLOSED, hospital, 30, 0
+2559, CURTAIN_1_OPEN, hospital, 30, 0
+2560, CURTAIN_2_OPEN, hospital, 30, 0
+2561, CURTAIN_2_CLOSED, hospital, 30, 0
+2562, Hotel_dresser_2, CJ_HOTEL_SW, 30, 0
+2563, HOTEL_S_BEDSET_1, CJ_HOTEL_SW, 30, 0
+2564, HOTEL_D_BEDSET_1, CJ_HOTEL_SW, 30, 0
+2565, HOTEL_D_BEDSET_3, CJ_HOTEL_SW, 30, 0
+2566, HOTEL_S_BEDSET_3, CJ_HOTEL_SW, 30, 0
+2567, ab_warehouseShelf, AB, 100, 0
+2568, Hotel_dresser_3, CJ_HOTEL_SW, 30, 0
+2569, Hotel_dresser_1, CJ_HOTEL_SW, 30, 0
+2570, Hotel_dresser_4, CJ_HOTEL, 30, 0
+2571, Hotel_SINGLE_1, CJ_HOTEL_SW, 30, 0
+2572, Hotel_SINGLE_2, CJ_HOTEL_SW, 30, 0
+2573, Hotel_dresser_6, CJ_HOTEL, 30, 0
+2574, Hotel_dresser_5, CJ_HOTEL, 30, 0
+2575, HOTEL_S_BEDSET_8, CJ_HOTEL_poor, 30, 0
+2576, Hotel_dresser_8, CJ_HOTEL_poor, 30, 0
+2577, CJ_SEX_COUNTER, CJ_SEX, 30, 4
+2578, CJ_SEX_SHELF_1, CJ_SEX, 30, 0
+2579, CJ_SEX_SHELF_2, CJ_SEX, 30, 0
+2580, SEX_1, CJ_SEX, 30, 4
+2581, CJ_SEX_V_RACK, CJ_SEX, 30, 0
+2582, CJ_SEX_VIDEO_1, CJ_SEX, 30, 0
+2583, CJ_SEX_VIDEO_2, CJ_SEX, 30, 0
+2584, CJ_sex_dildo, CJ_SEX, 30, 4
+2585, CJ_SEX_SHELF_3, CJ_SEX, 30, 0
+2586, CJ_SEX_COUNTER2, CJ_SEX, 30, 4
+2587, SEX_2, CJ_SEX, 30, 4
+2588, SEX_3, CJ_SEX, 30, 4
+2589, ab_carcass, AB_AB, 30, 0
+2590, ab_hook, AB_AB, 30, 0
+2591, ab_partition1, ab_partition1, 100, 0
+2592, ab_slotTable, AB_VEG, 100, 0
+2593, roleplay_rack, CJ_SEX, 30, 0
+2594, roleplay_outfits, CJ_SEX, 30, 0
+2595, CJ_SHOP_TV_VIDEO, CJ_SEX, 30, 0
+2596, CJ_SEX_TV, CJ_SEX, 30, 0
+2597, DILDO_rack1, CJ_SEX, 30, 0
+2598, DILDO_rack2, CJ_SEX, 30, 0
+2599, CJ_SEX_SHOP_SIGN, CJ_SEX, 30, 0
+2600, CJ_VIEW_TELE, External, 30, 0
+2601, CJ_JUICE_CAN, JUICE, 30, 0
+2602, Police_cell_Toilet, POLICE_PROPS_un, 30, 0
+2603, Police_Cell_Bed, POLICE_PROPS_un, 30, 0
+2604, CJ_POLICE_COUNTER, POLICE_PROPS, 30, 0
+2605, POLCE_DESK1, POLICE_PROPS, 30, 0
+2606, CJ_POLICE_COUNTER2, POLICE_PROPS, 30, 0
+2607, POLCE_DESK2, POLICE_PROPS, 30, 0
+2608, POLCE_SHELF, POLICE_PROPS, 30, 0
+2609, CJ_P_FILEING1, POLICE_PROPS, 30, 0
+2610, CJ_P_FILEING2, POLICE_PROPS, 30, 0
+2611, POLICE_NB1, POLICE_PROPS_un, 30, 0
+2612, POLICE_NB2, POLICE_PROPS_un, 30, 0
+2613, POLICE_WASTEBIN, POLICE_PROPS_un, 30, 0
+2614, CJ_US_FLAG, POLICE_PROPS_un, 30, 0
+2615, POLICE_NB3, POLICE_PROPS_un, 30, 0
+2616, POLICE_NB04, POLICE_PROPS_un, 30, 0
+2617, Hotel_SINGLE_3, CJ_HOTEL_SW, 30, 0
+2618, CJ_SLOT_PROPg, CJ_CASINO_prop, 30, 0
+2619, mp_ammoambient, ammounique, 60, 0
+2620, CJ_TRAINER_ERIS, skate_shop, 50, 0
+2621, CJ_TRAINER_HEAT, skate_shop, 50, 0
+2622, CJ_TRAINER_PRO, skate_shop, 50, 0
+2623, CJ_PRO_COUNTER, skate_shop, 50, 0
+2624, CJ_SHOE_CORNER01, cj_urb, 50, 0
+2625, CJ_SHOE_URBAN2, cj_urb, 50, 0
+2626, CJ_URB_COUNTER, cj_urb, 50, 0
+2627, gym_treadmill, genintint_gym, 20, 0
+2628, gym_bench2, genintint_gym, 20, 0
+2629, gym_bench1, genintint_gym, 20, 0
+2630, gym_bike, genintint_gym, 20, 0
+2631, gym_mat1, genintint_gym, 20, 0
+2632, gym_mat02, genintint_gym, 20, 0
+2633, crack_walkway1, CRACK, 50, 0
+2634, ab_vaultDoor, all_vault, 100, 0
+2635, CJ_PIZZA_TABLE, PIZZA_FURN, 50, 0
+2636, CJ_PIZZA_CHAIR, PIZZA_FURN, 50, 0
+2637, CJ_PIZZA_TABLE2, PIZZA_FURN, 50, 0
+2638, CJ_PIZZA_CHAIR2, PIZZA_FURN, 50, 0
+2639, CJ_PIZZA_CHAIR3, PIZZA_FURN, 50, 0
+2640, NEIL_SLOT, CJ_COIN_OP_2, 30, 0
+2641, CJ_BURGER_POSTER, CJ_BURG_SIGN2, 50, 0
+2642, CJ_BURGER_POSTER2, CJ_BURG_SIGN, 50, 0
+2643, CJ_BURGER_POSTER3, CJ_BURG_SIGN2, 50, 0
+2644, CJ_BURG_TABLE, BURG_FURN, 50, 0
+2645, CJ_PIZZA_POSTER, CJ_piz_SIGN, 50, 0
+2646, CJ_PIZZA_POSTER2, CJ_piz_SIGN, 50, 0
+2647, CJ_BS_CUP, CJ_BURG_SIGN, 50, 0
+2648, CJ_STEAL_TV, CJ_STEAL_TV, 30, 0
+2649, CJ_aircon2, skate_shop, 50, 0
+2650, CJ_Skate_wall2, skate_shop, 50, 0
+2651, CJ_Skate_wall1, skate_shop, 50, 0
+2652, CJ_SKATE_CUBES, skate_shop, 50, 0
+2653, CJ_aircon3, skate_shop, 50, 0
+2654, CJ_shoe_box, skate_shop, 50, 0
+2655, CJ_BANNER1, cj_banner, 50, 4
+2656, CJ_BANNER02, cj_banner, 50, 4
+2657, CJ_BANNER03, cj_banner, 50, 4
+2658, CJ_BANNER04, cj_banner, 50, 4
+2659, CJ_BANNER05, cj_bobo, 50, 4
+2660, CJ_BANNER06, cj_banner, 50, 4
+2661, CJ_BANNER07, cj_banner, 50, 4
+2662, CJ_BANNER08, cj_bobo, 50, 4
+2663, CJ_BS_BAG, CJ_BURG_SIGN, 50, 0
+2664, CJ_SUBURB_DOOR, cj_urb, 50, 0
+2665, CJ_FF_LIST04, CJ_piz_SIGN, 50, 0
+2666, CJ_PIZ_POSTER2, CJ_piz_SIGN, 50, 0
+2667, CJ_PIZ_POSTER1, CJ_piz_SIGN, 50, 0
+2668, CJ_PIZ_POSTER3, CJ_piz_SIGN, 50, 0
+2669, CJ_CHRIS_CRATE, CJ_CHRIS, 60, 0
+2670, PROC_RUBBISH_1, PROC_RUB, 50, 4
+2671, PROC_RUBBISH_3, PROC_RUB, 50, 4
+2672, PROC_RUBBISH_4, PROC_RUB, 50, 4
+2673, PROC_RUBBISH_5, PROC_RUB, 50, 4
+2674, PROC_RUBBISH_2, PROC_RUB, 50, 4
+2675, PROC_RUBBISH_6, PROC_RUB, 50, 4
+2676, PROC_RUBBISH_8, PROC_RUB, 50, 4
+2677, PROC_RUBBISH_7, PROC_RUB, 50, 4
+2678, CJ_CHRIS_CRATE_LD, CJ_CHRIS, 60, 0
+2679, CJ_CHRIS_CRATE_RD, CJ_CHRIS, 60, 0
+2680, CJ_Padlock, CJ_CHRIS, 60, 0
+2681, CJ_COIN_OP, CJ_COIN_OP, 30, 0
+2682, PIZZA_MENU, PIZZA_FURN, 50, 0
+2683, PIZZA_S_P, PIZZA_FURN, 50, 0
+2684, CJ_food_post, PROC_RUB, 50, 4
+2685, CJ_food_post1, PROC_RUB, 50, 4
+2686, CJ_food_post2, PROC_RUB, 50, 4
+2687, CJ_food_post3, PROC_RUB, 50, 4
+2688, CJ_food_post4, PROC_RUB, 50, 4
+2689, CJ_HOODIE_2, SPORT_CLOTH, 50, 0
+2690, CJ_FIRE_EXT, PROC_RUB, 50, 0
+2691, CJ_BANNER09, cj_base5, 50, 4
+2692, CJ_BANNER10, cj_banner2, 50, 0
+2693, CJ_BANNER11, cj_banner2, 50, 0
+2694, CJ_shoe_box2, skate_shop, 50, 0
+2695, CJ_BANNER12, cj_base5, 50, 4
+2696, CJ_BANNER13, cj_base5, 50, 4
+2697, CJ_BANNER14, skate_shop, 50, 4
+2698, CJ_DUDS_RAIL01, skate_shop, 50, 0
+2699, CJ_DUDS_RAIL02, skate_shop, 50, 0
+2700, CJ_SEX_TV2, CJ_SEX, 30, 0
+2701, CJ_PRO_LIGHT, skate_shop, 50, 0
+2702, CJ_PIZZA_1, pick_up, 30, 0
+2703, CJ_BURG_1, pick_up, 30, 0
+2704, CJ_HOODIE_3, SPORT_CLOTH, 50, 0
+2705, CJ_HOODIE_04, SPORT_CLOTH, 50, 0
+2706, CJ_HOODIE_05, SPORT_CLOTH, 50, 0
+2707, CJ_LIGHT_FIT, Shopping, 30, 4
+2708, ZIP_SHELF1, Shopping, 50, 0
+2709, Pain_Killer, pick_up, 30, 0
+2710, WATCH_PICKUP, pick_up, 30, 0
+2711, Tatoo_needle, CJ_ANIM, 100, 0
+2712, CJ_MOP, CJ_ANIM, 100, 0
+2713, cj_bucket, CJ_ANIM, 100, 0
+2714, CJ_OPEN_SIGN_2, CJ_FF_ACC1, 50, 2097156
+2715, CJ_DON_POSTER, CJ_DON_SIGN, 20, 4
+2716, CJ_DON_POSTER3, CJ_DON_SIGN, 20, 4
+2717, CJ_DON_POSTER2, CJ_DON_SIGN, 20, 4
+2718, CJ_FLY_KILLER, CJ_FF_ACC2, 50, 0
+2719, CJ_BANNER15, cj_banner3, 50, 4
+2720, CJ_BANNER16, cj_banner3, 50, 4
+2721, CJ_BANNER17, cj_banner3, 50, 4
+2722, CJ_BANNER18, cj_banner3, 50, 4
+2723, LM_stripStool, LEE_TXD, 100, 0
+2724, LM_stripChair, LEE_TXD, 100, 0
+2725, LM_stripTable, LEE_TXD, 100, 0
+2726, LM_stripLamp, LEE_TXD, 100, 0
+2727, DS_SIGN, DS_SIGN, 50, 0
+2728, DS_BACKLIGHT, DS_SIGN, 100, 68
+2729, CJ_BINC_POST3, CJ_BINC_SIGN, 20, 4
+2730, CJ_BINC_POST2, CJ_BINC_SIGN, 20, 4
+2731, CJ_BINC_POST, CJ_BINC_SIGN, 20, 4
+2732, CJ_ZIP_POST_2, CJ_ZIP_SIGN, 20, 4
+2733, CJ_ZIP_POST_1, CJ_ZIP_SIGN, 20, 4
+2734, CJ_ZIP_POST_3, CJ_ZIP_SIGN, 20, 4
+2735, CJ_ZIP_POST_4, CJ_ZIP_SIGN, 20, 4
+2736, CJ_ZIP_POST_05, CJ_ZIP_SIGN, 20, 4
+2737, POLICE_NB_car, POLICE_PROPS, 30, 0
+2738, CJ_TOILET_BS, CJ_Bs_bathroom, 50, 0
+2739, CJ_B_SINK1, CJ_BATHROOM, 50, 0
+2740, cj_bs_light, CJ_Bs_bathroom, 30, 0
+2741, CJ_SOAP_DISP, CJ_Bs_bathroom, 50, 0
+2742, CJ_HANDDRIER, CJ_Bs_bathroom, 50, 0
+2743, CJ_STAT_1, cj_statue_1, 50, 0
+2744, CJ_STAT_2, cj_statue_1, 50, 0
+2745, CJ_STAT_3, cj_statue_1, 50, 0
+2746, CJ_DONUT_CHAIR, PIZZA_FURN, 50, 0
+2747, CJ_donut_TABLE, PIZZA_FURN, 50, 0
+2748, CJ_DONUT_CHAIR2, PIZZA_FURN, 50, 0
+2749, CJ_hairspray, cj_hair, 60, 0
+2750, CJ_hair_dryer, cj_hair, 60, 0
+2751, CJ_hairsCREAM, cj_hair, 60, 0
+2752, CJ_hairspray2, cj_hair, 60, 0
+2753, CJ_FF_TILL_que, CJ_FF_ACC1, 50, 0
+2754, OTB_machine, OTB_machine, 50, 0
+2755, Dojo_Wall, ab_dojowall, 100, 2097152
+2756, CJ_S1_base, cj_statue_2, 50, 4194304
+2757, CJ_S1_Larm, cj_statue_2, 50, 4194304
+2758, CJ_S1_Rarm, cj_statue_2, 50, 4194304
+2759, CJ_S1_Head, cj_statue_2, 50, 4194304
+2760, CJ_S1_torso, cj_statue_2, 50, 4194304
+2761, CJ_S1_legs, cj_statue_2, 50, 4194304
+2762, CJ_CHICK_TABLE, PIZZA_FURN, 50, 0
+2763, CJ_CHICK_TABLE_2, PIZZA_FURN, 50, 0
+2764, CJ_PIZZA_TABLE03, PIZZA_FURN, 50, 0
+2765, CJ_CB_LIST1, CJ_CB_SIGN, 20, 4
+2766, CJ_CB_LIST2, CJ_CB_SIGN, 20, 4
+2767, CJ_CB_TRAY, CB_DETAILS, 30, 4
+2768, CJ_CB_BURG, CB_DETAILS, 30, 4
+2769, CJ_CJ_BURG2, CB_DETAILS, 30, 4
+2770, CJ_CB_BIN, CB_DETAILS, 30, 4
+2771, CJ_OTB_TILL_Q, CJ_FF_ACC1, 50, 0
+2772, CJ_esculator, AIRP_PROP, 100, 0
+2773, CJ_AIRPRT_BAR, AIRP_PROP, 100, 0
+2774, CJ_AIRP_PILLARS, AIRP_PROP, 100, 0
+2775, CJ_AIRPRT_MON, AIRP_PROP, 100, 0
+2776, LEE_stripCHAIR2, LEE_chair1, 30, 0
+2777, LEE_stripCHAIR1, LEE_chair1, 30, 0
+2778, CJ_COIN_OP_1, CJ_COIN_OP, 30, 0
+2779, CJ_COIN_OP_2, CJ_COIN_OP, 30, 0
+2780, CJ_SMOKE_MACH, CJ_DISCO, 60, 2097152
+2781, CJ_AIR_TICKET, pick_up, 30, 0
+2782, CJ_OYSTER_2, pick_up, 30, 0
+2783, cj_bandit_6, cj_bandit, 100, 0
+2784, ab_slotTable6, cj_bandit, 100, 0
+2785, CJ_SLOT_BANK, SLOT_BANK, 10, 0
+2786, LODCJ_SLOT_BANK, SLOT_BANKLOD, 100, 0
+2787, LODcj_bandit_6, cj_banditLOD, 100, 0
+2788, CJ_BURG_CHAIR, PIZZA_FURN, 50, 0
+2789, CJ_DEPART_BOARD, AIRP_PROP, 100, 0
+2790, CJ_ARRIVE_BOARD, AIRP_PROP, 100, 0
+2791, CJ_index_BOARD, AIRP_PROP, 100, 0
+2792, CJ_AIR_D_1, AIRP_PROP, 100, 0
+2793, CJ_AIR_D_2, AIRP_PROP, 100, 0
+2794, CJ_AIR_D_3, AIRP_PROP, 100, 0
+2795, CJ_AIR_D_4, AIRP_PROP, 100, 0
+2796, CJ_AIR_D_6, AIRP_PROP, 100, 0
+2797, CJ_AIR_D_5, AIRP_PROP, 100, 0
+2798, CJ_EX_PEDALS, genintint_gym, 100, 0
+2799, castable2, castable, 60, 2097152
+2800, castable2top, castable, 60, 4
+2801, castable1top, castable, 60, 4
+2802, castable1, castable, 60, 0
+2803, CJ_MEAT_BAG_1, CJ_MEATY, 50, 0
+2804, CJ_MEAT_1, CJ_MEATY, 50, 0
+2805, CJ_MEAT_BAG_2, CJ_MEATY, 50, 0
+2806, CJ_MEAT_2, CJ_MEATY, 50, 0
+2807, CJ_BURG_CHAIR_NA, PIZZA_FURN, 50, 0
+2808, CJ_PIZZA_CHAIR4, PIZZA_FURN, 50, 0
+2809, CJ_STAT_1_BIT, cj_statue_1, 50, 0
+2810, CJ_STAT_2_bit, cj_statue_1, 50, 0
+2811, GB_romanpot01, gb_ornaments01, 100, 0
+2812, GB_platedirty01, gb_dirtycrock01, 100, 0
+2813, GB_novels01, gb_books01, 100, 0
+2814, GB_takeaway01, gb_takeaway01, 100, 0
+2815, gb_livingrug01, gb_rugs01, 100, 0
+2816, gb_bedmags01, gb_magazines01, 100, 0
+2817, gb_bedrug01, gb_bedrmrugs01, 100, 0
+2818, gb_bedrug02, gb_bedrmrugs01, 100, 0
+2819, gb_bedclothes01, gb_bedroomclths01, 100, 0
+2820, GB_kitchdirt01, gb_dirtycrock01, 100, 0
+2821, gb_foodwrap01, gb_foodwrap01, 100, 0
+2822, GB_kitchplatecln01, gb_cleancrock01, 100, 0
+2823, gb_kitchtakeway01, gb_kitchtake, 30, 2097152
+2824, GB_novels02, gb_books01, 100, 0
+2825, GB_novels03, gb_books01, 100, 0
+2826, GB_novels04, gb_books01, 100, 0
+2827, GB_novels05, gb_books01, 100, 0
+2828, gb_ornament02, gb_ornaments01, 100, 0
+2829, GB_platedirty02, gb_dirtycrock01, 100, 0
+2830, GB_platedirty04, gb_dirtycrock01, 100, 0
+2831, GB_platedirty03, gb_dirtycrock01, 100, 0
+2832, GB_platedirty05, gb_dirtycrock01, 100, 0
+2833, gb_livingrug02, gb_rugs01, 100, 0
+2834, gb_livingrug03, gb_rugs01, 100, 0
+2835, gb_livingrug04, gb_rugs01, 100, 0
+2836, gb_livingrug05, gb_rugs01, 100, 0
+2837, GB_takeaway02, gb_takeaway01, 30, 2097152
+2838, GB_takeaway03, gb_takeaway01, 100, 0
+2839, GB_takeaway04, gb_takeaway01, 100, 0
+2840, GB_takeaway05, gb_takeaway01, 100, 0
+2841, gb_bedrug03, gb_bedrmrugs01, 100, 0
+2842, gb_bedrug04, gb_bedrmrugs01, 100, 0
+2843, gb_bedclothes02, gb_bedroomclths01, 100, 0
+2844, gb_bedclothes03, gb_bedroomclths01, 100, 0
+2845, gb_bedclothes04, gb_bedroomclths01, 100, 0
+2846, gb_bedclothes05, gb_bedroomclths01, 100, 0
+2847, gb_bedrug05, gb_bedrmrugs01, 100, 0
+2848, GB_kitchdirt02, gb_dirtycrock01, 100, 0
+2849, GB_kitchdirt03, gb_dirtycrock01, 100, 0
+2850, GB_kitchdirt04, gb_dirtycrock01, 100, 0
+2851, GB_kitchdirt05, gb_dirtycrock01, 100, 0
+2852, gb_bedmags02, gb_books01, 100, 0
+2853, gb_bedmags03, gb_books01, 100, 0
+2854, gb_bedmags04, gb_books01, 100, 0
+2855, gb_bedmags05, gb_books01, 100, 0
+2856, gb_foodwrap02, gb_foodwrap01, 100, 0
+2857, gb_kitchtakeway02, gb_kitchtake, 100, 0
+2858, gb_kitchtakeway03, gb_kitchtake, 100, 0
+2859, gb_kitchtakeway04, gb_kitchtake, 100, 0
+2860, gb_kitchtakeway05, gb_kitchtake, 100, 0
+2861, gb_foodwrap03, gb_foodwrap01, 100, 0
+2862, GB_kitchplatecln02, gb_cleancrock01, 100, 0
+2863, GB_kitchplatecln03, gb_cleancrock01, 100, 0
+2864, GB_kitchplatecln04, gb_cleancrock01, 100, 0
+2865, GB_kitchplatecln05, gb_cleancrock01, 100, 0
+2866, gb_foodwrap04, gb_foodwrap01, 100, 0
+2867, gb_foodwrap05, gb_foodwrap01, 100, 0
+2868, gb_ornament03, gb_ornaments01, 100, 0
+2869, gb_ornament04, gb_ornaments01, 100, 0
+2870, gb_ornament05, gb_ornaments01, 100, 0
+2871, CJ_SS_3_R, CJ_SS_1, 30, 0
+2872, CJ_COIN_OP_3, CJ_COIN_OP, 30, 0
+2880, CJ_BURG_2, pick_up, 30, 0
+2881, CJ_PIZZA_2, pick_up, 30, 0
+2882, Object01, CHANGEME, 100, 0
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+2873 ,CJ_SUBURB_DOOR_2 ,cj_urb ,props2 ,100 ,0
+2874 ,CJ_SLUSH_CUPDUM ,CHANGEME ,props2 ,100 ,0
+2875 ,CJ_GAP_DOOR_ ,cj_gash ,props2 ,100 ,0
+2876 ,CJ_PRO_DOOR_01 ,cj_pro ,props2 ,100 ,0
+2877 ,CJ_BINCO_DOOR ,cj_binc ,props2 ,100 ,0
+2878 ,CJ_Victim_DOOR ,cj_vic ,props2 ,100 ,0
+2879 ,CJ_DS_DOOR ,cj_ds_door ,props2 ,100 ,0
+end
+txdp
+end
+objs
+910, BUST_CABINET_4, Street_Rubishext, 30, 0
+911, BUST_CABINET_1, Street_Rubishext, 30, 0
+912, BUST_CABINET_2, Street_Rubishext, 30, 0
+913, BUST_CABINET_3, Street_Rubishext, 30, 0
+914, GRILL, industrialext, 30, 0
+915, AIRCON_FAN, airconext, 30, 0
+916, FRUITCRATE2, crates_n_stuffext, 30, 0
+917, FRUITCRATE1, crates_n_stuffext, 30, 0
+918, CJ_FLAME_Drum, Externalext, 30, 0
+919, AIRCON, airconext, 30, 0
+920, Y_GENERATOR, industrialext, 30, 0
+921, CJ_IND_LIGHT, industrialext, 30, 0
+922, Packing_carates1, crates_n_stuffext, 30, 0
+923, Packing_carates2, crates_n_stuffext, 30, 0
+924, FRUITCRATE3, crates_n_stuffext, 30, 0
+925, RACK2, crates_n_stuffext, 30, 0
+926, RUBBISH_BOX2, crates_n_stuffext, 30, 0
+927, Piping_Detail, industrialext, 30, 0
+928, RUBBISH_BOX1, crates_n_stuffext, 30, 0
+929, GENERATOR, industrialext, 30, 0
+930, O2_Bottles, Externalext, 30, 0
+931, RACK3, crates_n_stuffext, 30, 0
+932, H_WHEELCHAIR, Externalext, 30, 0
+933, CJ_CABLEROLL, crates_n_stuffext, 30, 0
+934, GENERATOR_BIG, industrialext, 30, 0
+935, CJ_Drum, Externalext, 30, 0
+936, CJ_DF_WORKTOP_2, CJ_DFext, 50, 0
+937, CJ_DF_WORKTOP, CJ_DFext, 50, 0
+938, CJ_DF_LIGHT, CJ_DFext, 50, 0
+939, CJ_DF_UNIT, CJ_DFext, 50, 0
+940, CJ_DF_LIGHT_2, CJ_DFext, 50, 0
+941, CJ_DF_WORKTOP_3, CJ_DFext, 50, 0
+942, CJ_DF_UNIT_2, CJ_DFext, 50, 0
+943, GENERATOR_LOW, industrialext, 30, 0
+944, Packing_carates04, crates_n_stuffext, 30, 0
+945, WS_CF_LAMPS, CJ_DFext, 50, 2097152
+946, bskball_lax, bskball_standext, 80, 4
+947, bskballhub_lax01, bskball_standext, 80, 4
+948, Plant_Pot_10, plants_officeext, 30, 4
+949, Plant_Pot_4, plants_officeext, 30, 4
+950, Plant_Pot_12, plants_officeext, 30, 4
+951, CJ_VIEW_TELE2, Externalext, 30, 0
+952, GENERATOR_BIG_d, industrialext, 30, 0
+953, CJ_OYSTER, shell_pick, 30, 0
+954, cj_horse_Shoe, Horse_shoe_pick, 30, 0
+955, CJ_EXT_SPRUNK, CJ_EXT_VEND, 30, 0
+956, CJ_EXT_CANDY, CJ_EXT_VEND2, 30, 4
+957, CJ_LIGHT_FIT_EXT, light_fit_ext, 30, 4
+958, CJ_CHIP_MAKER, CJ_CHIP_MAKER, 50, 0
+959, CJ_CHIP_MAKER_BITS, CJ_CHIP_MAKER, 50, 0
+960, CJ_ARM_CRATE, CJ_CRATE_WILL, 30, 0
+961, CJ_ARM_CRATE_top, CJ_CRATE_WILL, 30, 0
+962, CJ_T_TICKET_PED, TICKET_SUB, 30, 0
+963, CJ_T_TICKET, TICKET_SUB, 30, 0
+964, CJ_METAL_CRATE, CJ_CRATE_WILL, 30, 0
+end
+tobj
+end
+path
+end
+2dfx
+end
+anim
+end
+txdp
+end
