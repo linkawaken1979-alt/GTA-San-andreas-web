@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en"><script>(function(){try{if(window.__nfAudioHook)return;var AC=window.AudioContext||window.webkitAudioContext;if(!AC||!window.AudioNode)return;window.__nfAudioHook=true;window.__nfAudioStreams=window.__nfAudioStreams||[];var ensureTap=function(c){if(!c.__nfTap){c.__nfTap=c.createMediaStreamDestination();window.__nfAudioStreams.push(c.__nfTap.stream);}return c.__nfTap;};var oc=window.AudioNode.prototype.connect;window.AudioNode.prototype.connect=function(d){var r=oc.apply(this,arguments);try{var c=this.context;if(c&&d===c.destination)oc.call(this,ensureTap(c));}catch(e){}return r;};var wrap=function(C){var P=function(){var c=Reflect.construct(C,arguments,P);try{ensureTap(c);}catch(e){}return c;};P.prototype=C.prototype;return P;};if(window.AudioContext)window.AudioContext=wrap(window.AudioContext);if(window.webkitAudioContext)window.webkitAudioContext=wrap(window.webkitAudioContext);}catch(e){}})();</script>
+<head><script>(function(){try{if(window.__nfAudioHook)return;var AC=window.AudioContext||window.webkitAudioContext;if(!AC||!window.AudioNode)return;window.__nfAudioHook=true;window.__nfAudioStreams=window.__nfAudioStreams||[];var ensureTap=function(c){if(!c.__nfTap){c.__nfTap=c.createMediaStreamDestination();window.__nfAudioStreams.push(c.__nfTap.stream);}return c.__nfTap;};var oc=window.AudioNode.prototype.connect;window.AudioNode.prototype.connect=function(d){var r=oc.apply(this,arguments);try{var c=this.context;if(c&&d===c.destination)oc.call(this,ensureTap(c));}catch(e){}return r;};var wrap=function(C){var P=function(){var c=Reflect.construct(C,arguments,P);try{ensureTap(c);}catch(e){}return c;};P.prototype=C.prototype;return P;};if(window.AudioContext)window.AudioContext=wrap(window.AudioContext);if(window.webkitAudioContext)window.webkitAudioContext=wrap(window.webkitAudioContext);}catch(e){}})();</script>
+<script>window.APP_VERSION = "1.0.6";</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>SAWeb</title>
+<style>
+  :root {
+    color-scheme: dark;
+    font: 15px/1.5 system-ui, sans-serif;
+    --bg-color: #121212;
+    --dark-bg: #222;
+    --text-main: #f5f5f5;
+    --accent: #c2c2c2;
+    --border: #3a3a3a;
+    --hud-size: 44px;
+    --hud-top: max(12px, env(safe-area-inset-top));
+    --hud-right: max(12px, env(safe-area-inset-right));
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg-color); color: var(--text-main); }
+  button { font: inherit; }
+  :focus-visible { outline: 2px solid var(--text-main); outline-offset: 3px; }
+
+  .manager-buttons {
+    position: fixed;
+    top: var(--hud-top);
+    right: var(--hud-right);
+    z-index: 30;
+    display: flex;
+    gap: 8px;
+  }
+
+  .icon-btn, .action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--dark-bg);
+    color: var(--text-main);
+    cursor: pointer;
+  }
+  .icon-btn {
+    width: var(--hud-size);
+    height: var(--hud-size);
+    padding: 0;
+    border-radius: 50%;
+  }
+  .manager-buttons .icon-btn {
+    background: rgb(0 0 0 / 72%);
+    border-color: rgb(255 255 255 / 45%);
+  }
+  .icon-btn svg { width: 20px; height: 20px; }
+  .action-btn { padding: 8px 13px; font-size: .86rem; font-weight: 650; }
+  .icon-btn:hover, .action-btn:hover { background: #353535; border-color: #777; }
+  .manager-buttons .icon-btn:hover { background: #252525; border-color: #fff; }
+  .action-btn:disabled { opacity: .44; cursor: default; }
+  .btn-small { min-height: 34px; padding: 6px 9px; font-size: .8rem; }
+  .btn-primary { background: #ebebeb; border-color: #ebebeb; color: #151515; }
+  .btn-primary:hover { background: #fff; border-color: #fff; }
+  .btn-red { color: #ffad9d; }
+
+  #game-container { position: fixed; inset: 0; overflow: hidden; background: #000; }
+  #wrap, #screen { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #wrap { overflow: hidden; }
+  #screen { display: block; touch-action: none; outline: none; }
+  #cheat-input { position: absolute; left: -100px; width: 1px; height: 1px; opacity: 0; }
+
+  .status-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    display: grid;
+    place-items: center;
+    padding: 22px;
+    background: #000;
+  }
+  .loading-container { width: min(100%, 308px); }
+  .loading-summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+  .loading-text { margin: 0; font-size: 1rem; font-weight: 500; }
+  .loading-percent { color: var(--accent); font-size: .85rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .loading-subtext { margin: 10px 0 0; color: var(--accent); font-size: .85rem; white-space: pre-line; overflow-wrap: anywhere; }
+  #btn-retry { margin-top: 14px; }
+  .progress-track { height: 2px; background: #333; overflow: hidden; }
+  .progress-fill { height: 100%; width: 0; background: #eee; transition: width 180ms ease-out; }
+
+  .manager {
+    position: fixed;
+    inset: calc(var(--hud-top) + var(--hud-size) + 10px) var(--hud-right) 12px auto;
+    margin: 0;
+    width: min(560px, calc(100% - var(--hud-right) - 12px));
+    max-height: none;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #171717;
+    color: var(--text-main);
+    overscroll-behavior: contain;
+    scrollbar-color: #555 #171717;
+  }
+
+  .manager::backdrop { background: #0009; }
+  .manager-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 20px;
+    background: #171717;
+    border-bottom: 1px solid var(--border);
+  }
+  .manager-header h1 { margin: 0; font-size: 1.5rem; letter-spacing: -.04em; }
+  .manager-header .icon-btn { font-size: 1.35rem; }
+  .manager-body { display: grid; gap: 16px; padding: 20px; }
+  .manager-body > p { margin: 0; color: var(--accent); }
+  .global-actions, .slot-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .slots-list { display: grid; gap: 8px; min-width: 0; }
+  .slot-row, .note-card, .guide-box {
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 12px;
+    background: var(--dark-bg);
+  }
+  .slot-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .slot-info { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+  .slot-num { font-weight: 700; }
+  .slot-status, .note-card, .guide-box { color: var(--accent); font-size: .86rem; }
+  .slot-status.occupied { color: #a8dbb5; }
+  .guide-box summary { cursor: pointer; color: var(--text-main); font-weight: 650; }
+  .guide-box p:last-child { margin-bottom: 0; }
+  .mod-badge {
+    align-self: flex-start;
+    background: #333;
+    color: var(--text-main);
+    border-radius: 4px;
+    padding: 1px 5px;
+    font-size: .68rem;
+    font-weight: 700;
+  }
+  #save-status-msg { padding: 8px 12px; border-radius: 6px; background: var(--dark-bg); }
+  @media (max-width: 480px) {
+    .manager-header, .manager-body { padding-inline: 14px; }
+    .slot-row { flex-direction: column; align-items: flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce) { .progress-fill { transition: none; } }
+</style>
+</head>
+<body>
+  <nav class="manager-buttons" aria-label="Game managers">
+    <button id="btn-open-mods" class="icon-btn" type="button" aria-label="Mod Manager" title="Mod Manager" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 7h5V6a2 2 0 1 1 4 0v1h5v5h1a2 2 0 1 1 0 4h-1v4h-5v-1a2 2 0 1 0-4 0v1H4v-5h1a2 2 0 1 0 0-4H4Z"/>
+      </svg>
+    </button>
+    <button id="btn-open-saves" class="icon-btn" type="button" aria-label="Save Manager" title="Save Manager" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 3.5h12l3.5 3.5v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5Z"/>
+        <path d="M7.5 3.5v6h8v-6m-8 17v-6h9v6"/>
+      </svg>
+    </button>
+  </nav>
+
+  <main id="game-container" aria-label="Game">
+    <div id="wrap">
+      <canvas id="screen" width="800" height="600" tabindex="0" aria-label="Game screen"></canvas>
+      <input id="cheat-input" type="text" aria-label="Cheat code" tabindex="-1" autocapitalize="none" autocomplete="off" autocorrect="off" spellcheck="false">
+    </div>
+    <div id="status-overlay" class="status-overlay">
+      <div class="loading-container">
+        <div class="loading-summary">
+          <h1 id="loading-title" class="loading-text">Loading…</h1>
+          <span id="loading-percent" class="loading-percent" aria-hidden="true">0% overall</span>
+        </div>
+        <div id="loading-progress" class="progress-track" role="progressbar" aria-label="Overall startup progress" aria-valuenow="0" aria-describedby="loading-subtext">
+          <div id="loading-bar-fill" class="progress-fill"></div>
+        </div>
+        <p id="loading-subtext" class="loading-subtext">Preparing the game…</p>
+        <button id="btn-retry" class="action-btn btn-primary" type="button" hidden>Retry</button>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="save-view" class="manager" aria-labelledby="save-title">
+    <div class="manager-header">
+      <h1 id="save-title">Save Manager</h1>
+      <form method="dialog"><button class="icon-btn" type="submit" aria-label="Close Save Manager">×</button></form>
+    </div>
+    <div class="manager-body">
+      <p>Import or back up your eight save slots. Restart the game to load changes.</p>
+      <div class="global-actions">
+        <button id="btn-save-import" class="action-btn btn-primary" type="button">Import save</button>
+        <button id="btn-save-refresh" class="action-btn" type="button">Refresh</button>
+        <button class="action-btn" type="button" data-restart-game>Restart game</button>
+        <button id="btn-save-wipe" class="action-btn btn-red" type="button">Wipe database</button>
+      </div>
+      <input id="save-file-input" type="file" accept=".b" hidden>
+      <div id="save-status-msg" role="status" style="display:none"></div>
+      <div id="slots-container" class="slots-list"></div>
+    </div>
+  </dialog>
+
+  <dialog id="mods-view" class="manager" aria-labelledby="mods-title">
+    <div class="manager-header">
+      <h1 id="mods-title">Mod Manager</h1>
+      <form method="dialog"><button class="icon-btn" type="submit" aria-label="Close Mod Manager">×</button></form>
+    </div>
+    <div class="manager-body">
+      <p>Install asset and script replacements. Restart the game to apply changes.</p>
+      <div class="global-actions">
+        <button id="btn-mods-upload" class="action-btn btn-primary" type="button">Install mod files</button>
+        <button id="btn-mods-refresh" class="action-btn" type="button">Refresh</button>
+        <button class="action-btn" type="button" data-restart-game>Restart game</button>
+        <button id="btn-mods-wipe" class="action-btn btn-red" type="button">Uninstall all</button>
+      </div>
+      <input id="mod-file-input" type="file" multiple accept=".dff,.txd,.col,.cfg,.dat,.ide,.ipl,.scm,.img" hidden>
+      <div id="mods-container" class="slots-list"></div>
+      <details class="guide-box">
+        <summary>Supported mod files</summary>
+        <p>Import <code>.dff</code>, <code>.txd</code>, or <code>.col</code> files for replacement models, textures, and collision data. Import <code>handling.cfg</code> for vehicle physics, <code>timecyc.dat</code> for weather and lighting, or <code>main.scm</code> for mission scripts.</p>
+      </details>
+    </div>
+  </dialog>
+
+<script type="module">
+const v = window.APP_VERSION || "1.0.0";
+const {KEY_CODES, RING, EV} = await import(`./recomp/web/keys.js?v=${v}`);
+const {startPads, hasTouch} = await import(`./recomp/web/pad.js?v=${v}`);
+const {createAudioOutput} = await import(`./recomp/web/audio-output.js?v=${v}`);
+
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const saveView = $('save-view'), modsView = $('mods-view');
+const statusOverlay = $('status-overlay');
+const loadingProgress = $('loading-progress');
+const loadingBarFill = $('loading-bar-fill');
+const loadingSubtext = $('loading-subtext');
+const loadingPercent = $('loading-percent');
+
+function showGameError(title, message) {
+  $('loading-title').textContent = title;
+  loadingSubtext.textContent = message;
+  loadingProgress.hidden = true;
+  loadingPercent.hidden = true;
+  $('btn-retry').hidden = false;
+  statusOverlay.hidden = false;
+}
+
+const USER_FILES = 'c:\\users\\player\\documents\\gta san andreas user files\\';
+const saves = await openSaves();
+async function openSaves() {
+  try {
+    const db = await new Promise((resolve, reject) => {
+      const r = indexedDB.open('gta-sa', 1);
+      r.onupgradeneeded = () => {
+        if (!r.result.objectStoreNames.contains('files')) r.result.createObjectStore('files');
+      };
+      r.onsuccess = () => resolve(r.result); r.onerror = () => reject(r.error);
+    });
+    const request = (mode, use) => new Promise((resolve, reject) => {
+      const tx = db.transaction('files', mode);
+      const r = use(tx.objectStore('files'));
+      let result;
+      r.onsuccess = () => { result = r.result; if (mode === 'readonly') resolve(result); };
+      r.onerror = () => reject(r.error);
+      if (mode !== 'readonly') {
+        tx.oncomplete = () => resolve(result);
+        tx.onerror = () => reject(tx.error || r.error);
+        tx.onabort = () => reject(tx.error || new Error('IndexedDB transaction aborted'));
+      }
+    });
+    const all = async () => {
+      const [keys, values] = await Promise.all([request('readonly', s => s.getAllKeys()), request('readonly', s => s.getAll())]);
+      return keys.map((key, i) => ({key, bytes:values[i]}));
+    };
+    return {all, put:(key, bytes) => request('readwrite', s => s.put(bytes, key)), remove:key => request('readwrite', s => s.delete(key))};
+  } catch (e) { console.warn('IndexedDB not available', e); return null; }
+}
+
+let activeTargetSlot = null;
+const saveFileInput = $('save-file-input');
+const saveStatusMsg = $('save-status-msg');
+let saveStatusTimer = null;
+function showSaveStatus(msg, isError = false) {
+  if (!saveStatusMsg) return;
+  saveStatusMsg.textContent = msg;
+  saveStatusMsg.style.color = isError ? '#ff6b6e' : '#7ee787';
+  saveStatusMsg.style.display = 'block';
+  clearTimeout(saveStatusTimer);
+  saveStatusTimer = setTimeout(() => { if (saveStatusMsg) saveStatusMsg.style.display = 'none'; }, isError ? 6000 : 3500);
+}
+
+async function renderSavesUI() {
+  const container = $('slots-container');
+  if (!container) return;
+
+  if (!saves) {
+    container.innerHTML = '<div class="info-box note-card">IndexedDB not available in private browsing.</div>';
+    return;
+  }
+  const allFiles = await saves.all();
+  const fileMap = new Map(allFiles.map(f => [f.key.toLowerCase(), f]));
+
+  let html = '';
+  for (let slot = 1; slot <= 8; slot++) {
+    const key = `${USER_FILES}gtasasf${slot}.b`;
+    const f = fileMap.get(key.toLowerCase());
+    const exists = !!(f && f.bytes?.length);
+    const sizeStr = exists ? (f.bytes.length / 1024).toFixed(1) + ' KB' : '';
+
+    html += `
+      <div class="slot-row">
+        <div class="slot-info">
+          <span class="slot-num">Slot ${slot}</span>
+          <span class="slot-status ${exists ? 'occupied' : ''}">
+            ${exists ? `Saved · ${sizeStr}` : 'Empty'}
+          </span>
+        </div>
+        <div class="slot-btns">
+          <button type="button" class="action-btn btn-small" data-upload="${slot}">Upload</button>
+          <button type="button" class="action-btn btn-small" data-max="${slot}">Set 100%</button>
+          <button type="button" class="action-btn btn-small btn-primary" data-download="${slot}" ${exists ? '' : 'disabled'}>Download</button>
+          <button type="button" class="action-btn btn-small btn-red" data-delete="${slot}" ${exists ? '' : 'disabled'}>Delete</button>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+
+  // Bind actions
+  for (const b of container.querySelectorAll('[data-upload]')) {
+    b.onclick = () => {
+      activeTargetSlot = parseInt(b.dataset.upload, 10);
+      saveFileInput.value = '';
+      saveFileInput.click();
+    };
+  }
+  for (const b of container.querySelectorAll('[data-max]')) {
+    b.onclick = async () => {
+      const slot = parseInt(b.dataset.max, 10);
+      const origText = b.textContent;
+      b.disabled = true;
+      b.textContent = 'SETTING...';
+      try {
+        const resp = await fetch('./GTASAsf1.b', { cache: 'no-store' });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status} — 100% save file not found on server`);
+        const buf = await resp.arrayBuffer();
+        if (!buf.byteLength) throw new Error('100% save file is empty');
+        const destKey = `${USER_FILES}gtasasf${slot}.b`;
+        await saves.put(destKey, new Uint8Array(buf));
+        await renderSavesUI();
+        showSaveStatus(`100% save installed in Slot ${slot} (${(buf.byteLength / 1024).toFixed(1)} KB).`);
+      } catch (err) {
+        console.error('Failed to set 100% save:', err);
+        b.disabled = false;
+        b.textContent = origText;
+        showSaveStatus('Failed to set 100% save: ' + err.message, true);
+      }
+    };
+  }
+  for (const b of container.querySelectorAll('[data-download]')) {
+    b.onclick = async () => {
+      const slot = parseInt(b.dataset.download, 10);
+      const key = `${USER_FILES}gtasasf${slot}.b`;
+      const f = fileMap.get(key.toLowerCase());
+      if (!f) return;
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([f.bytes]));
+      a.download = `GTASAsf${slot}.b`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+  }
+  for (const b of container.querySelectorAll('[data-delete]')) {
+    b.onclick = async () => {
+      const slot = parseInt(b.dataset.delete, 10);
+      if (b.dataset.armed !== '1') {
+        b.dataset.armed = '1';
+        b.textContent = 'CONFIRM?';
+        setTimeout(() => { if (b.isConnected && b.dataset.armed === '1') { b.dataset.armed = '0'; b.textContent = 'Delete'; } }, 3000);
+        return;
+      }
+      await saves.remove(`${USER_FILES}gtasasf${slot}.b`);
+      await renderSavesUI();
+      showSaveStatus(`Deleted Slot ${slot}.`);
+    };
+  }
+}
+
+$('btn-save-refresh')?.addEventListener('click', () => { renderSavesUI(); showSaveStatus('Save slots refreshed.'); });
+$('btn-save-import')?.addEventListener('click', () => {
+  activeTargetSlot = null; // Auto-detect slot
+  saveFileInput.value = '';
+  saveFileInput.click();
+});
+const wipeBtn = $('btn-save-wipe');
+wipeBtn?.addEventListener('click', async () => {
+  if (!saves) return;
+  if (wipeBtn.dataset.armed !== '1') {
+    wipeBtn.dataset.armed = '1';
+    wipeBtn.textContent = 'Confirm wipe';
+    setTimeout(() => { if (wipeBtn.dataset.armed === '1') { wipeBtn.dataset.armed = '0'; wipeBtn.textContent = 'Wipe database'; } }, 3500);
+    return;
+  }
+  wipeBtn.dataset.armed = '0';
+  wipeBtn.textContent = 'Wipe database';
+  const all = await saves.all();
+  for (const f of all) await saves.remove(f.key);
+  await renderSavesUI();
+  showSaveStatus('All save slots wiped.');
+});
+
+saveFileInput?.addEventListener('change', async () => {
+  const file = saveFileInput.files[0];
+  if (!file || !saves) return;
+  const name = file.name.toLowerCase();
+
+  let targetSlot = activeTargetSlot;
+  if (!targetSlot) {
+    const m = /^gtasasf(\d+)\.b$/.exec(name);
+    targetSlot = m ? parseInt(m[1], 10) : 1;
+  }
+  if (!file.name.toLowerCase().endsWith('.b')) {
+    showSaveStatus('INVALID FILE: Must be a valid GTA SA Save ending with ".b" (e.g. GTASAsf1.b)', true);
+    return;
+  }
+
+  const destKey = `${USER_FILES}gtasasf${targetSlot}.b`;
+  await saves.put(destKey, new Uint8Array(await file.arrayBuffer()));
+  await renderSavesUI();
+  showSaveStatus(`Imported ${file.name} into Slot ${targetSlot}.`);
+});
+
+const modFileInput = $('mod-file-input');
+
+async function openModsDB() {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open('saweb_mods_db', 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains('mods')) {
+        db.createObjectStore('mods', { keyPath: 'name' });
+      }
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function getAllMods() {
+  try {
+    const db = await openModsDB();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction('mods', 'readonly');
+      const store = tx.objectStore('mods');
+      const req = store.getAll();
+      req.onsuccess = () => resolve(req.result || []);
+      req.onerror = () => reject(req.error);
+    });
+  } catch (err) {
+    console.warn('Failed to load mods from IndexedDB:', err);
+    return [];
+  }
+}
+
+async function saveMod(mod) {
+  const db = await openModsDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction('mods', 'readwrite');
+    const store = tx.objectStore('mods');
+    const req = store.put(mod);
+    req.onsuccess = () => resolve();
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function deleteMod(name) {
+  const db = await openModsDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction('mods', 'readwrite');
+    const store = tx.objectStore('mods');
+    const req = store.delete(name);
+    req.onsuccess = () => resolve();
+    req.onerror = () => reject(req.error);
+  });
+}
+
+async function deleteAllMods() {
+  const db = await openModsDB();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction('mods', 'readwrite');
+    const store = tx.objectStore('mods');
+    const req = store.clear();
+    req.onsuccess = () => resolve();
+    req.onerror = () => reject(req.error);
+  });
+}
+
+function resolveModInfo(filename) {
+  const lower = (filename || '').toLowerCase().trim();
+  const ext = lower.split('.').pop();
+
+  if (ext === 'dff') {
+    return { target: 'img', type: 'model', badgeClass: 'badge-model', badgeLabel: 'MODEL', desc: 'gta3.img 3D Geometry', path: lower };
+  }
+  if (ext === 'col') {
+    return { target: 'img', type: 'col', badgeClass: 'badge-col', badgeLabel: 'COLLISION', desc: 'gta3.img Collision Data', path: lower };
+  }
+  if (ext === 'txd') {
+    if (['hud.txd', 'particle.txd', 'fonts.txd'].includes(lower)) {
+      return { target: 'loose', type: 'texture', badgeClass: 'badge-texture', badgeLabel: 'INTERFACE', desc: 'Interface Texture', path: `models\\${lower}` };
+    }
+    return { target: 'img', type: 'texture', badgeClass: 'badge-texture', badgeLabel: 'TEXTURE', desc: 'gta3.img Texture Archive', path: lower };
+  }
+  if (lower === 'handling.cfg') {
+    return { target: 'loose', type: 'physics', badgeClass: 'badge-physics', badgeLabel: 'PHYSICS', desc: 'Vehicle Handling & Physics', path: 'data\\handling.cfg' };
+  }
+  if (['carcols.dat', 'carmods.dat', 'vehicles.dat', 'default.dat', 'surface.dat', 'pedstats.dat'].includes(lower)) {
+    return { target: 'loose', type: 'data', badgeClass: 'badge-data', badgeLabel: 'GAME DATA', desc: 'Vehicle / Ped Attributes', path: `data\\${lower}` };
+  }
+  if (['timecyc.dat', 'timecycp.dat', 'water.dat', 'water1.dat'].includes(lower)) {
+    return { target: 'loose', type: 'data', badgeClass: 'badge-data', badgeLabel: 'WEATHER', desc: 'Sky & Environment Cycle', path: `data\\${lower}` };
+  }
+  if (['main.scm', 'script.img'].includes(lower)) {
+    return { target: 'loose', type: 'script', badgeClass: 'badge-script', badgeLabel: 'SCRIPT', desc: 'Storyline / Script Mission', path: `data\\script\\${lower}` };
+  }
+  if (ext === 'cfg' || ext === 'dat' || ext === 'ide' || ext === 'ipl') {
+    return { target: 'loose', type: 'data', badgeClass: 'badge-data', badgeLabel: 'DATA', desc: 'Configuration Data', path: `data\\${lower}` };
+  }
+  return { target: 'loose', type: 'file', badgeClass: 'badge-file', badgeLabel: 'FILE', desc: 'Game Asset Override', path: lower };
+}
+
+async function renderModsUI() {
+  const container = $('mods-container');
+  if (!container) return;
+  const mods = await getAllMods();
+  if (!mods.length) {
+    container.innerHTML = '<div class="note-card">No mods installed.</div>';
+    return;
+  }
+
+  let html = '';
+  for (const [index, m] of mods.entries()) {
+    const info = resolveModInfo(m.name);
+    const sizeStr = (m.size / 1024).toFixed(1) + ' KB';
+    html += `
+      <div class="slot-row">
+        <div class="slot-info">
+          <span class="slot-num" data-mod-name></span>
+          <span class="mod-badge ${info.badgeClass}">${info.badgeLabel}</span>
+          <span class="slot-status">
+            ${info.desc} (${sizeStr})
+          </span>
+        </div>
+        <div class="slot-btns">
+          <button class="action-btn btn-small btn-red" data-delete-mod="${index}">Uninstall</button>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+
+  container.querySelectorAll('[data-mod-name]').forEach((label, index) => {
+    label.textContent = mods[index].name;
+  });
+  for (const b of container.querySelectorAll('[data-delete-mod]')) {
+    b.onclick = async () => {
+      const name = mods[Number(b.dataset.deleteMod)].name;
+      if (confirm(`Uninstall mod "${name}"?`)) {
+        await deleteMod(name);
+        renderModsUI();
+      }
+    };
+  }
+}
+
+$('btn-mods-refresh')?.addEventListener('click', renderModsUI);
+
+$('btn-mods-upload')?.addEventListener('click', () => {
+  if (modFileInput) {
+    modFileInput.value = '';
+    modFileInput.click();
+  }
+});
+
+$('btn-mods-wipe')?.addEventListener('click', async () => {
+  const mods = await getAllMods();
+  if (!mods.length) return;
+  if (confirm(`Uninstall all ${mods.length} mod(s)?`)) {
+    await deleteAllMods();
+    renderModsUI();
+  }
+});
+
+modFileInput?.addEventListener('change', async () => {
+  const files = Array.from(modFileInput.files || []);
+  if (!files.length) return;
+  for (const file of files) {
+    const buf = await file.arrayBuffer();
+    const bytes = new Uint8Array(buf);
+    const info = resolveModInfo(file.name);
+    await saveMod({
+      name: file.name,
+      size: file.size,
+      date: Date.now(),
+      target: info.target,
+      bytes: bytes
+    });
+  }
+  renderModsUI();
+});
+
+function startGame() {
+  const canvas = $('screen');
+  const view = document.createElement('canvas');
+  const shown = view.getContext('bitmaprenderer');
+  const gpuCanvas = new OffscreenCanvas(800, 600);
+  view.id = 'screen';
+  view.tabIndex = 0;
+  view.setAttribute('aria-label', 'Game screen');
+  view.width = 800;
+  view.height = 600;
+  canvas.replaceWith(view);
+
+  const inputBuffer = new SharedArrayBuffer(8 + RING * 16), ring = new Int32Array(inputBuffer);
+  const push = (type, a, b = 0, c = 0) => {
+    const n = ring[0];
+    if (n - Atomics.load(ring, 1) >= RING) return;
+    const o = 2 + (n % RING) * 4; ring[o] = type; ring[o + 1] = a; ring[o + 2] = b; ring[o + 3] = c;
+    Atomics.store(ring, 0, n + 1);
+  };
+
+  const worker = new Worker(`./recomp/web/game-worker.js?v=${v}`, {type:'module'});
+  const audio = createAudioOutput();
+
+  const control = new Int32Array(new SharedArrayBuffer(32));
+  control[0] = 60;
+  window.gtaControl = control;
+  const stage = $('wrap');
+  const updateViewportSize = () => {
+    Atomics.store(control, 2, stage.clientWidth);
+    Atomics.store(control, 3, stage.clientHeight);
+  };
+  updateViewportSize();
+  new ResizeObserver(updateViewportSize).observe(stage);
+
+  const managerOpen = () => saveView.open || modsView.open;
+  document.addEventListener('mousemove', e => {
+    if (managerOpen()) return;
+    if (document.pointerLockElement === view) {
+      if (e.movementX || e.movementY) push(EV.MOVE, e.movementX, e.movementY, 0);
+      return;
+    }
+    if (e.target !== view) return;
+    const rect = view.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const x = Math.round((e.clientX - rect.left) * view.width / rect.width);
+      const y = Math.round((e.clientY - rect.top) * view.height / rect.height);
+      push(EV.CURSOR, x, y);
+    }
+  });
+
+  const isMenu = () => Atomics.load(control, 1) !== 0;
+  const BUTTON = {0:0, 2:1, 1:2};
+  view.addEventListener('mousedown', e => {
+    void audio.resume();
+    view.focus();
+    if (!document.pointerLockElement && !pads.touch && !isMenu()) {
+      view.requestPointerLock?.()?.catch(() => {});
+    }
+    if (e.button in BUTTON) push(EV.BUTTON, BUTTON[e.button], 1);
+  });
+  document.addEventListener('mouseup', e => {
+    if (e.button in BUTTON) push(EV.BUTTON, BUTTON[e.button], 0);
+  });
+  view.addEventListener('contextmenu', e => e.preventDefault());
+  view.addEventListener('wheel', e => { e.preventDefault(); push(EV.MOVE, 0, 0, -Math.sign(e.deltaY) * 120); }, {passive:false});
+
+  const codeIndex = new Map(KEY_CODES.map((c, i) => [c, i]));
+  const held = new Set();
+  window.addEventListener('keydown', e => {
+    if (managerOpen() || document.activeElement?.closest('input, textarea, button')) return;
+    void audio.resume();
+    const i = codeIndex.get(e.code); if (i === undefined) return;
+    e.preventDefault();
+    if (e.repeat || held.has(e.code)) return;
+    held.add(e.code); push(EV.KEY, i, 1);
+  });
+  window.addEventListener('keyup', e => {
+    const i = codeIndex.get(e.code); if (i === undefined || !held.delete(e.code)) return;
+    e.preventDefault(); push(EV.KEY, i, 0);
+  });
+  const releaseKeys = () => {
+    for (const c of held) push(EV.KEY, codeIndex.get(c), 0);
+    held.clear();
+  };
+  window.addEventListener('blur', releaseKeys);
+  view.addEventListener('blur', releaseKeys);
+
+  const tapKey = code => { push(EV.KEY, codeIndex.get(code), 1); setTimeout(() => push(EV.KEY, codeIndex.get(code), 0), 120); };
+
+  const cheatInput = $('cheat-input');
+  const onCheats = () => {
+    if (!cheatInput) return;
+    cheatInput.focus();
+  };
+
+  cheatInput?.addEventListener('input', e => {
+    const char = e.data;
+    if (!char) return;
+    const upperChar = char.toUpperCase();
+    const code = `Key${upperChar}`;
+    if (codeIndex.has(code)) {
+      tapKey(code);
+    } else if (upperChar >= '0' && upperChar <= '9') {
+      const digitCode = `Digit${upperChar}`;
+      if (codeIndex.has(digitCode)) tapKey(digitCode);
+    }
+    cheatInput.value = '';
+  });
+
+  const pads = startPads({stage, push, EV, tapKey, touch:params.has('tactil') ? params.get('tactil') !== '0' : hasTouch(),
+    onTouch:() => { void audio.resume(); view.focus({preventScroll:true}); }, onCheats, control});
+
+  const keepPrecise = () => requestAnimationFrame(keepPrecise);
+  requestAnimationFrame(keepPrecise);
+
+  const pendingSaves = new Set();
+
+  let restarting = false;
+  function restartGame() {
+    if (restarting) return;
+    restarting = true;
+    audio.stop();
+    worker.terminate();
+    $('loading-title').textContent = 'Restarting…';
+    loadingProgress.hidden = true;
+    loadingPercent.hidden = true;
+    loadingSubtext.textContent = 'Finishing pending saves…';
+    statusOverlay.hidden = false;
+    Promise.allSettled([...pendingSaves]).then(() => location.reload());
+  }
+  for (const button of document.querySelectorAll('[data-restart-game]')) {
+    button.addEventListener('click', () => {
+      if (!confirm('Restart San Andreas? Unsaved progress will be lost.')) return;
+      button.closest('dialog').close();
+      restartGame();
+    });
+  }
+
+  Promise.all([saves?.all() ?? [], getAllMods()]).then(([files, installedMods]) => {
+    const screenWidth = Math.round(stage.clientWidth * devicePixelRatio);
+    const screenHeight = Math.round(stage.clientHeight * devicePixelRatio);
+
+    const looseModFiles = [];
+    const imgModFiles = [];
+
+    for (const mod of (installedMods || [])) {
+      const info = resolveModInfo(mod.name);
+      if (info.target === 'img') {
+        imgModFiles.push({ name: mod.name, bytes: mod.bytes });
+      } else {
+        looseModFiles.push({ key: info.path, bytes: mod.bytes });
+      }
+    }
+
+    const combinedSavedFiles = [...(files ?? []), ...looseModFiles];
+
+    worker.postMessage({
+      type:'start', canvas:gpuCanvas, inputBuffer, audioBuffer:audio.buffer, control:control.buffer,
+      savedFiles:combinedSavedFiles,
+      imgMods:imgModFiles,
+      shadows: true,
+      antialias: false,
+      screenWidth, screenHeight
+    }, [gpuCanvas]);
+  }).catch(error => showGameError('Couldn’t start the game', error.message));
+
+  let lastProgress = 0;
+  let firstFrame = true;
+
+  worker.onmessage = ({data}) => {
+    if (data.type === 'frame') {
+      if (view.width !== data.bitmap.width || view.height !== data.bitmap.height) {
+        view.width = data.bitmap.width; view.height = data.bitmap.height;
+      }
+      shown.transferFromImageBitmap(data.bitmap);
+      if (firstFrame) {
+        firstFrame = false;
+        statusOverlay.hidden = true;
+        if (document.activeElement === document.body) view.focus({preventScroll:true});
+      }
+    } else if (data.type === 'status') {
+      if (data.state === 'loading') {
+        const pct = data.progress !== undefined ? Math.max(lastProgress, Math.min(100, Math.round(data.progress))) : lastProgress;
+        lastProgress = pct;
+        loadingBarFill.style.width = pct + '%';
+        loadingProgress.setAttribute('aria-valuenow', pct);
+        loadingPercent.textContent = pct + '% overall';
+        if (data.detail) loadingSubtext.textContent = data.detail;
+      }
+      const stop = data.stop ?? (data.state === 'error' ? {kind:'error', message:data.message} : null);
+      if (stop?.kind === 'exit') {
+        restartGame();
+        return;
+      }
+      if (stop) {
+        audio.stop();
+        showGameError(stop.kind === 'jspi-unavailable' ? 'Browser update required' : 'Game stopped',
+          stop.message ?? stop.detail ?? JSON.stringify(stop));
+      }
+    } else if (data.type === 'save-file' && saves) {
+      const write = (data.bytes ? saves.put(data.key, data.bytes) : saves.remove(data.key)).catch(e => console.error('Save error:', e));
+      pendingSaves.add(write); write.finally(() => pendingSaves.delete(write));
+    }
+  };
+
+  worker.onerror = error => showGameError('Worker error', error.message);
+}
+
+for (const [button, dialog, render] of [
+  [$('btn-open-mods'), modsView, renderModsUI],
+  [$('btn-open-saves'), saveView, renderSavesUI],
+]) {
+  button.addEventListener('click', () => {
+    if (document.pointerLockElement) document.exitPointerLock();
+    dialog.showModal();
+    render();
+  });
+}
+
+$('btn-retry').addEventListener('click', () => location.reload());
+try {
+  startGame();
+} catch (error) {
+  showGameError('Couldn’t start the game', error.message);
+}
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"2f2786b1d48a4d59af07aa64f110fbff","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
